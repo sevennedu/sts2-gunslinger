@@ -1,0 +1,18 @@
+{
+  "GUNSLINGER-GUNSLINGER.title": "ガンスリンガー",
+  "GUNSLINGER-GUNSLINGER.titleObject": "ガンスリンガー",
+  "GUNSLINGER-GUNSLINGER.shortTitle": "ガンスリンガー",
+  "GUNSLINGER-GUNSLINGER.description": "灰の荒野から来た冷徹な賞金稼ぎ。\n6連発リボルバーの残弾を数え、強烈な「ラストバレット」と「クイックリロード」を叩き込む。",
+  "GUNSLINGER-GUNSLINGER.pronounObject": "彼",
+  "GUNSLINGER-GUNSLINGER.possessiveAdjective": "彼の",
+  "GUNSLINGER-GUNSLINGER.pronounPossessive": "彼のもの",
+  "GUNSLINGER-GUNSLINGER.pronounSubject": "彼",
+  "GUNSLINGER-GUNSLINGER.goldMonologue": "[sine]金貨があれば鉛と火薬を買い足せる…[/sine]",
+  "GUNSLINGER-GUNSLINGER.eventDeathPrevention": "まだ死ぬ時じゃない。薬室に一発残っている。",
+  "GUNSLINGER-GUNSLINGER.aromaPrinciple": "[sine][gold]六つの薬室、六つの墓標。最後の一発は外さない。[/gold][/sine]",
+  "GUNSLINGER-GUNSLINGER.cardsModifierTitle": "ガンスリンガーのカード",
+  "GUNSLINGER-GUNSLINGER.cardsModifierDescription": "報酬やショップにガンスリンガーのカードが出現するようになる。",
+  "GUNSLINGER-GUNSLINGER.banter.alive.endTurnPing": "早く抜けよ、相棒。",
+  "GUNSLINGER-GUNSLINGER.banter.dead.endTurnPing": "...",
+  "GUNSLINGER-GUNSLINGER.bestiaryQuote": "また一つ賞金首を片付けた。"
+}

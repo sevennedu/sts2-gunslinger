@@ -1,0 +1,18 @@
+{
+  "GUNSLINGER-GUNSLINGER.title": "槍手",
+  "GUNSLINGER-GUNSLINGER.titleObject": "槍手",
+  "GUNSLINGER-GUNSLINGER.shortTitle": "槍手",
+  "GUNSLINGER-GUNSLINGER.description": "來自灰燼荒原的冷酷賞金獵人。\n精準計算六發左輪中的每一顆子彈，打出致命的「最後一發」與「快速裝填」。",
+  "GUNSLINGER-GUNSLINGER.pronounObject": "他",
+  "GUNSLINGER-GUNSLINGER.possessiveAdjective": "他的",
+  "GUNSLINGER-GUNSLINGER.pronounPossessive": "他的",
+  "GUNSLINGER-GUNSLINGER.pronounSubject": "他",
+  "GUNSLINGER-GUNSLINGER.goldMonologue": "[sine]每一枚金幣都能換來更多鉛彈與火藥……[/sine]",
+  "GUNSLINGER-GUNSLINGER.eventDeathPrevention": "還沒到我的死期。槍膛裡還有一發子彈。",
+  "GUNSLINGER-GUNSLINGER.aromaPrinciple": "[sine][gold]六座彈巢，六座墳墓。最後一槍從不落空。[/gold][/sine]",
+  "GUNSLINGER-GUNSLINGER.cardsModifierTitle": "槍手卡牌",
+  "GUNSLINGER-GUNSLINGER.cardsModifierDescription": "槍手卡牌現在會出現在獎勵與商店中。",
+  "GUNSLINGER-GUNSLINGER.banter.alive.endTurnPing": "拔槍快點，搭檔。",
+  "GUNSLINGER-GUNSLINGER.banter.dead.endTurnPing": "...",
+  "GUNSLINGER-GUNSLINGER.bestiaryQuote": "又劃掉一張通緝令。"
+}

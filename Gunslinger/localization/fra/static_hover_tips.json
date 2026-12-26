@@ -1,0 +1,8 @@
+{
+  "GUNSLINGER-AMMO.title": "Munitions (Barillet)",
+  "GUNSLINGER-AMMO.description": "Balles chargées dans votre revolver (max. de base [blue]6[/blue]). Les tirs dépensent des [gold]Munitions[/gold]. Le barillet est conservé entre les tours.",
+  "GUNSLINGER-LAST_CHAMBER.title": "Dernière Balle",
+  "GUNSLINGER-LAST_CHAMBER.description": "Se déclenche lorsqu'une carte dépense la dernière balle du barillet, amenant vos [gold]Munitions[/gold] à [blue]0[/blue].",
+  "GUNSLINGER-EMPTY_CYLINDER.title": "Barillet Vide",
+  "GUNSLINGER-EMPTY_CYLINDER.description": "Bonus de Rechargement Rapide déclenché en jouant la carte avec [blue]0[/blue] [gold]Munitions[/gold]."
+}

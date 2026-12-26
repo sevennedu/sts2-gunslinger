@@ -1,0 +1,8 @@
+{
+  "GUNSLINGER-AMMO.title": "Патроны (Барабан)",
+  "GUNSLINGER-AMMO.description": "Патроны в вашем револьвере (базовый макс. [blue]6[/blue]). Выстрелы тратят [gold]Патроны[/gold]. Заряд барабана сохраняется между ходами.",
+  "GUNSLINGER-LAST_CHAMBER.title": "Последний патрон",
+  "GUNSLINGER-LAST_CHAMBER.description": "Срабатывает, когда карта тратит последний патрон в барабане, снижая [gold]Патроны[/gold] до [blue]0[/blue].",
+  "GUNSLINGER-EMPTY_CYLINDER.title": "Пустой барабан",
+  "GUNSLINGER-EMPTY_CYLINDER.description": "Бонус быстрой перезарядки при розыгрыше карты с [blue]0[/blue] [gold]Патронов[/gold]."
+}

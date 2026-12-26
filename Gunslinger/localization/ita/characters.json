@@ -1,0 +1,18 @@
+{
+  "GUNSLINGER-GUNSLINGER.title": "Il Pistolero",
+  "GUNSLINGER-GUNSLINGER.titleObject": "Il Pistolero",
+  "GUNSLINGER-GUNSLINGER.shortTitle": "Pistolero",
+  "GUNSLINGER-GUNSLINGER.description": "Uno spietato cacciatore di taglie delle terre di cenere.\nConta ogni colpo del suo revolver a sei camere per scatenare l'Ultima Pallottola e Ricariche Rapide.",
+  "GUNSLINGER-GUNSLINGER.pronounObject": "lui",
+  "GUNSLINGER-GUNSLINGER.possessiveAdjective": "suo",
+  "GUNSLINGER-GUNSLINGER.pronounPossessive": "suo",
+  "GUNSLINGER-GUNSLINGER.pronounSubject": "egli",
+  "GUNSLINGER-GUNSLINGER.goldMonologue": "[sine]Ogni moneta compra altro piombo e polvere...[/sine]",
+  "GUNSLINGER-GUNSLINGER.eventDeathPrevention": "Non è ancora la mia ora. C'è ancora un colpo in canna.",
+  "GUNSLINGER-GUNSLINGER.aromaPrinciple": "[sine][gold]Sei camere. Sei tombe. L'ultimo colpo non sbaglia.[/gold][/sine]",
+  "GUNSLINGER-GUNSLINGER.cardsModifierTitle": "Carte del Pistolero",
+  "GUNSLINGER-GUNSLINGER.cardsModifierDescription": "Le carte del Pistolero appariranno nelle ricompense e nei negozi.",
+  "GUNSLINGER-GUNSLINGER.banter.alive.endTurnPing": "Estrai in fretta, socio.",
+  "GUNSLINGER-GUNSLINGER.banter.dead.endTurnPing": "...",
+  "GUNSLINGER-GUNSLINGER.bestiaryQuote": "Un'altra taglia riscossa."
+}

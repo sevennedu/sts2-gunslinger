@@ -1,0 +1,18 @@
+{
+  "GUNSLINGER-GUNSLINGER.title": "Silahşör",
+  "GUNSLINGER-GUNSLINGER.titleObject": "Silahşör",
+  "GUNSLINGER-GUNSLINGER.shortTitle": "Silahşör",
+  "GUNSLINGER-GUNSLINGER.description": "Kül çoraklarından gelen acımasız bir ödül avcısı.\nAltı patlarındaki her mermiyi sayarak yıkıcı Son Mermi vuruşları ve Hızlı Dolumlar yapar.",
+  "GUNSLINGER-GUNSLINGER.pronounObject": "onu",
+  "GUNSLINGER-GUNSLINGER.possessiveAdjective": "onun",
+  "GUNSLINGER-GUNSLINGER.pronounPossessive": "onunki",
+  "GUNSLINGER-GUNSLINGER.pronounSubject": "o",
+  "GUNSLINGER-GUNSLINGER.goldMonologue": "[sine]Her altın daha fazla kurşun ve barut demek...[/sine]",
+  "GUNSLINGER-GUNSLINGER.eventDeathPrevention": "Henüz vaktim gelmedi. Namlu ağzında bir mermi daha var.",
+  "GUNSLINGER-GUNSLINGER.aromaPrinciple": "[sine][gold]Altı yuva. Altı mezar. Son kurşun asla şaşmaz.[/gold][/sine]",
+  "GUNSLINGER-GUNSLINGER.cardsModifierTitle": "Silahşör Kartları",
+  "GUNSLINGER-GUNSLINGER.cardsModifierDescription": "Silahşör kartları artık ödüllerde ve dükkânlarda görünecek.",
+  "GUNSLINGER-GUNSLINGER.banter.alive.endTurnPing": "Hızlı çek ortak.",
+  "GUNSLINGER-GUNSLINGER.banter.dead.endTurnPing": "...",
+  "GUNSLINGER-GUNSLINGER.bestiaryQuote": "Bir kelle ödülü daha alındı."
+}

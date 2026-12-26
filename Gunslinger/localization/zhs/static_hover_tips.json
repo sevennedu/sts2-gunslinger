@@ -1,0 +1,8 @@
+{
+  "GUNSLINGER-AMMO.title": "弹药（左轮弹巢）",
+  "GUNSLINGER-AMMO.description": "左轮手枪中装填的子弹（默认上限[blue]6[/blue]）。射击攻击会消耗[gold]弹药[/gold]。弹巢在回合之间保留。",
+  "GUNSLINGER-LAST_CHAMBER.title": "最后一发",
+  "GUNSLINGER-LAST_CHAMBER.description": "当一张牌消耗掉弹巢中最后一颗子弹、使[gold]弹药[/gold]恰好变为[blue]0[/blue]时触发。",
+  "GUNSLINGER-EMPTY_CYLINDER.title": "空弹巢",
+  "GUNSLINGER-EMPTY_CYLINDER.description": "当你在[gold]弹药[/gold]为[blue]0[/blue]时打出该牌触发的快速装填奖励。"
+}

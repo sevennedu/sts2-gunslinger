@@ -1,0 +1,8 @@
+{
+  "GUNSLINGER-AMMO.title": "Munition (Trommel)",
+  "GUNSLINGER-AMMO.description": "Kugeln in deinem Revolver (Standard-Max. [blue]6[/blue]). Schussangriffe verbrauchen [gold]Munition[/gold]. Deine Trommel bleibt zwischen Zügen erhalten.",
+  "GUNSLINGER-LAST_CHAMBER.title": "Letzte Kugel",
+  "GUNSLINGER-LAST_CHAMBER.description": "Wird ausgelöst, wenn eine Karte die letzte Kugel verbraucht und deine [gold]Munition[/gold] auf [blue]0[/blue] fällt.",
+  "GUNSLINGER-EMPTY_CYLINDER.title": "Leere Trommel",
+  "GUNSLINGER-EMPTY_CYLINDER.description": "Schnellnachlade-Bonus, wenn du diese Karte bei [blue]0[/blue] [gold]Munition[/gold] spielst."
+}

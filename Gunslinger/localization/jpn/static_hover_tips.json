@@ -1,0 +1,8 @@
+{
+  "GUNSLINGER-AMMO.title": "弾薬（シリンダー）",
+  "GUNSLINGER-AMMO.description": "リボルバーに装填された弾数（初期最大[blue]6[/blue]）。射撃アタックは[gold]弾薬[/gold]を消費する。残弾はターンを跨いで維持される。",
+  "GUNSLINGER-LAST_CHAMBER.title": "ラストバレット",
+  "GUNSLINGER-LAST_CHAMBER.description": "カードが最後の1発を消費し、[gold]弾薬[/gold]が[blue]0[/blue]になった時に発動する。",
+  "GUNSLINGER-EMPTY_CYLINDER.title": "空シリンダー",
+  "GUNSLINGER-EMPTY_CYLINDER.description": "[gold]弾薬[/gold]が[blue]0[/blue]の状態でプレイすると発動する高速装填ボーナス。"
+}

@@ -1,0 +1,11 @@
+{
+  "GUNSLINGER-BRASS_PEACEMAKER.title": "黄铜和平卫士",
+  "GUNSLINGER-BRASS_PEACEMAKER.description": "每场战斗开始时[gold]弹药[/gold]装满。每回合你首次触发[gold]最后一发[/gold]时，获得[blue]1[/blue]点能量并抽[blue]1[/blue]张牌。",
+  "GUNSLINGER-BRASS_PEACEMAKER.flavor": "枪管上刻着六道刻痕——还留着刻更多的位置。",
+  "GUNSLINGER-LUCKY_SPUR.title": "幸运马刺",
+  "GUNSLINGER-LUCKY_SPUR.description": "回合开始时，若你的[gold]弹药[/gold]不超过[blue]2[/blue]，装填[blue]2[/blue]发[gold]弹药[/gold]并获得[blue]{Block}[/blue]点[gold]格挡[/gold]。",
+  "GUNSLINGER-LUCKY_SPUR.flavor": "清脆的叮当声足以警告蠢货让开道路。",
+  "GUNSLINGER-OBSIDIAN_CYLINDER.title": "黑曜石弹巢",
+  "GUNSLINGER-OBSIDIAN_CYLINDER.description": "[gold]弹药[/gold]上限提高[blue]2[/blue]。每场战斗开始时获得[blue]2[/blue]层[gold]穿甲弹[/gold]。",
+  "GUNSLINGER-OBSIDIAN_CYLINDER.flavor": "由高塔火山玻璃锻造而成，永不变形。"
+}

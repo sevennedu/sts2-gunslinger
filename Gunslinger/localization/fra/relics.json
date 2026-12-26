@@ -1,0 +1,11 @@
+{
+  "GUNSLINGER-BRASS_PEACEMAKER.title": "Pacificateur en Laiton",
+  "GUNSLINGER-BRASS_PEACEMAKER.description": "Commencez chaque combat avec le barillet plein de [gold]Munitions[/gold]. La première fois par tour où vous tirez votre [gold]Dernière Balle[/gold], gagnez [blue]1[/blue] d'Énergie et piochez [blue]1[/blue] carte.",
+  "GUNSLINGER-BRASS_PEACEMAKER.flavor": "Six encoches gravées sur le canon, et de la place pour bien d'autres.",
+  "GUNSLINGER-LUCKY_SPUR.title": "Éperon Porte-Bonheur",
+  "GUNSLINGER-LUCKY_SPUR.description": "Au début de votre tour, si vous avez [blue]2[/blue] [gold]Munitions[/gold] ou moins, rechargez [blue]2[/blue] [gold]Munitions[/gold] et gagnez [blue]{Block}[/blue] d'[gold]Armure[/gold].",
+  "GUNSLINGER-LUCKY_SPUR.flavor": "Tinte juste assez fort pour écarter les imprudents.",
+  "GUNSLINGER-OBSIDIAN_CYLINDER.title": "Barillet d'Obsidienne",
+  "GUNSLINGER-OBSIDIAN_CYLINDER.description": "Augmente les [gold]Munitions[/gold] max. de [blue]2[/blue]. Commencez chaque combat avec [blue]2[/blue] [gold]Balles Perforantes[/gold].",
+  "GUNSLINGER-OBSIDIAN_CYLINDER.flavor": "Forgé dans le verre volcanique de la Flèche ; indéformable."
+}

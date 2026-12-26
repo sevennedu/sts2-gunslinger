@@ -1,0 +1,18 @@
+{
+  "GUNSLINGER-GUNSLINGER.title": "The Gunslinger",
+  "GUNSLINGER-GUNSLINGER.titleObject": "The Gunslinger",
+  "GUNSLINGER-GUNSLINGER.shortTitle": "Gunslinger",
+  "GUNSLINGER-GUNSLINGER.description": "A relentless bounty hunter from the ashen badlands.\nCounts every shot in his six-chamber revolver to unleash devastating Last Chamber finishers and Quick Reloads.",
+  "GUNSLINGER-GUNSLINGER.pronounObject": "him",
+  "GUNSLINGER-GUNSLINGER.possessiveAdjective": "his",
+  "GUNSLINGER-GUNSLINGER.pronounPossessive": "his",
+  "GUNSLINGER-GUNSLINGER.pronounSubject": "he",
+  "GUNSLINGER-GUNSLINGER.goldMonologue": "[sine]Every coin buys more lead and powder...[/sine]",
+  "GUNSLINGER-GUNSLINGER.eventDeathPrevention": "Not my time yet. Still got a round in the chamber.",
+  "GUNSLINGER-GUNSLINGER.aromaPrinciple": "[sine][gold]Six chambers. Six graves. Make the last shot count.[/gold][/sine]",
+  "GUNSLINGER-GUNSLINGER.cardsModifierTitle": "Gunslinger Cards",
+  "GUNSLINGER-GUNSLINGER.cardsModifierDescription": "Gunslinger cards will now appear in rewards and shops.",
+  "GUNSLINGER-GUNSLINGER.banter.alive.endTurnPing": "Draw fast, partner.",
+  "GUNSLINGER-GUNSLINGER.banter.dead.endTurnPing": "...",
+  "GUNSLINGER-GUNSLINGER.bestiaryQuote": "Another bounty for the board."
+}

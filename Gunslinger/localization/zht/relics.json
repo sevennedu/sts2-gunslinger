@@ -1,0 +1,11 @@
+{
+  "GUNSLINGER-BRASS_PEACEMAKER.title": "黃銅和平衛士",
+  "GUNSLINGER-BRASS_PEACEMAKER.description": "每場戰鬥開始時[gold]彈藥[/gold]裝滿。每回合你首次觸發[gold]最後一發[/gold]時，獲得 [blue]1[/blue] 點能量並抽 [blue]1[/blue] 張牌。",
+  "GUNSLINGER-BRASS_PEACEMAKER.flavor": "槍管上刻著六道刻痕——還留著刻更多的位置。",
+  "GUNSLINGER-LUCKY_SPUR.title": "幸運馬刺",
+  "GUNSLINGER-LUCKY_SPUR.description": "回合開始時，若你的[gold]彈藥[/gold]不超過 [blue]2[/blue]，裝填 [blue]2[/blue] 發[gold]彈藥[/gold]並獲得 [blue]{Block}[/blue] 點[gold]格擋[/gold]。",
+  "GUNSLINGER-LUCKY_SPUR.flavor": "清脆的叮噹聲足以警告蠢貨讓開道路。",
+  "GUNSLINGER-OBSIDIAN_CYLINDER.title": "黑曜石彈巢",
+  "GUNSLINGER-OBSIDIAN_CYLINDER.description": "[gold]彈藥[/gold]上限提高 [blue]2[/blue]。每場戰鬥開始時獲得 [blue]2[/blue] 層[gold]穿甲彈[/gold]。",
+  "GUNSLINGER-OBSIDIAN_CYLINDER.flavor": "由高塔火山玻璃鍛造而成，永不變形。"
+}

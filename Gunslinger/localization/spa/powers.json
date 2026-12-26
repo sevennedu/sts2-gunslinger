@@ -1,0 +1,23 @@
+{
+  "GUNSLINGER-PIERCING_AMMO_POWER.title": "Bala Perforante",
+  "GUNSLINGER-PIERCING_AMMO_POWER.description": "Tus próximos Ataques con [gold]Munición[/gold] infligen +[blue]5[/blue] de daño y aplican [blue]1[/blue] de [gold]Vulnerabilidad[/gold].",
+  "GUNSLINGER-PIERCING_AMMO_POWER.smartDescription": "Próximos [blue]{Amount}[/blue] Ataque(s) con [gold]Munición[/gold]: +[blue]5[/blue] de daño y [blue]1[/blue] de [gold]Vulnerabilidad[/gold].",
+  "GUNSLINGER-INCENDIARY_AMMO_POWER.title": "Bala Incendiaria",
+  "GUNSLINGER-INCENDIARY_AMMO_POWER.description": "Tus próximos Ataques con [gold]Munición[/gold] aplican [blue]4[/blue] de [gold]Pólvora Viva[/gold].",
+  "GUNSLINGER-INCENDIARY_AMMO_POWER.smartDescription": "Próximos [blue]{Amount}[/blue] Ataque(s) con [gold]Munición[/gold]: aplican [blue]4[/blue] de [gold]Pólvora Viva[/gold].",
+  "GUNSLINGER-POWDER_BURN_POWER.title": "Pólvora Viva",
+  "GUNSLINGER-POWDER_BURN_POWER.description": "Fin del turno: recibe daño igual a las cargas y se reduce a la mitad. Con [gold]Última Bala[/gold]: ¡detona por [blue]2x[/blue] de daño!",
+  "GUNSLINGER-POWDER_BURN_POWER.smartDescription": "Fin del turno: recibe [blue]{Amount}[/blue] de daño y baja a la mitad. Con [gold]Última Bala[/gold]: ¡detona por [blue]2x[/blue] de daño!",
+  "GUNSLINGER-BOUNTY_MARK_POWER.title": "Marca de Caza",
+  "GUNSLINGER-BOUNTY_MARK_POWER.description": "Recibe daño extra de Ataques. Al morir, otorga [blue]6[/blue] de [gold]Bloqueo[/gold] y recarga [blue]1[/blue] de [gold]Munición[/gold].",
+  "GUNSLINGER-BOUNTY_MARK_POWER.smartDescription": "Recibe +[blue]{Amount}[/blue] de daño de Ataques. Al morir, otorga [blue]6[/blue] de [gold]Bloqueo[/gold] y +[blue]1[/blue] de [gold]Munición[/gold].",
+  "GUNSLINGER-BANDOLIER_POWER.title": "Bandolera Doble",
+  "GUNSLINGER-BANDOLIER_POWER.description": "Aumenta la [gold]Munición[/gold] máxima y recarga [blue]1[/blue] al inicio de cada turno.",
+  "GUNSLINGER-BANDOLIER_POWER.smartDescription": "[gold]Munición[/gold] máx. +[blue]{Amount}[/blue]. Inicio del turno: recarga [blue]1[/blue] de [gold]Munición[/gold].",
+  "GUNSLINGER-IRON_GRIT_POWER.title": "Sangre Fría",
+  "GUNSLINGER-IRON_GRIT_POWER.description": "Cada vez que recargues [gold]Munición[/gold] o dispares tu [gold]Última Bala[/gold], gana [gold]Bloqueo[/gold].",
+  "GUNSLINGER-IRON_GRIT_POWER.smartDescription": "Al recargar [gold]Munición[/gold] o disparar [gold]Última Bala[/gold], gana [blue]{Amount}[/blue] de [gold]Bloqueo[/gold].",
+  "GUNSLINGER-GUNSLINGER_FORM_POWER.title": "Leyenda del Oeste",
+  "GUNSLINGER-GUNSLINGER_FORM_POWER.description": "Inicio del turno: recarga [gold]Munición[/gold], agrega [gold]Gatillo Sensible[/gold] y carga balas especiales.",
+  "GUNSLINGER-GUNSLINGER_FORM_POWER.smartDescription": "Inicio del turno: +[blue]2[/blue]x[blue]{Amount}[/blue] [gold]Munición[/gold], +[blue]{Amount}[/blue] [gold]Gatillo Sensible[/gold], +[blue]{Amount}[/blue] [gold]Perforante[/gold] e [gold]Incendiaria[/gold]."
+}

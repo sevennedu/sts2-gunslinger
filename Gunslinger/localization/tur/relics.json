@@ -1,0 +1,11 @@
+{
+  "GUNSLINGER-BRASS_PEACEMAKER.title": "Pirinç Barışçıl",
+  "GUNSLINGER-BRASS_PEACEMAKER.description": "Her çatışmaya dolu [gold]Mermi[/gold] ile başla. Her tur ilk [gold]Son Mermi[/gold] atışında [blue]1[/blue] Enerji kazan ve [blue]1[/blue] kart çek.",
+  "GUNSLINGER-BRASS_PEACEMAKER.flavor": "Namluda altı çentik var; yenilerine de bolca yer.",
+  "GUNSLINGER-LUCKY_SPUR.title": "Şanslı Mahmuz",
+  "GUNSLINGER-LUCKY_SPUR.description": "Tur başında [blue]2[/blue] veya daha az [gold]Mermi[/gold] varsa [blue]2[/blue] doldur ve [blue]{Block}[/blue] [gold]Blok[/gold] elde et.",
+  "GUNSLINGER-LUCKY_SPUR.flavor": "Aptalları yoldan çekmeye yetecek kadar çınlar.",
+  "GUNSLINGER-OBSIDIAN_CYLINDER.title": "Obsidyen Top",
+  "GUNSLINGER-OBSIDIAN_CYLINDER.description": "Maks. [gold]Mermi[/gold] kapasitesini [blue]2[/blue] artırır. Çatışmaya [blue]2[/blue] [gold]Delici Mermi[/gold] ile başla.",
+  "GUNSLINGER-OBSIDIAN_CYLINDER.flavor": "Kule'nin volkanik camından dövüldü."
+}

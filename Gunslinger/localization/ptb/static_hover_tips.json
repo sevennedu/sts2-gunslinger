@@ -1,0 +1,8 @@
+{
+  "GUNSLINGER-AMMO.title": "Munição (Tambor)",
+  "GUNSLINGER-AMMO.description": "Balas carregadas no seu revólver (máximo padrão [blue]6[/blue]). Ataques de disparo gastam [gold]Munição[/gold] exibida ao lado do custo de Energia. O tambor é mantido entre turnos.",
+  "GUNSLINGER-LAST_CHAMBER.title": "Última Bala",
+  "GUNSLINGER-LAST_CHAMBER.description": "Ativa quando uma carta consome a última bala do tambor, levando sua [gold]Munição[/gold] exatamente a [blue]0[/blue].",
+  "GUNSLINGER-EMPTY_CYLINDER.title": "Tambor Vazio",
+  "GUNSLINGER-EMPTY_CYLINDER.description": "Bônus de Recarga Rápida ativado ao jogar a carta enquanto você tiver [blue]0[/blue] de [gold]Munição[/gold]."
+}

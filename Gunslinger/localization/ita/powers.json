@@ -1,0 +1,23 @@
+{
+  "GUNSLINGER-PIERCING_AMMO_POWER.title": "Proiettili Perforanti",
+  "GUNSLINGER-PIERCING_AMMO_POWER.description": "I prossimi Attacchi con [gold]Munizioni[/gold] infliggono +[blue]5[/blue] danni e applicano [blue]1[/blue] di [gold]Vulnerabilità[/gold].",
+  "GUNSLINGER-PIERCING_AMMO_POWER.smartDescription": "Prossimi [blue]{Amount}[/blue] Attacchi con [gold]Munizioni[/gold]: +[blue]5[/blue] danni e [blue]1[/blue] [gold]Vulnerabilità[/gold].",
+  "GUNSLINGER-INCENDIARY_AMMO_POWER.title": "Proiettili Incendiari",
+  "GUNSLINGER-INCENDIARY_AMMO_POWER.description": "I prossimi Attacchi con [gold]Munizioni[/gold] applicano [blue]4[/blue] di [gold]Polvere Viva[/gold].",
+  "GUNSLINGER-INCENDIARY_AMMO_POWER.smartDescription": "Prossimi [blue]{Amount}[/blue] Attacchi con [gold]Munizioni[/gold]: [blue]4[/blue] [gold]Polvere Viva[/gold].",
+  "GUNSLINGER-POWDER_BURN_POWER.title": "Polvere Viva",
+  "GUNSLINGER-POWDER_BURN_POWER.description": "Fine turno: subisce danni pari alle cariche e si dimezza. Colpito da [gold]Ultima Pallottola[/gold]: esplode per [blue]2x[/blue] danni!",
+  "GUNSLINGER-POWDER_BURN_POWER.smartDescription": "Fine turno: [blue]{Amount}[/blue] danni e si dimezza. [gold]Ultima Pallottola[/gold]: esplode per [blue]2x[/blue] danni!",
+  "GUNSLINGER-BOUNTY_MARK_POWER.title": "Marchio di Taglia",
+  "GUNSLINGER-BOUNTY_MARK_POWER.description": "Subisce danni extra dagli Attacchi. Quando ucciso, conferisce [blue]6[/blue] di [gold]Blocco[/gold] e +[blue]1[/blue] [gold]Munizioni[/gold].",
+  "GUNSLINGER-BOUNTY_MARK_POWER.smartDescription": "+[blue]{Amount}[/blue] danni subiti da Attacchi. Ucciso: +[blue]6[/blue] [gold]Blocco[/gold] e +[blue]1[/blue] [gold]Munizioni[/gold].",
+  "GUNSLINGER-BANDOLIER_POWER.title": "Doppia Bandoliera",
+  "GUNSLINGER-BANDOLIER_POWER.description": "Aumenta le [gold]Munizioni[/gold] massime e ricarica [blue]1[/blue] a inizio turno.",
+  "GUNSLINGER-BANDOLIER_POWER.smartDescription": "[gold]Munizioni[/gold] max +[blue]{Amount}[/blue]. Inizio turno: ricarica [blue]1[/blue] [gold]Munizioni[/gold].",
+  "GUNSLINGER-IRON_GRIT_POWER.title": "Sangue Freddo",
+  "GUNSLINGER-IRON_GRIT_POWER.description": "Ogni volta che ricarichi [gold]Munizioni[/gold] o spari l'[gold]Ultima Pallottola[/gold], ottieni [gold]Blocco[/gold].",
+  "GUNSLINGER-IRON_GRIT_POWER.smartDescription": "Quando ricarichi o spari l'[gold]Ultima Pallottola[/gold], ottieni [blue]{Amount}[/blue] di [gold]Blocco[/gold].",
+  "GUNSLINGER-GUNSLINGER_FORM_POWER.title": "Leggenda del West",
+  "GUNSLINGER-GUNSLINGER_FORM_POWER.description": "Inizio turno: ricarica [gold]Munizioni[/gold], aggiunge [gold]Grilletto Sensibile[/gold] e carica proiettili speciali.",
+  "GUNSLINGER-GUNSLINGER_FORM_POWER.smartDescription": "Inizio turno: +[blue]2[/blue]x[blue]{Amount}[/blue] [gold]Munizioni[/gold], +[blue]{Amount}[/blue] [gold]Grilletto Sensibile[/gold], +[blue]{Amount}[/blue] proiettili speciali."
+}

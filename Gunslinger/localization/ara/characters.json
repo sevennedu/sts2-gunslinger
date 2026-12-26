@@ -1,0 +1,18 @@
+{
+  "GUNSLINGER-GUNSLINGER.title": "حامل السلاح",
+  "GUNSLINGER-GUNSLINGER.titleObject": "حامل السلاح",
+  "GUNSLINGER-GUNSLINGER.shortTitle": "حامل السلاح",
+  "GUNSLINGER-GUNSLINGER.description": "صائد جوائز لا يرحم من أراضي الرماد.\nيحسب كل طلقة في مسدسه ذي الست طلقات لإطلاق الرصاصة الأخيرة والتعبئة السريعة.",
+  "GUNSLINGER-GUNSLINGER.pronounObject": "إياه",
+  "GUNSLINGER-GUNSLINGER.possessiveAdjective": "خاصته",
+  "GUNSLINGER-GUNSLINGER.pronounPossessive": "له",
+  "GUNSLINGER-GUNSLINGER.pronounSubject": "هو",
+  "GUNSLINGER-GUNSLINGER.goldMonologue": "[sine]كل عملة تشتري المزيد من الرصاص والبارود...[/sine]",
+  "GUNSLINGER-GUNSLINGER.eventDeathPrevention": "لم يحن وقتي بعد. ما زالت هناك طلقة في بيت النار.",
+  "GUNSLINGER-GUNSLINGER.aromaPrinciple": "[sine][gold]ست حجرات. ستة قبور. الطلقة الأخيرة لا تخطئ.[/gold][/sine]",
+  "GUNSLINGER-GUNSLINGER.cardsModifierTitle": "بطاقات حامل السلاح",
+  "GUNSLINGER-GUNSLINGER.cardsModifierDescription": "ستظهر بطاقات حامل السلاح الآن في المكافآت والمتاجر.",
+  "GUNSLINGER-GUNSLINGER.banter.alive.endTurnPing": "اسحب بسرعة يا شريك.",
+  "GUNSLINGER-GUNSLINGER.banter.dead.endTurnPing": "...",
+  "GUNSLINGER-GUNSLINGER.bestiaryQuote": "مكافأة أخرى تم تحصيلها."
+}

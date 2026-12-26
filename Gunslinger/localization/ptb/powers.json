@@ -1,0 +1,23 @@
+{
+  "GUNSLINGER-PIERCING_AMMO_POWER.title": "Bala Perfurante",
+  "GUNSLINGER-PIERCING_AMMO_POWER.description": "Seus próximos Ataques que gastam [gold]Munição[/gold] causam +[blue]5[/blue] de dano e aplicam [blue]1[/blue] de [gold]Vulnerável[/gold].",
+  "GUNSLINGER-PIERCING_AMMO_POWER.smartDescription": "Seus próximos [blue]{Amount}[/blue] {Amount:plural:Ataque|Ataques} com [gold]Munição[/gold] causam +[blue]5[/blue] de dano e aplicam [blue]1[/blue] de [gold]Vulnerável[/gold].",
+  "GUNSLINGER-INCENDIARY_AMMO_POWER.title": "Bala Incendiária",
+  "GUNSLINGER-INCENDIARY_AMMO_POWER.description": "Seus próximos Ataques que gastam [gold]Munição[/gold] aplicam [blue]4[/blue] de [gold]Pólvora Viva[/gold].",
+  "GUNSLINGER-INCENDIARY_AMMO_POWER.smartDescription": "Seus próximos [blue]{Amount}[/blue] {Amount:plural:Ataque|Ataques} com [gold]Munição[/gold] aplicam [blue]4[/blue] de [gold]Pólvora Viva[/gold].",
+  "GUNSLINGER-POWDER_BURN_POWER.title": "Pólvora Viva",
+  "GUNSLINGER-POWDER_BURN_POWER.description": "No fim do turno do inimigo, causa dano igual aos acúmulos e cai pela metade. Se atingido por uma [gold]Última Bala[/gold], detona imediatamente causando o dobro de dano!",
+  "GUNSLINGER-POWDER_BURN_POWER.smartDescription": "No fim do turno, sofre [blue]{Amount}[/blue] de dano e cai pela metade. Atingido por [gold]Última Bala[/gold]: detona causando o dobro de dano!",
+  "GUNSLINGER-BOUNTY_MARK_POWER.title": "Marca de Caça",
+  "GUNSLINGER-BOUNTY_MARK_POWER.description": "Sofre dano adicional de Ataques. Ao ser abatido, concede [blue]6[/blue] de [gold]Proteção[/gold] e recarrega [blue]1[/blue] de [gold]Munição[/gold].",
+  "GUNSLINGER-BOUNTY_MARK_POWER.smartDescription": "Sofre +[blue]{Amount}[/blue] de dano de Ataques. Ao ser abatido, concede [blue]6[/blue] de [gold]Proteção[/gold] e recarrega [blue]1[/blue] de [gold]Munição[/gold].",
+  "GUNSLINGER-BANDOLIER_POWER.title": "Bandoleira Dupla",
+  "GUNSLINGER-BANDOLIER_POWER.description": "Aumenta a capacidade máxima de [gold]Munição[/gold] e recarrega [blue]1[/blue] de [gold]Munição[/gold] no início de cada turno.",
+  "GUNSLINGER-BANDOLIER_POWER.smartDescription": "Capacidade máxima de [gold]Munição[/gold] +[blue]{Amount}[/blue]. No início do seu turno, recarrega [blue]1[/blue] de [gold]Munição[/gold].",
+  "GUNSLINGER-IRON_GRIT_POWER.title": "Sangue-Frio",
+  "GUNSLINGER-IRON_GRIT_POWER.description": "Sempre que você recarregar [gold]Munição[/gold] ou disparar sua [gold]Última Bala[/gold], receba [gold]Proteção[/gold].",
+  "GUNSLINGER-IRON_GRIT_POWER.smartDescription": "Sempre que recarregar [gold]Munição[/gold] ou disparar sua [gold]Última Bala[/gold], receba [blue]{Amount}[/blue] de [gold]Proteção[/gold].",
+  "GUNSLINGER-GUNSLINGER_FORM_POWER.title": "Lenda do Oeste",
+  "GUNSLINGER-GUNSLINGER_FORM_POWER.description": "No início do seu turno, recarrega [gold]Munição[/gold], adiciona [gold]Gatilho Leve[/gold] na Mão e carrega [gold]Bala Perfurante[/gold] e [gold]Incendiária[/gold].",
+  "GUNSLINGER-GUNSLINGER_FORM_POWER.smartDescription": "No início do turno, recarregue [blue]2[/blue]x[blue]{Amount}[/blue] de [gold]Munição[/gold], adicione [blue]{Amount}[/blue] [gold]Gatilho Leve[/gold] na [gold]Mão[/gold] e receba [blue]{Amount}[/blue] [gold]Bala Perfurante[/gold] e [gold]Incendiária[/gold]."
+}

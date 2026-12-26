@@ -1,0 +1,18 @@
+{
+  "GUNSLINGER-GUNSLINGER.title": "El Pistolero",
+  "GUNSLINGER-GUNSLINGER.titleObject": "El Pistolero",
+  "GUNSLINGER-GUNSLINGER.shortTitle": "Pistolero",
+  "GUNSLINGER-GUNSLINGER.description": "Un implacable cazarrecompensas de los páramos de ceniza.\nCuenta cada disparo de su revólver de seis recámaras para desatar Últimas Balas letales y Recargas Rápidas.",
+  "GUNSLINGER-GUNSLINGER.pronounObject": "él",
+  "GUNSLINGER-GUNSLINGER.possessiveAdjective": "su",
+  "GUNSLINGER-GUNSLINGER.pronounPossessive": "suyo",
+  "GUNSLINGER-GUNSLINGER.pronounSubject": "él",
+  "GUNSLINGER-GUNSLINGER.goldMonologue": "[sine]Cada moneda compra más plomo y pólvora...[/sine]",
+  "GUNSLINGER-GUNSLINGER.eventDeathPrevention": "Aún no es mi hora. Queda una bala en la recámara.",
+  "GUNSLINGER-GUNSLINGER.aromaPrinciple": "[sine][gold]Seis recámaras. Seis tumbas. Que el último tiro cuente.[/gold][/sine]",
+  "GUNSLINGER-GUNSLINGER.cardsModifierTitle": "Cartas del Pistolero",
+  "GUNSLINGER-GUNSLINGER.cardsModifierDescription": "Las cartas del Pistolero aparecerán en recompensas y tiendas.",
+  "GUNSLINGER-GUNSLINGER.banter.alive.endTurnPing": "Desenfunda rápido, socio.",
+  "GUNSLINGER-GUNSLINGER.banter.dead.endTurnPing": "...",
+  "GUNSLINGER-GUNSLINGER.bestiaryQuote": " Otra recompensa cobrada."
+}

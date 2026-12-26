@@ -1,0 +1,11 @@
+{
+  "GUNSLINGER-BRASS_PEACEMAKER.title": "Латунный Миротворец",
+  "GUNSLINGER-BRASS_PEACEMAKER.description": "В начале боя барабан полон [gold]Патронов[/gold]. В первый раз за ход, когда срабатывает [gold]Последний патрон[/gold], вы получаете [blue]1[/blue] энергии и берете [blue]1[/blue] карту.",
+  "GUNSLINGER-BRASS_PEACEMAKER.flavor": "Шесть зарубок на стволе — и место еще для десятка.",
+  "GUNSLINGER-LUCKY_SPUR.title": "Счастливая шпора",
+  "GUNSLINGER-LUCKY_SPUR.description": "В начале хода, если у вас [blue]2[/blue] или меньше [gold]Патронов[/gold], перезаряжает [blue]2[/blue] [gold]Патрона[/gold] и дает [blue]{Block}[/blue] [gold]защиты[/gold].",
+  "GUNSLINGER-LUCKY_SPUR.flavor": "Звенит достаточно громко, чтобы глупцы ушли с дороги.",
+  "GUNSLINGER-OBSIDIAN_CYLINDER.title": "Обсидиановый барабан",
+  "GUNSLINGER-OBSIDIAN_CYLINDER.description": "Увеличивает максимум [gold]Патронов[/gold] на [blue]2[/blue]. В начале боя дает [blue]2[/blue] [gold]Бронебойных патрона[/gold].",
+  "GUNSLINGER-OBSIDIAN_CYLINDER.flavor": "Выкован из вулканического стекла Шпиля."
+}

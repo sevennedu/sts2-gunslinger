@@ -1,0 +1,8 @@
+{
+  "GUNSLINGER-AMMO.title": "Amunisi (Silinder)",
+  "GUNSLINGER-AMMO.description": "Peluru dalam revolvermu (maks. dasar [blue]6[/blue]). Serangan tembakan memakai [gold]Amunisi[/gold]. Silinder bertahan antar giliran.",
+  "GUNSLINGER-LAST_CHAMBER.title": "Peluru Terakhir",
+  "GUNSLINGER-LAST_CHAMBER.description": "Aktif saat kartu menghabiskan peluru terakhir, membuat [gold]Amunisi[/gold] menjadi [blue]0[/blue].",
+  "GUNSLINGER-EMPTY_CYLINDER.title": "Silinder Kosong",
+  "GUNSLINGER-EMPTY_CYLINDER.description": "Bonus Isi Cepat saat dimainkan ketika [gold]Amunisi[/gold] bernilai [blue]0[/blue]."
+}

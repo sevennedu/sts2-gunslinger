@@ -1,0 +1,364 @@
+[gd_scene load_steps=30 format=3]
+
+[ext_resource type="Texture2D" path="res://Gunslinger/images/character/idle_0.png" id="1_tex"]
+[ext_resource type="Texture2D" path="res://Gunslinger/images/character/idle_1.png" id="2_tex"]
+[ext_resource type="Texture2D" path="res://Gunslinger/images/character/idle_2.png" id="3_tex"]
+[ext_resource type="Texture2D" path="res://Gunslinger/images/character/idle_3.png" id="4_tex"]
+[ext_resource type="Texture2D" path="res://Gunslinger/images/character/idle_4.png" id="5_tex"]
+[ext_resource type="Texture2D" path="res://Gunslinger/images/character/idle_5.png" id="6_tex"]
+[ext_resource type="Texture2D" path="res://Gunslinger/images/character/attack_0.png" id="7_tex"]
+[ext_resource type="Texture2D" path="res://Gunslinger/images/character/attack_1.png" id="8_tex"]
+[ext_resource type="Texture2D" path="res://Gunslinger/images/character/attack_2.png" id="9_tex"]
+[ext_resource type="Texture2D" path="res://Gunslinger/images/character/attack_3.png" id="10_tex"]
+[ext_resource type="Texture2D" path="res://Gunslinger/images/character/attack_4.png" id="11_tex"]
+[ext_resource type="Texture2D" path="res://Gunslinger/images/character/cast_0.png" id="12_tex"]
+[ext_resource type="Texture2D" path="res://Gunslinger/images/character/cast_1.png" id="13_tex"]
+[ext_resource type="Texture2D" path="res://Gunslinger/images/character/cast_2.png" id="14_tex"]
+[ext_resource type="Texture2D" path="res://Gunslinger/images/character/cast_3.png" id="15_tex"]
+[ext_resource type="Texture2D" path="res://Gunslinger/images/character/cast_4.png" id="16_tex"]
+[ext_resource type="Texture2D" path="res://Gunslinger/images/character/power_0.png" id="17_tex"]
+[ext_resource type="Texture2D" path="res://Gunslinger/images/character/power_1.png" id="18_tex"]
+[ext_resource type="Texture2D" path="res://Gunslinger/images/character/power_2.png" id="19_tex"]
+[ext_resource type="Texture2D" path="res://Gunslinger/images/character/power_3.png" id="20_tex"]
+[ext_resource type="Texture2D" path="res://Gunslinger/images/character/power_4.png" id="21_tex"]
+[ext_resource type="Texture2D" path="res://Gunslinger/images/character/hurt_0.png" id="22_tex"]
+[ext_resource type="Texture2D" path="res://Gunslinger/images/character/hurt_1.png" id="23_tex"]
+[ext_resource type="Texture2D" path="res://Gunslinger/images/character/hurt_2.png" id="24_tex"]
+[ext_resource type="Texture2D" path="res://Gunslinger/images/character/dead_0.png" id="25_tex"]
+[ext_resource type="Texture2D" path="res://Gunslinger/images/character/dead_1.png" id="26_tex"]
+[ext_resource type="Texture2D" path="res://Gunslinger/images/character/dead_2.png" id="27_tex"]
+[ext_resource type="Texture2D" path="res://Gunslinger/images/character/dead_3.png" id="28_tex"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_gunslinger"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_tex")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_tex")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_tex")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_tex")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_tex")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_tex")
+}],
+"loop": true,
+"name": &"Idle",
+"speed": 7.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_tex")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_tex")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_tex")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_tex")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_tex")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_tex")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 7.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_tex")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_tex")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_tex")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_tex")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_tex")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_tex")
+}],
+"loop": true,
+"name": &"idle_loop",
+"speed": 7.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7_tex")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_tex")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_tex")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_tex")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_tex")
+}],
+"loop": false,
+"name": &"Attack",
+"speed": 14.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7_tex")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_tex")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_tex")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_tex")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_tex")
+}],
+"loop": false,
+"name": &"attack",
+"speed": 14.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("12_tex")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_tex")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_tex")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_tex")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_tex")
+}],
+"loop": false,
+"name": &"Cast",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("12_tex")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_tex")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_tex")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_tex")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_tex")
+}],
+"loop": false,
+"name": &"cast",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("17_tex")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_tex")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_tex")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_tex")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_tex")
+}],
+"loop": false,
+"name": &"PowerUp",
+"speed": 11.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("17_tex")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_tex")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_tex")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_tex")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_tex")
+}],
+"loop": false,
+"name": &"powerup",
+"speed": 11.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("22_tex")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_tex")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_tex")
+}],
+"loop": false,
+"name": &"Hit",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("22_tex")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_tex")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_tex")
+}],
+"loop": false,
+"name": &"hit",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("22_tex")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_tex")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_tex")
+}],
+"loop": false,
+"name": &"Hurt",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("22_tex")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_tex")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_tex")
+}],
+"loop": false,
+"name": &"hurt",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("25_tex")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_tex")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_tex")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_tex")
+}],
+"loop": false,
+"name": &"Dead",
+"speed": 7.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("25_tex")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_tex")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_tex")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_tex")
+}],
+"loop": false,
+"name": &"dead",
+"speed": 7.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("25_tex")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_tex")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_tex")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_tex")
+}],
+"loop": false,
+"name": &"Die",
+"speed": 7.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("25_tex")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_tex")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_tex")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_tex")
+}],
+"loop": false,
+"name": &"die",
+"speed": 7.0
+}]
+
+[node name="GunslingerVisuals" type="Node2D"]
+
+[node name="Bounds" type="Control" parent="."]
+unique_name_in_owner = true
+offset_left = -120.0
+offset_top = -315.0
+offset_right = 120.0
+offset_bottom = 0.0
+
+[node name="Visuals" type="Node2D" parent="."]
+unique_name_in_owner = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Visuals"]
+position = Vector2(0, -168)
+sprite_frames = SubResource("SpriteFrames_gunslinger")
+animation = &"Idle"
+autoplay = "Idle"

@@ -1,0 +1,18 @@
+{
+  "GUNSLINGER-GUNSLINGER.title": "Le Pistolero",
+  "GUNSLINGER-GUNSLINGER.titleObject": "Le Pistolero",
+  "GUNSLINGER-GUNSLINGER.shortTitle": "Pistolero",
+  "GUNSLINGER-GUNSLINGER.description": "Un chasseur de primes impitoyable des terres de cendres.\nCompte chaque balle de son barillet à six coups pour déclencher sa Dernière Balle et ses Rechargements Rapides.",
+  "GUNSLINGER-GUNSLINGER.pronounObject": "lui",
+  "GUNSLINGER-GUNSLINGER.possessiveAdjective": "son",
+  "GUNSLINGER-GUNSLINGER.pronounPossessive": "le sien",
+  "GUNSLINGER-GUNSLINGER.pronounSubject": "il",
+  "GUNSLINGER-GUNSLINGER.goldMonologue": "[sine]Chaque pièce achète plus de plomb et de poudre...[/sine]",
+  "GUNSLINGER-GUNSLINGER.eventDeathPrevention": "Pas encore mon heure. Il reste une balle dans le barillet.",
+  "GUNSLINGER-GUNSLINGER.aromaPrinciple": "[sine][gold]Six chambres. Six tombes. La dernière balle compte double.[/gold][/sine]",
+  "GUNSLINGER-GUNSLINGER.cardsModifierTitle": "Cartes du Pistolero",
+  "GUNSLINGER-GUNSLINGER.cardsModifierDescription": "Les cartes du Pistolero apparaîtront dans les récompenses et boutiques.",
+  "GUNSLINGER-GUNSLINGER.banter.alive.endTurnPing": "Dégaine vite, partenaire.",
+  "GUNSLINGER-GUNSLINGER.banter.dead.endTurnPing": "...",
+  "GUNSLINGER-GUNSLINGER.bestiaryQuote": "Une prime de plus encaissée."
+}

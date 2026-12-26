@@ -1,0 +1,23 @@
+{
+  "GUNSLINGER-PIERCING_AMMO_POWER.title": "Peluru Penembus",
+  "GUNSLINGER-PIERCING_AMMO_POWER.description": "Serangan [gold]Amunisi[/gold] berikutnya memberikan +[blue]5[/blue] kerusakan dan [blue]1[/blue] [gold]Rentan[/gold].",
+  "GUNSLINGER-PIERCING_AMMO_POWER.smartDescription": "[blue]{Amount}[/blue] Serangan [gold]Amunisi[/gold] berikutnya: +[blue]5[/blue] kerusakan & [blue]1[/blue] [gold]Rentan[/gold].",
+  "GUNSLINGER-INCENDIARY_AMMO_POWER.title": "Peluru Pembakar",
+  "GUNSLINGER-INCENDIARY_AMMO_POWER.description": "Serangan [gold]Amunisi[/gold] berikutnya menerapkan [blue]4[/blue] [gold]Luka Mesiu[/gold].",
+  "GUNSLINGER-INCENDIARY_AMMO_POWER.smartDescription": "[blue]{Amount}[/blue] Serangan [gold]Amunisi[/gold] berikutnya: [blue]4[/blue] [gold]Luka Mesiu[/gold].",
+  "GUNSLINGER-POWDER_BURN_POWER.title": "Luka Mesiu",
+  "GUNSLINGER-POWDER_BURN_POWER.description": "Akhir giliran: menerima kerusakan setara tumpukan lalu berkurang separuh. Kena [gold]Peluru Terakhir[/gold]: meledak [blue]2x[/blue]!",
+  "GUNSLINGER-POWDER_BURN_POWER.smartDescription": "Akhir giliran: [blue]{Amount}[/blue] kerusakan lalu separuh. [gold]Peluru Terakhir[/gold]: meledak [blue]2x[/blue]!",
+  "GUNSLINGER-BOUNTY_MARK_POWER.title": "Tanda Buronan",
+  "GUNSLINGER-BOUNTY_MARK_POWER.description": "Menerima kerusakan tambahan dari Serangan. Saat tewas, memberi [blue]6[/blue] [gold]Blok[/gold] dan +[blue]1[/blue] [gold]Amunisi[/gold].",
+  "GUNSLINGER-BOUNTY_MARK_POWER.smartDescription": "+[blue]{Amount}[/blue] kerusakan Serangan. Tewas: +[blue]6[/blue] [gold]Blok[/gold] & +[blue]1[/blue] [gold]Amunisi[/gold].",
+  "GUNSLINGER-BANDOLIER_POWER.title": "Sabuk Peluru Ganda",
+  "GUNSLINGER-BANDOLIER_POWER.description": "Meningkatkan maks. [gold]Amunisi[/gold] dan mengisi [blue]1[/blue] tiap awal giliran.",
+  "GUNSLINGER-BANDOLIER_POWER.smartDescription": "Maks. [gold]Amunisi[/gold] +[blue]{Amount}[/blue]. Awal giliran: +[blue]1[/blue] [gold]Amunisi[/gold].",
+  "GUNSLINGER-IRON_GRIT_POWER.title": "Darah Dingin",
+  "GUNSLINGER-IRON_GRIT_POWER.description": "Setiap kali mengisi [gold]Amunisi[/gold] atau menembakkan [gold]Peluru Terakhir[/gold], dapatkan [gold]Blok[/gold].",
+  "GUNSLINGER-IRON_GRIT_POWER.smartDescription": "Saat isi ulang atau [gold]Peluru Terakhir[/gold]: dapatkan [blue]{Amount}[/blue] [gold]Blok[/gold].",
+  "GUNSLINGER-GUNSLINGER_FORM_POWER.title": "Legenda Barat",
+  "GUNSLINGER-GUNSLINGER_FORM_POWER.description": "Awal giliran: isi [gold]Amunisi[/gold], tambah [gold]Picu Sensitif[/gold], dan muat peluru khusus.",
+  "GUNSLINGER-GUNSLINGER_FORM_POWER.smartDescription": "Awal giliran: +[blue]2[/blue]x[blue]{Amount}[/blue] [gold]Amunisi[/gold], +[blue]{Amount}[/blue] [gold]Picu Sensitif[/gold] & peluru khusus."
+}

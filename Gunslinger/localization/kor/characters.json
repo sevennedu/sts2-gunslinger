@@ -1,0 +1,18 @@
+{
+  "GUNSLINGER-GUNSLINGER.title": "총잡이",
+  "GUNSLINGER-GUNSLINGER.titleObject": "총잡이",
+  "GUNSLINGER-GUNSLINGER.shortTitle": "총잡이",
+  "GUNSLINGER-GUNSLINGER.description": "잿빛 황무지에서 온 냉혹한 현상금 사냥꾼입니다.\n6연발 리볼버의 탄환을 계산해 치명적인 마지막 탄환과 빠른 재장전을 구사합니다.",
+  "GUNSLINGER-GUNSLINGER.pronounObject": "그",
+  "GUNSLINGER-GUNSLINGER.possessiveAdjective": "그의",
+  "GUNSLINGER-GUNSLINGER.pronounPossessive": "그의 것",
+  "GUNSLINGER-GUNSLINGER.pronounSubject": "그",
+  "GUNSLINGER-GUNSLINGER.goldMonologue": "[sine]동전 한 닢이면 납탄과 화약을 더 살 수 있지...[/sine]",
+  "GUNSLINGER-GUNSLINGER.eventDeathPrevention": "아직 죽을 때가 아니야. 약실에 한 발 남았다.",
+  "GUNSLINGER-GUNSLINGER.aromaPrinciple": "[sine][gold]여섯 약실, 여섯 무덤. 마지막 한 발은 빗나가지 않는다.[/gold][/sine]",
+  "GUNSLINGER-GUNSLINGER.cardsModifierTitle": "총잡이 카드",
+  "GUNSLINGER-GUNSLINGER.cardsModifierDescription": "보상과 상점에 총잡이 카드가 등장합니다.",
+  "GUNSLINGER-GUNSLINGER.banter.alive.endTurnPing": "빨리 뽑아라, 파트너.",
+  "GUNSLINGER-GUNSLINGER.banter.dead.endTurnPing": "...",
+  "GUNSLINGER-GUNSLINGER.bestiaryQuote": "현상수배지 하나 또 지웠군."
+}

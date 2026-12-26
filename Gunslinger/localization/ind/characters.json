@@ -1,0 +1,18 @@
+{
+  "GUNSLINGER-GUNSLINGER.title": "Sang Penembak",
+  "GUNSLINGER-GUNSLINGER.titleObject": "Sang Penembak",
+  "GUNSLINGER-GUNSLINGER.shortTitle": "Penembak",
+  "GUNSLINGER-GUNSLINGER.description": "Pemburu hadiah tanpa ampun dari tanah abu.\nMenghitung setiap peluru di silinder enam pelurunya untuk melancarkan Peluru Terakhir dan Isi Cepat.",
+  "GUNSLINGER-GUNSLINGER.pronounObject": "dia",
+  "GUNSLINGER-GUNSLINGER.possessiveAdjective": "-nya",
+  "GUNSLINGER-GUNSLINGER.pronounPossessive": "miliknya",
+  "GUNSLINGER-GUNSLINGER.pronounSubject": "dia",
+  "GUNSLINGER-GUNSLINGER.goldMonologue": "[sine]Setiap koin membeli lebih banyak timah dan mesiu...[/sine]",
+  "GUNSLINGER-GUNSLINGER.eventDeathPrevention": "Belum waktuku. Masih ada satu peluru tersisa.",
+  "GUNSLINGER-GUNSLINGER.aromaPrinciple": "[sine][gold]Enam bilik. Enam kuburan. Tembakan terakhir menentukan.[/gold][/sine]",
+  "GUNSLINGER-GUNSLINGER.cardsModifierTitle": "Kartu Penembak",
+  "GUNSLINGER-GUNSLINGER.cardsModifierDescription": "Kartu Penembak kini muncul di hadiah dan toko.",
+  "GUNSLINGER-GUNSLINGER.banter.alive.endTurnPing": "Cabut cepat, kawan.",
+  "GUNSLINGER-GUNSLINGER.banter.dead.endTurnPing": "...",
+  "GUNSLINGER-GUNSLINGER.bestiaryQuote": "Satu buronan lagi selesai."
+}

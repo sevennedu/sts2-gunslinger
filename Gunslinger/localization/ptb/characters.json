@@ -1,0 +1,18 @@
+{
+  "GUNSLINGER-GUNSLINGER.title": "O Pistoleiro",
+  "GUNSLINGER-GUNSLINGER.titleObject": "O Pistoleiro",
+  "GUNSLINGER-GUNSLINGER.shortTitle": "Pistoleiro",
+  "GUNSLINGER-GUNSLINGER.description": "Um caçador de recompensas implacável das terras cinzentas.\nConta cada bala do seu revólver de seis câmaras para encaixar tiros fatais de Última Bala e Recargas Rápidas.",
+  "GUNSLINGER-GUNSLINGER.pronounObject": "ele",
+  "GUNSLINGER-GUNSLINGER.possessiveAdjective": "seu",
+  "GUNSLINGER-GUNSLINGER.pronounPossessive": "dele",
+  "GUNSLINGER-GUNSLINGER.pronounSubject": "ele",
+  "GUNSLINGER-GUNSLINGER.goldMonologue": "[sine]Cada moeda compra mais chumbo e pólvora...[/sine]",
+  "GUNSLINGER-GUNSLINGER.eventDeathPrevention": "Ainda não chegou minha hora. Resta uma bala na agulha.",
+  "GUNSLINGER-GUNSLINGER.aromaPrinciple": "[sine][gold]Seis câmaras. Seis covas. A última bala nunca erra.[/gold][/sine]",
+  "GUNSLINGER-GUNSLINGER.cardsModifierTitle": "Cartas do Pistoleiro",
+  "GUNSLINGER-GUNSLINGER.cardsModifierDescription": "Cartas do Pistoleiro agora aparecerão em recompensas e lojas.",
+  "GUNSLINGER-GUNSLINGER.banter.alive.endTurnPing": "Saca logo, parceiro.",
+  "GUNSLINGER-GUNSLINGER.banter.dead.endTurnPing": "...",
+  "GUNSLINGER-GUNSLINGER.bestiaryQuote": "Mais um cartaz de procurado riscado."
+}

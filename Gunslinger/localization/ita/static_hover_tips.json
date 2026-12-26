@@ -1,0 +1,8 @@
+{
+  "GUNSLINGER-AMMO.title": "Munizioni (Tamburo)",
+  "GUNSLINGER-AMMO.description": "Colpi caricati nel revolver (massimo base [blue]6[/blue]). Gli attacchi da fuoco spendono [gold]Munizioni[/gold]. Il tamburo persiste tra i turni.",
+  "GUNSLINGER-LAST_CHAMBER.title": "Ultima Pallottola",
+  "GUNSLINGER-LAST_CHAMBER.description": "Si attiva quando una carta spende l'ultimo colpo del tamburo, portando le [gold]Munizioni[/gold] a [blue]0[/blue].",
+  "GUNSLINGER-EMPTY_CYLINDER.title": "Tamburo Vuoto",
+  "GUNSLINGER-EMPTY_CYLINDER.description": "Bonus Ricarica Rapida attivato giocando la carta con [blue]0[/blue] [gold]Munizioni[/gold]."
+}

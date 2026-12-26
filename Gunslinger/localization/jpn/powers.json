@@ -1,0 +1,23 @@
+{
+  "GUNSLINGER-PIERCING_AMMO_POWER.title": "徹甲弾",
+  "GUNSLINGER-PIERCING_AMMO_POWER.description": "[gold]弾薬[/gold]を消費する次のアタックはダメージ+[blue]5[/blue]、さらに[gold]弱体[/gold][blue]1[/blue]を付与する。",
+  "GUNSLINGER-PIERCING_AMMO_POWER.smartDescription": "次の[blue]{Amount}[/blue]回の[gold]弾薬[/gold]アタック：ダメージ+[blue]5[/blue]、[gold]弱体[/gold][blue]1[/blue]付与。",
+  "GUNSLINGER-INCENDIARY_AMMO_POWER.title": "焼夷弾",
+  "GUNSLINGER-INCENDIARY_AMMO_POWER.description": "[gold]弾薬[/gold]を消費する次のアタックは[gold]火薬燃焼[/gold][blue]4[/blue]を付与する。",
+  "GUNSLINGER-INCENDIARY_AMMO_POWER.smartDescription": "次の[blue]{Amount}[/blue]回の[gold]弾薬[/gold]アタック：[gold]火薬燃焼[/gold][blue]4[/blue]を付与。",
+  "GUNSLINGER-POWDER_BURN_POWER.title": "火薬燃焼",
+  "GUNSLINGER-POWDER_BURN_POWER.description": "ターン終了時、数値分のダメージを受けて半減。[gold]ラストバレット[/gold]を受けると即座に[blue]2倍[/blue]ダメージで爆発！",
+  "GUNSLINGER-POWDER_BURN_POWER.smartDescription": "ターン終了時[blue]{Amount}[/blue]ダメージを受け半減。[gold]ラストバレット[/gold]命中時：[blue]2倍[/blue]爆発！",
+  "GUNSLINGER-BOUNTY_MARK_POWER.title": "賞金首の刻印",
+  "GUNSLINGER-BOUNTY_MARK_POWER.description": "アタックから追加ダメージを受ける。倒された時、[blue]6[/blue][gold]ブロック[/gold]と[gold]弾薬[/gold]+[blue]1[/blue]を与える。",
+  "GUNSLINGER-BOUNTY_MARK_POWER.smartDescription": "被アタックダメージ+[blue]{Amount}[/blue]。死亡時：[blue]6[/blue][gold]ブロック[/gold]と[gold]弾薬[/gold]+[blue]1[/blue]。",
+  "GUNSLINGER-BANDOLIER_POWER.title": "二連弾帯",
+  "GUNSLINGER-BANDOLIER_POWER.description": "最大[gold]弾薬[/gold]が増加し、毎ターン開始時に[gold]弾薬[/gold]を[blue]1[/blue]装填する。",
+  "GUNSLINGER-BANDOLIER_POWER.smartDescription": "最大[gold]弾薬[/gold]+[blue]{Amount}[/blue]。ターン開始時：[gold]弾薬[/gold]+[blue]1[/blue]。",
+  "GUNSLINGER-IRON_GRIT_POWER.title": "不屈の胆力",
+  "GUNSLINGER-IRON_GRIT_POWER.description": "[gold]弾薬[/gold]を装填するか[gold]ラストバレット[/gold]を放つたび、[gold]ブロック[/gold]を得る。",
+  "GUNSLINGER-IRON_GRIT_POWER.smartDescription": "装填または[gold]ラストバレット[/gold]時、[blue]{Amount}[/blue][gold]ブロック[/gold]を得る。",
+  "GUNSLINGER-GUNSLINGER_FORM_POWER.title": "西部の伝説",
+  "GUNSLINGER-GUNSLINGER_FORM_POWER.description": "ターン開始時、[gold]弾薬[/gold]を装填し、[gold]ヘアトリガー[/gold]と特殊弾を得る。",
+  "GUNSLINGER-GUNSLINGER_FORM_POWER.smartDescription": "ターン開始時：[gold]弾薬[/gold]+[blue]2[/blue]x[blue]{Amount}[/blue]、[gold]ヘアトリガー[/gold]+[blue]{Amount}[/blue]、特殊弾+[blue]{Amount}[/blue]。"
+}

@@ -1,0 +1,18 @@
+{
+  "GUNSLINGER-GUNSLINGER.title": "Rewolwerowiec",
+  "GUNSLINGER-GUNSLINGER.titleObject": "Rewolwerowiec",
+  "GUNSLINGER-GUNSLINGER.shortTitle": "Rewolwerowiec",
+  "GUNSLINGER-GUNSLINGER.description": "Bezlitosny łowca nagród z popielnych pustkowi.\nLiczy każdy nabój w sześciostrzałowym bębenku, by wyprowadzać Ostatni Nabój i Szybkie Przeładowania.",
+  "GUNSLINGER-GUNSLINGER.pronounObject": "niego",
+  "GUNSLINGER-GUNSLINGER.possessiveAdjective": "jego",
+  "GUNSLINGER-GUNSLINGER.pronounPossessive": "jego",
+  "GUNSLINGER-GUNSLINGER.pronounSubject": "on",
+  "GUNSLINGER-GUNSLINGER.goldMonologue": "[sine]Każda moneta kupi więcej ołowiu i prochu...[/sine]",
+  "GUNSLINGER-GUNSLINGER.eventDeathPrevention": "Jeszcze nie mój czas. Został nabój w komorze.",
+  "GUNSLINGER-GUNSLINGER.aromaPrinciple": "[sine][gold]Sześć komór. Sześć grobów. Ostatni strzał przesądza.[/gold][/sine]",
+  "GUNSLINGER-GUNSLINGER.cardsModifierTitle": "Karty Rewolwerowca",
+  "GUNSLINGER-GUNSLINGER.cardsModifierDescription": "Karty Rewolwerowca pojawią się w nagrodach i sklepach.",
+  "GUNSLINGER-GUNSLINGER.banter.alive.endTurnPing": "Dobywaj szybko, partnerze.",
+  "GUNSLINGER-GUNSLINGER.banter.dead.endTurnPing": "...",
+  "GUNSLINGER-GUNSLINGER.bestiaryQuote": "Kolejna nagroda odebrana."
+}

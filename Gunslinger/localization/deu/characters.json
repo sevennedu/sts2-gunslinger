@@ -1,0 +1,18 @@
+{
+  "GUNSLINGER-GUNSLINGER.title": "Der Revolverheld",
+  "GUNSLINGER-GUNSLINGER.titleObject": "Der Revolverheld",
+  "GUNSLINGER-GUNSLINGER.shortTitle": "Revolverheld",
+  "GUNSLINGER-GUNSLINGER.description": "Ein unerbittlicher Kopfgeldjäger aus dem Ascheland.\nZählt jede Kugel seiner Sechsschuss-Trommel für tödliche Letzte-Kugel-Treffer und Schnellnachladungen.",
+  "GUNSLINGER-GUNSLINGER.pronounObject": "ihn",
+  "GUNSLINGER-GUNSLINGER.possessiveAdjective": "sein",
+  "GUNSLINGER-GUNSLINGER.pronounPossessive": "seiner",
+  "GUNSLINGER-GUNSLINGER.pronounSubject": "er",
+  "GUNSLINGER-GUNSLINGER.goldMonologue": "[sine]Jede Münze kauft mehr Blei und Pulver...[/sine]",
+  "GUNSLINGER-GUNSLINGER.eventDeathPrevention": "Noch nicht meine Zeit. Eine Kugel ist noch in der Kammer.",
+  "GUNSLINGER-GUNSLINGER.aromaPrinciple": "[sine][gold]Sechs Kammern. Sechs Gräber. Der letzte Schuss sitzt.[/gold][/sine]",
+  "GUNSLINGER-GUNSLINGER.cardsModifierTitle": "Revolverheld-Karten",
+  "GUNSLINGER-GUNSLINGER.cardsModifierDescription": "Revolverheld-Karten erscheinen nun in Belohnungen und Läden.",
+  "GUNSLINGER-GUNSLINGER.banter.alive.endTurnPing": "Zieh schnell, Partner.",
+  "GUNSLINGER-GUNSLINGER.banter.dead.endTurnPing": "...",
+  "GUNSLINGER-GUNSLINGER.bestiaryQuote": "Noch ein Kopfgeld kassiert."
+}

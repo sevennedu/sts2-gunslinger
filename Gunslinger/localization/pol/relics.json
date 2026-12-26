@@ -1,0 +1,11 @@
+{
+  "GUNSLINGER-BRASS_PEACEMAKER.title": "Mosiężny Rozjemca",
+  "GUNSLINGER-BRASS_PEACEMAKER.description": "Zaczynasz walkę z pełnym bębenkiem [gold]Amunicji[/gold]. Pierwszy [gold]Ostatni Nabój[/gold] w każdej turze daje [blue]1[/blue] Energii i dobiera [blue]1[/blue] kartę.",
+  "GUNSLINGER-BRASS_PEACEMAKER.flavor": "Sześć nacięć na lufie i miejsce na kolejne.",
+  "GUNSLINGER-LUCKY_SPUR.title": "Szczęśliwa Ostroga",
+  "GUNSLINGER-LUCKY_SPUR.description": "Na początku tury, jeśli masz [blue]2[/blue] lub mniej [gold]Amunicji[/gold], przeładuj [blue]2[/blue] i zyskaj [blue]{Block}[/blue] pkt. [gold]Bloku[/gold].",
+  "GUNSLINGER-LUCKY_SPUR.flavor": "Dzwoni dość głośno, by ostrzec głupców.",
+  "GUNSLINGER-OBSIDIAN_CYLINDER.title": "Obsydianowy Bębenek",
+  "GUNSLINGER-OBSIDIAN_CYLINDER.description": "Zwiększa maks. [gold]Amunicję[/gold] o [blue]2[/blue]. Zaczynasz walkę z [blue]2[/blue] [gold]Nabojami Przebijającymi[/gold].",
+  "GUNSLINGER-OBSIDIAN_CYLINDER.flavor": "Wykuty z wulkanicznego szkła Iglicy."
+}

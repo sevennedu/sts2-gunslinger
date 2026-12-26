@@ -1,0 +1,11 @@
+{
+  "GUNSLINGER-BRASS_PEACEMAKER.title": "Peacemaker Kuningan",
+  "GUNSLINGER-BRASS_PEACEMAKER.description": "Mulai pertarungan dengan [gold]Amunisi[/gold] penuh. Pertama kali tiap giliran kamu menembakkan [gold]Peluru Terakhir[/gold], dapatkan [blue]1[/blue] Energi dan ambil [blue]1[/blue] kartu.",
+  "GUNSLINGER-BRASS_PEACEMAKER.flavor": "Enam torehan di larasnya—dan masih banyak ruang tersisa.",
+  "GUNSLINGER-LUCKY_SPUR.title": "Taji Keberuntungan",
+  "GUNSLINGER-LUCKY_SPUR.description": "Awal giliran, jika memiliki [blue]2[/blue] atau kurang [gold]Amunisi[/gold], isi ulang [blue]2[/blue] dan dapatkan [blue]{Block}[/blue] [gold]Blok[/gold].",
+  "GUNSLINGER-LUCKY_SPUR.flavor": "Bergemerincing cukup keras untuk memperingatkan orang bodoh.",
+  "GUNSLINGER-OBSIDIAN_CYLINDER.title": "Silinder Obsidian",
+  "GUNSLINGER-OBSIDIAN_CYLINDER.description": "Meningkatkan maks. [gold]Amunisi[/gold] sebesar [blue]2[/blue]. Mulai pertarungan dengan [blue]2[/blue] [gold]Peluru Penembus[/gold].",
+  "GUNSLINGER-OBSIDIAN_CYLINDER.flavor": "Ditempa dari kaca vulkanik Menara."
+}

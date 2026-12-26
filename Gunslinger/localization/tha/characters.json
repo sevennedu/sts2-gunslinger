@@ -1,0 +1,18 @@
+{
+  "GUNSLINGER-GUNSLINGER.title": "มือปืน",
+  "GUNSLINGER-GUNSLINGER.titleObject": "มือปืน",
+  "GUNSLINGER-GUNSLINGER.shortTitle": "มือปืน",
+  "GUNSLINGER-GUNSLINGER.description": "นักล่าค่าหัวผู้ไร้ความปรานีจากแดนเถ้าถ่าน\nนับกระสุนทุกนัดในลูกโม่หกนัดเพื่อปลดปล่อยกระสุนนัดสุดท้ายและการรีโหลดไว",
+  "GUNSLINGER-GUNSLINGER.pronounObject": "เขา",
+  "GUNSLINGER-GUNSLINGER.possessiveAdjective": "ของเขา",
+  "GUNSLINGER-GUNSLINGER.pronounPossessive": "ของเขา",
+  "GUNSLINGER-GUNSLINGER.pronounSubject": "เขา",
+  "GUNSLINGER-GUNSLINGER.goldMonologue": "[sine]ทุกเหรียญซื้อตะกั่วและดินปืนเพิ่มได้...[/sine]",
+  "GUNSLINGER-GUNSLINGER.eventDeathPrevention": "ยังไม่ถึงเวลาของข้า ยังเหลือกระสุนในรังเพลิงอีกนัด",
+  "GUNSLINGER-GUNSLINGER.aromaPrinciple": "[sine][gold]หกรังเพลิง หกหลุมศพ นัดสุดท้ายไม่เคยพลาด[/gold][/sine]",
+  "GUNSLINGER-GUNSLINGER.cardsModifierTitle": "การ์ดมือปืน",
+  "GUNSLINGER-GUNSLINGER.cardsModifierDescription": "การ์ดมือปืนจะปรากฏในรางวัลและร้านค้าแล้ว",
+  "GUNSLINGER-GUNSLINGER.banter.alive.endTurnPing": "ชักปืนไวหน่อยคู่หู",
+  "GUNSLINGER-GUNSLINGER.banter.dead.endTurnPing": "...",
+  "GUNSLINGER-GUNSLINGER.bestiaryQuote": "เก็บค่าหัวได้อีกราย"
+}

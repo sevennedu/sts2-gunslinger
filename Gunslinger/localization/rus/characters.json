@@ -1,0 +1,18 @@
+{
+  "GUNSLINGER-GUNSLINGER.title": "Стрелок",
+  "GUNSLINGER-GUNSLINGER.titleObject": "Стрелок",
+  "GUNSLINGER-GUNSLINGER.shortTitle": "Стрелок",
+  "GUNSLINGER-GUNSLINGER.description": "Безжалостный охотник за головами из пепельных пустошей.\nСчитает каждый патрон в шестизарядном барабане, чтобы проводить сокрушительный Последний патрон и Быструю перезарядку.",
+  "GUNSLINGER-GUNSLINGER.pronounObject": "него",
+  "GUNSLINGER-GUNSLINGER.possessiveAdjective": "его",
+  "GUNSLINGER-GUNSLINGER.pronounPossessive": "его",
+  "GUNSLINGER-GUNSLINGER.pronounSubject": "он",
+  "GUNSLINGER-GUNSLINGER.goldMonologue": "[sine]Каждая монета купит больше свинца и пороха...[/sine]",
+  "GUNSLINGER-GUNSLINGER.eventDeathPrevention": "Мое время еще не пришло. В барабане остался патрон.",
+  "GUNSLINGER-GUNSLINGER.aromaPrinciple": "[sine][gold]Шесть камор. Шесть могил. Последний выстрел решает всё.[/gold][/sine]",
+  "GUNSLINGER-GUNSLINGER.cardsModifierTitle": "Карты Стрелка",
+  "GUNSLINGER-GUNSLINGER.cardsModifierDescription": "Карты Стрелка теперь появляются в наградах и магазинах.",
+  "GUNSLINGER-GUNSLINGER.banter.alive.endTurnPing": "Выхватывай быстрее, напарник.",
+  "GUNSLINGER-GUNSLINGER.banter.dead.endTurnPing": "...",
+  "GUNSLINGER-GUNSLINGER.bestiaryQuote": "Еще одна награда закрыта."
+}

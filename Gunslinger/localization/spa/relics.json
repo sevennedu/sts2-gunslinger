@@ -1,0 +1,11 @@
+{
+  "GUNSLINGER-BRASS_PEACEMAKER.title": "Pacificador de Latón",
+  "GUNSLINGER-BRASS_PEACEMAKER.description": "Inicia cada combate con el tambor lleno de [gold]Munición[/gold]. La primera vez cada turno que dispares tu [gold]Última Bala[/gold], gana [blue]1[/blue] de Energía y roba [blue]1[/blue] carta.",
+  "GUNSLINGER-BRASS_PEACEMAKER.flavor": "Seis muescas grabadas en el cañón, con espacio para muchas más.",
+  "GUNSLINGER-LUCKY_SPUR.title": "Espuela de la Suerte",
+  "GUNSLINGER-LUCKY_SPUR.description": "Al inicio de tu turno, si tienes [blue]2[/blue] o menos de [gold]Munición[/gold], recarga [blue]2[/blue] de [gold]Munición[/gold] y gana [blue]{Block}[/blue] de [gold]Bloqueo[/gold].",
+  "GUNSLINGER-LUCKY_SPUR.flavor": "Suena lo justo para advertir a los imprudentes.",
+  "GUNSLINGER-OBSIDIAN_CYLINDER.title": "Tambor de Obsidiana",
+  "GUNSLINGER-OBSIDIAN_CYLINDER.description": "Aumenta la capacidad máxima de [gold]Munición[/gold] en [blue]2[/blue]. Inicia cada combate con [blue]2[/blue] [gold]Balas Perforantes[/gold].",
+  "GUNSLINGER-OBSIDIAN_CYLINDER.flavor": "Forjado con vidrio volcánico de la Aguja; jamás se deforma."
+}

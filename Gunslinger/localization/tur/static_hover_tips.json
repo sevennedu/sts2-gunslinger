@@ -1,0 +1,8 @@
+{
+  "GUNSLINGER-AMMO.title": "Mermi (Altıpatlar)",
+  "GUNSLINGER-AMMO.description": "Altıpatlarındaki mermiler (varsayılan maks. [blue]6[/blue]). Atış saldırıları [gold]Mermi[/gold] harcar. Top turlar arasında korunur.",
+  "GUNSLINGER-LAST_CHAMBER.title": "Son Mermi",
+  "GUNSLINGER-LAST_CHAMBER.description": "Bir kart son mermiyi harcayıp [gold]Mermi[/gold] sayısını [blue]0[/blue] yaptığında tetiklenir.",
+  "GUNSLINGER-EMPTY_CYLINDER.title": "Boş Top",
+  "GUNSLINGER-EMPTY_CYLINDER.description": "[blue]0[/blue] [gold]Mermi[/gold] varken oynandığında Hızlı Dolum bonusu verir."
+}
