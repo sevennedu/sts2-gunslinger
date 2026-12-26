@@ -22,3 +22,6 @@ Directory.Build.props
 
 # Python
 __pycache__/
+
+# Steam Workshop package
+workshop/
