@@ -67,6 +67,7 @@ public sealed class AmmoResource() : BasicCustomResource(ResourceId, -1)
 
         bool result = await base.Spend<T>(combatState, spender, amount, optional);
 
+        ChamberManager.SetAmmoSpentOn(spender, result ? before - Amount : 0);
         bool emptiedNow = result && before > 0 && Amount == 0;
         LastSpendEmptiedCylinder = emptiedNow;
         if (emptiedNow)

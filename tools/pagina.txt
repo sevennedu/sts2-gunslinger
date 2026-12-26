@@ -1,0 +1,91 @@
+[h1]The Gunslinger[/h1]
+[img]{2_gunslinger_en}[/img]
+A new character who lives and dies by his revolver. Bullets are a second resource: they stay in the cylinder between turns, and the cylinder above his head turns and empties with every shot.
+
+{total} cards, 7 relics, 3 potions, 6 Epochs to unlock, and his own animations.
+
+[h2]How it works[/h2]
+[list]
+[*][b]Ammo:[/b] shots cost Energy and bullets, from 1 to 6, or all you have. The cylinder holds 6.
+[*][b]Last Chamber:[/b] firing the final bullet triggers powerful bonuses.
+[*][b]Empty Cylinder:[/b] reload cards do more when you are completely out.
+[*][b]Never stuck:[/b] start a turn with an empty cylinder and 2 bullets load on their own.
+[/list]
+
+[h2]Special rounds[/h2]
+[img]{3_rounds_en}[/img]
+[list]
+[*][b]Piercing:[/b] 5 more damage on the first hit and 1 Vulnerable.
+[*][b]Incendiary:[/b] 4 Powder Burn. Your Last Chamber makes it explode for double damage.
+[*][b]Venom:[/b] 4 Poison.
+[*][b]Cryo:[/b] 1 Weak.
+[*][b]Storm:[/b] lightning deals 4 damage to ALL enemies.
+[/list]
+
+[h2]Ways to play[/h2]
+[img]{4_cards_en}[/img]
+[list]
+[*][b]Down to the last bullet:[/b] empty the cylinder every turn and live off Last Chamber.
+[*][b]Big cylinder:[/b] carry far more than 6 bullets and spend them on Hand Cannon, Lead Storm and Fan the Hammer.
+[*][b]Fire and powder:[/b] pile up Powder Burn and blow everything up at once.
+[*][b]Bounty hunter:[/b] mark a target, hit it many times, and collect the reward.
+[/list]
+
+[h2]Epochs[/h2]
+[img]{5_epochs_en}[/img]
+Six Epochs unlock 9 cards, 6 relics and 3 potions on the Timeline.
+[list]
+[*]Beat Act 1, Act 2 and Act 3
+[*]Defeat 15 Elites and 15 Bosses
+[*]Win on Ascension 1
+[/list]
+
+Text in all 17 game languages. Requires BaseLib. Made for Slay the Spire 2 v0.115.0 or newer.
+
+[hr][/hr]
+
+[h1]O Pistoleiro[/h1]
+[img]{2_gunslinger_pt}[/img]
+Um personagem novo que vive do seu revólver. As balas são um segundo recurso: ficam no tambor entre os turnos, e o tambor acima da cabeça dele gira e se esvazia a cada disparo.
+
+{total} cartas, 7 relíquias, 3 poções, 6 Épocas para desbloquear e animações próprias.
+
+[h2]Como funciona[/h2]
+[list]
+[*][b]Munição:[/b] tiros custam Energia e balas, de 1 a 6, ou todas as que você tiver. No tambor cabem 6.
+[*][b]Última Bala:[/b] disparar a última bala ativa bônus poderosos.
+[*][b]Tambor Vazio:[/b] cartas de recarga rendem mais quando você está sem balas.
+[*][b]Nunca fica parado:[/b] se o turno começar com o tambor vazio, 2 balas entram sozinhas.
+[/list]
+
+[h2]Munições especiais[/h2]
+[img]{3_rounds_pt}[/img]
+[list]
+[*][b]Perfurante:[/b] 5 de dano a mais no primeiro acerto e 1 de Vulnerável.
+[*][b]Incendiária:[/b] 4 de Pólvora Viva. A Última Bala faz tudo explodir com o dobro do dano.
+[*][b]Venenosa:[/b] 4 de Veneno.
+[*][b]De gelo:[/b] 1 de Fraqueza.
+[*][b]De raio:[/b] o raio causa 4 de dano a TODOS os inimigos.
+[/list]
+
+[h2]Jeitos de jogar[/h2]
+[img]{4_cards_pt}[/img]
+[list]
+[*][b]Até a última bala:[/b] esvazie o tambor todo turno e viva da Última Bala.
+[*][b]Tambor grande:[/b] carregue bem mais de 6 balas e gaste com Canhão de Mão, Tempestade de Chumbo e Descarregar o Tambor.
+[*][b]Fogo e pólvora:[/b] acumule Pólvora Viva e exploda tudo de uma vez.
+[*][b]Caçador de recompensas:[/b] marque o alvo, acerte várias vezes e receba o prêmio.
+[/list]
+
+[h2]Épocas[/h2]
+[img]{5_epochs_pt}[/img]
+Seis Épocas liberam 9 cartas, 6 relíquias e 3 poções na Linha do Tempo.
+[list]
+[*]Vença o Ato 1, o Ato 2 e o Ato 3
+[*]Derrote 15 Elites e 15 Chefes
+[*]Vença na Ascensão 1
+[/list]
+
+Textos nos 17 idiomas do jogo. Requer o BaseLib. Feito para Slay the Spire 2 v0.115.0 ou mais novo.
+
+[url=https://github.com/sevennedu/sts2-gunslinger]Source code / Código-fonte[/url]

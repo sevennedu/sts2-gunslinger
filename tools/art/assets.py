@@ -2,13 +2,14 @@
 
 Usage: python tools/art/assets.py [cards] [icons] [epochs]   (no argument = everything)
 """
+import math
 import os
 import sys
 
 from PIL import Image, ImageFilter
 
 import props as P
-from cards import AIM, CARDS, CYAN, READY, YEL, R, burst, card, crate, desert, face, flames, hero, obj, silhouette, sparks, swirl, trail
+from cards import AIM, CARDS, CYAN, FROST, READY, SHOCK, VENOM, YEL, R, barrels, bolt, burst, card, crate, desert, face, flames, hero, obj, silhouette, sparks, swirl, trail
 from gunslinger import MUZZLE, joints, revolver
 from svg import INK, circle, g, line, render, shape, star
 
@@ -122,6 +123,25 @@ POWERS = {
     "powder_trail_power": lambda: shape("M-210,150 C-120,70 -60,170 40,100 C100,60 130,80 200,30 L210,86 C140,110 120,110 70,150 C-40,220 -110,130 -190,200Z", "#3a3040", w=9) + g(P.flame(250, 150), -120, 150) + g(P.flame(170, 110), -10, 146) + g(P.flash(R(3)), 130, 60, s=.75),
     "desperado_power": lambda: face(0, 0, .5),
     "power": lambda: P.cylinder(6, w=7),
+    "venom_ammo_power": lambda: g(P.bullet(w=8, **VENOM), 0, -30, -90, 1.7) + "".join(shape(f"M{x},{y} C{x - 34},{y + 56} {x + 34},{y + 56} {x},{y}Z", "#a8f02e", w=8) for x, y in ((-90, 60), (90, 80))),
+    "cryo_ammo_power": lambda: shape(star(0, 0, 200, 52, 6, R(1), .02), "#c8f4ff", w=9) + g(P.bullet(w=8, **FROST), 0, 0, -60, 1.6),
+    "storm_ammo_power": lambda: g(P.bullet(w=8, **SHOCK), -60, 10, -90, 1.6) + bolt(80, -190, .92, 6),
+    "concentrated_fire_power": lambda: shape(star(0, 0, 150, 84, 12, R(4), .1), "#ff7a1e", w=9) + g(P.crosshair(150, "#fff6b0", 20), 0, 0),
+    "hail_of_bullets_power": lambda: "".join(trail(x - 20, y - 40, 64, 170, 26, ("#ff7a1e", "#ffd23e", "#fffbe0")) + g(P.slug(w=9), x, y, 64, 1.0) for x, y in ((-110, 40), (30, -10), (150, 90))),
+    "gatling_power": lambda: g(barrels(), 30, 0, -8, .75),
+    "lead_frenzy_power": lambda: "".join(g(P.slug(w=8), math.cos(a) * 120, math.sin(a) * 120, math.degrees(a), 1.1) for a in (-2.36, -.78, .78, 2.36)) + shape(star(0, 0, 100, 52, 9, R(2), .2), "#ff5a7a", w=8),
+    "bounty_hunter_power": lambda: g(P.poster(g(P.crosshair(62, "#d8261e", 15), 6, 10), holes=()), -40, 0, -10) + g(P.badge(w=8), 100, 90, 10, .62),
+}
+
+
+MZ = joints(AIM, MUZZLE)
+EPOCHS = {
+    2: lambda: burst("#5a0e14", "#a82420", "#f0662a", 430, 330, 20, seed=62) + face(410, 390, .95) + sparks(62, 560, 320, 520, 26),
+    3: lambda: desert("#17305a", "#3a78a8", "#122248", "#0a1430", "#e8f4ff", 740, 210, 80, seed=63) + "".join(shape(f"M{x},{y} l{w},-6 l{w * .2:.0f},14 l{-w * .7:.0f},10 l{-w * .5:.0f},-8Z", "#0a1430", w=0) for x, y, w in ((520, 690, 60), (600, 660, 50), (670, 634, 42), (730, 612, 34), (780, 594, 28))) + hero(300, 690, 1.65, READY, light=CYAN) + sparks(63, 560, 240, 480, 26, ("#ffffff", CYAN)),
+    4: lambda: swirl("#123a1e", "#2a7a34", "#7ac83a", 64) + crate(500, 640, 1.7) + obj(POTIONS["snake_oil"](), 500, 330, -6, 1.35, light="#f4ffb0") + obj(POTIONS["gunpowder_tonic"](), 240, 400, -16, .95) + obj(dynamite(), 770, 400, 14, .95) + sparks(64, 500, 300, 480, 22, ("#e0ffb0", YEL)),
+    5: lambda: burst("#3a0a0c", "#8e1e14", "#ff6a1e", 520, 380, 22, seed=65) + flames(range(20, 1000, 120), 730, 430, 190, 7) + g(P.flash(R(13), n=13), 600, 320, s=1.9) + obj(P.keg(), 590, 430, 12, 1.35, shade=18) + silhouette(240, 720, 1.5, pose=READY, edge="#ffd23e") + flames((60, 330, 520, 760, 930), 760, 230, 150, 9),
+    6: lambda: burst("#4a2a08", "#b87a1a", "#ffe690", 500, 360, 30, seed=66) + obj(P.cylinder(5, w=5, rot=0), 500, 360, 0, 2.5, shade=16) + obj(P.bullet(w=4, **GOLD_KW), 520, 330, -38, 2.5, light="#ffffff", shade=8) + sparks(66, 520, 340, 500, 30),
+    7: lambda: desert("#b83a18", "#ff9a2e", "#6e2018", "#260a12", "#fff0a0", 500, 330, 170, seed=67) + hero(190, 700, 1.6, AIM) + silhouette(830, 700, 1.6, flip=-1, pose=AIM, dx=5, edge="#ff5a3a") + g(P.flash(R(5)), 190 + 1.6 * MZ[0], 700 + 1.6 * MZ[1], s=.42) + g(P.flash(R(6), ("#8e0c14", "#ff3a2a", "#ffd0a0")), 830 - 1.6 * MZ[0], 700 + 1.6 * MZ[1], s=.42) + sparks(67, 500, 330, 380, 20),
 }
 
 

@@ -26,3 +26,7 @@ __pycache__/
 # Steam Workshop package
 workshop/
 mod-uploader.log
+
+# Built by tools/pagina.py
+preview/pagina/
+preview/steam.html

@@ -3,7 +3,7 @@ import math
 import random
 
 import props as P
-from gunslinger import BRASS, BRASS_D, BRASS_L, MUZZLE, figure, joints, glove_on_gun, revolver
+from gunslinger import BRASS, BRASS_D, BRASS_L, EYES, MUZZLE, figure, joints, glove_on_gun, revolver
 from svg import INK, circle, g, line, lit, pts, shape, star
 
 W, H = 1000, 760
@@ -75,7 +75,7 @@ def trail(x, y, ang, length, w, colors):
 
 def gun(x, y, rot=0, s=2.2, flip=1, hand=True, light=YEL, fire=True, fl=1.0, metal=None, dx=-5):
     art = revolver(**({"metal": metal} if metal else {}), w=3.4) + (glove_on_gun(3.4) if hand else "")
-    sleeve = shape("M24,86 L-40,60 L-190,20 L-230,150 L-60,176 L20,156Z", "#6b4632", [("M-240,110 L30,136 L30,190 L-240,190Z", "#3c2622"), ("M-190,20 L24,86 L20,98 L-196,44Z", "#a87a54")], w=3.4) if hand else ""
+    sleeve = shape("M24,86 L-40,60 L-190,20 L-230,150 L-60,176 L20,156Z", "#7a4a2e", [("M-240,110 L30,136 L30,190 L-240,190Z", "#42251f"), ("M-190,20 L24,86 L20,98 L-196,44Z", "#b0723f")], w=3.4) if hand else ""
     body = lit(g(sleeve + art, -150, -80), color=light, dx=dx, dy=4, shade=12)
     f = g(P.flash(random.Random(int(abs(x + y + rot)))), 172, -31, 0, fl, fl * 1.25) if fire else ""
     return f'<g transform="translate({x},{y}) rotate({rot}) scale({s},{s * flip})">{body}{f}</g>'
@@ -95,24 +95,9 @@ def silhouette(x, y, s, flip=1, pose=None, color=INK, edge=YEL, dx=-5):
 
 def face(x, y, s=1.0, light=YEL, dx=-7):
     """Close-up of the head: the character's signature portrait. Roughly 700 wide at s=1, chin at (0, 150)."""
-    hat, hd, hl = "#4d3431", "#2a1a1e", "#7a5442"
-    a = shape("M-330,420 C-320,220 -200,170 0,170 C200,170 330,220 350,420Z", "#6b4632", [("M-340,420 L-320,150 L-120,150 L-190,420Z", "#3c2622"), ("M170,160 L360,240 L360,420 L240,420Z", "#a87a54")], w=7)
-    a += shape("M-150,-70 L175,-70 C182,-20 205,0 218,34 C222,52 196,56 194,74 C196,120 170,172 90,190 C0,204 -110,170 -140,60Z", "#9a6348",
-               [("M-170,-90 L230,-90 L230,14 L196,28 L150,22 L70,34 L0,20 L-60,40 L-90,200 L-170,200Z", "#1d121b"), ("M-60,40 L0,24 L40,60 L10,200 L-100,200Z", "#5c3436"), ("M110,96 L200,84 L170,170 L90,196Z", "#6b3f36"), ("M160,30 L216,34 L200,56 L170,52Z", "#c98a62")], w=7)
-    a += line("M112,104 L186,98", INK, 8) + line("M60,150 L76,128 M92,158 L104,134 M128,160 L134,138", "#3a2028", 5)
-    a += line("M150,102 L292,126", INK, 30) + line("M152,102 L288,125", "#8a5a38", 19) + line("M156,96 L250,111", "#b98456", 5) + circle(294, 126, 15, "#ff6a1e", INK, 5) + circle(297, 122, 7, "#ffe08a")
-    eyes = shape("M36,-6 L118,-12 L128,16 L84,22 L52,14Z", "#ff8a1e", [("M50,-4 L118,-10 L122,8 L70,12Z", "#ffd84a"), ("M84,-8 L104,-9 L104,8 L88,9Z", "#fffbe0")], ol="#7a2a10", w=5) + \
-        shape("M160,-8 L200,-10 L200,14 L172,18Z", "#ff8a1e", [("M166,-6 L200,-8 L200,6 L174,9Z", "#ffd84a")], ol="#7a2a10", w=5)
-    a += shape("M-200,120 C-120,200 90,210 214,120 C262,170 250,240 170,280 C60,330 -110,310 -200,260 C-250,210 -240,160 -200,120Z", "#b32a2c",
-               [("M-260,250 C-100,300 100,290 260,200 L260,340 L-260,340Z", "#6c1420"), ("M0,196 C90,200 170,170 216,124 L240,160 C170,220 80,236 0,222Z", "#e0553c"), ("M-210,170 C-150,240 -60,262 30,262 L20,284 C-90,282 -190,246 -230,196Z", "#6c1420")], w=7)
-    a += shape("M-190,-60 C-220,-230 -190,-350 -90,-340 C-30,-334 0,-290 40,-296 C100,-306 140,-352 190,-300 C240,-240 232,-140 236,-56Z", hat,
-               [("M-240,-370 L-110,-350 L-90,-50 L-240,-50Z", hd), ("M120,-340 L250,-300 L250,-50 L180,-50Z", hl), ("M-30,-330 L26,-296 L44,-190 L-20,-230Z", hd)], w=7)
-    a += shape("M-196,-112 C-60,-84 100,-84 236,-108 L240,-48 L-194,-44Z", "#b32a2c", [("M-210,-120 L-60,-92 L-60,-40 L-210,-40Z", "#6c1420"), ("M120,-98 L240,-110 L240,-84 L120,-76Z", "#e0553c")], w=6)
-    a += "".join(circle(q, -72 - (6 if abs(q) > 90 else 0), 12, BRASS, INK, 5) + circle(q - 3, -76 - (6 if abs(q) > 90 else 0), 4, BRASS_L) for q in (-130, -40, 50, 140, 210))
-    a += shape("M-470,-150 C-340,-56 -150,-66 20,-62 C200,-58 380,-66 540,-184 C520,-50 290,26 40,24 C-210,22 -420,-24 -470,-150Z", hat,
-               [("M-490,-170 C-370,-20 -170,-10 -60,-6 L-60,50 L-490,50Z", hd), ("M230,-54 C360,-68 470,-116 540,-184 L540,-120 C460,-40 330,-10 230,0Z", hl), ("M-180,-8 C0,24 250,16 420,-58 L360,40 L-180,40Z", "#1d1016")], w=7)
-    glow = circle(84, 4, 70, "#ff9a1e", extra='filter="url(#blur12)" opacity=".55"') + circle(182, 4, 44, "#ff9a1e", extra='filter="url(#blur12)" opacity=".5"')
-    return f'<g transform="translate({x},{y}) scale({s})">{lit(a, color=light, dx=dx, dy=6, shade=20)}{glow}{eyes}</g>'
+    at = lambda art: g(art, -28, 888, 0, 3.5)
+    glow = "".join(circle(cx, cy, r, "#ff9a1e", extra='filter="url(#blur12)" opacity=".5"') for cx, cy, r in ((44, -16, 56), (116, -16, 34)))
+    return f'<g transform="translate({x},{y}) scale({s})">{lit(at(figure(eyes=False, only=("arm_b", "torso", "mantle", "head", "hat"))), color=light, dx=dx, dy=6, shade=20)}{glow}{at(EYES)}</g>'
 
 
 def obj(art, x, y, rot=0, s=1.0, light=YEL, dx=-6, shade=12):
@@ -139,6 +124,10 @@ READY = {"arm_f": 8, "fore_f": 44, "gun": 22, "arm_b": 6, "fore_b": -12}
 CROUCH = {"body": (10, 4, 44), "arm_f": -60, "fore_f": 50, "gun": 0, "coat_l": 14, "coat_r": -12, "coat_back": 8}
 SIL = dict(zip(("body", "tip"), (P.SILVER, P.SILVER)))
 GLD = dict(zip(("body", "tip"), (P.GOLD, P.GOLD)))
+VENOM = {"body": ("#4aa03a", "#1e5a2a", "#a8e06a"), "tip": ("#c8f04a", "#6a9a1e", "#f4ffb0")}
+FROST = {"body": ("#6ac0e8", "#2a6a9a", "#d0f4ff"), "tip": ("#d8f6ff", "#7ab8d8", "#ffffff")}
+SHOCK = {"body": ("#7a5ae0", "#3a2a8a", "#c0a8ff"), "tip": ("#7af6ff", "#2a9ac0", "#ffffff")}
+FIRE = {"body": ("#e8501e", "#8e1a14", "#ff9a5a"), "tip": ("#ffc23d", "#c86a1a", "#fff0a0")}
 
 
 def flames(xs, y, h, w, seed=1, colors=None):
@@ -185,6 +174,20 @@ def strap():
     for i in range(-5, 6):
         s += g(P.bullet(w=6), i * 112, -10, -90, 1.15) + shape(f"M{i * 112 - 44},4 L{i * 112 + 44},4 L{i * 112 + 44},52 L{i * 112 - 44},52Z", "#8d5630", [(f"M{i * 112 - 44},30 L{i * 112 + 44},30 L{i * 112 + 44},54 L{i * 112 - 44},54Z", "#46281e")], w=7)
     return s
+
+
+def bolt(x, y, s=1.0, rot=0):
+    d = "M0,0 L70,0 L20,150 L96,140 L-60,420 L-10,210 L-84,220Z"
+    return g(shape(d, "#7af6ff", [("M10,0 L48,0 L-2,170 L62,164 L-40,350 L10,190 L-62,200Z", "#ffffff")], w=9), x, y, rot, s)
+
+
+def barrels():
+    s = shape("M-250,-90 L-90,-110 L-90,110 L-250,90Z", "#8a5a2a", [("M-260,20 L-80,20 L-80,120 L-260,110Z", "#4c2e1c")], w=9)
+    for y in (-78, -39, 0, 39, 78):
+        s += shape(f"M-90,{y - 19} L230,{y - 19} L230,{y + 19} L-90,{y + 19}Z", "#6a7488", [(f"M-90,{y + 3} L230,{y + 3} L230,{y + 20} L-90,{y + 20}Z", "#3a4256")], w=7) + circle(230, y, 11, "#140c10")
+    for x in (-60, 150):
+        s += shape(f"M{x},-112 L{x + 34},-112 L{x + 34},112 L{x},112Z", BRASS, [(f"M{x + 18},-112 L{x + 36},-112 L{x + 36},112 L{x + 18},112Z", BRASS_D)], w=8)
+    return s + line("M-250,30 L-310,30 L-310,110", INK, 26) + line("M-250,30 L-310,30 L-310,110", BRASS, 13) + circle(-310, 118, 22, "#b32a2c", INK, 7)
 
 
 def bigsun(x, y, r, rng, c=("#ffb52e", "#ffe98a", "#fffbe0")):
@@ -235,6 +238,31 @@ CARDS = {
     "desperado": lambda: burst("#2a060e", "#7e1020", "#d8262a", 520, 330, 20, seed=39) + face(480, 400, 1.02, light="#ff8a3a"),
     "hellfire": lambda: burst("#3a0608", "#8e140e", "#e8401a", 500, 360, seed=40) + flames(range(40, 1000, 130), 780, 620, 210, 5, ("#8e0c14", "#d8301a", "#ff7a1e", "#ffb52e")) + silhouette(500, 740, 1.75, pose=AIM, edge="#ffd23e") + circle(541, 303, 16, "#ffd23e", extra='filter="url(#blur4)"') + flames((60, 230, 420, 610, 800, 950), 800, 300, 170, 9),
     "final_verdict": lambda: burst("#4a2a08", "#a8701a", "#ffe08a", 520, 380, 28, seed=41) + trail(660, 300, -30, 900, 80, ("#ff8a1e", "#ffd23e", "#fffbe0")) + obj(P.bullet(w=4, **GLD), 610, 330, -30, 3.0, light="#ffffff", shade=8) + sparks(41, 600, 330, 460, 22),
+    "venom_rounds": lambda: swirl("#10301a", "#1e6a2a", "#6ac02e", 42) + "".join(obj(P.bullet(w=5, **VENOM), 270 + i * 230, 400 - (i % 2) * 60, -90, 1.95, light="#f4ffb0") for i in range(3)) + "".join(shape(f"M{x},{y} C{x - r},{y + r * 1.6} {x + r},{y + r * 1.6} {x},{y}Z", "#a8f02e", w=7) for x, y, r in ((270, 600, 34), (505, 560, 26), (730, 610, 38), (610, 660, 20))) + sparks(42, 500, 360, 440, 16, ("#d8ff7a", "#8ae02e")),
+    "cryo_rounds": lambda: burst("#123a6a", "#2a80b8", "#a0e8ff", 500, 380, 24, seed=43) + "".join(shape(star(x, y, r, r * .24, 6, R(i), .02), "#e8fbff", w=6) for i, (x, y, r) in enumerate(((160, 170, 92), (850, 200, 110), (840, 620, 80), (190, 620, 70)))) + obj(P.bullet(w=4, **FROST), 500, 400, -62, 2.9, light="#ffffff", shade=8) + "".join(shape(f"M{x},{y} l{w},0 l{-w / 2},{h}Z", "#c8f4ff", w=6) for x, y, w, h in ((400, 600, 44, 110), (450, 620, 34, 76), (350, 570, 34, 70))) + sparks(43, 500, 380, 460, 18, ("#ffffff", CYAN)),
+    "storm_rounds": lambda: swirl("#161238", "#342a78", "#6a58c8", 44) + bolt(520, -20, 1.5) + bolt(180, 20, .9, 14) + bolt(850, 0, 1.0, -12) + gun(420, 590, -58, 1.6, fire=False, light=CYAN) + g(P.flash(R(11), (CYAN, "#d8fcff", "#ffffff")), 600, 300, s=1.1) + sparks(44, 600, 300, 360, 18, (CYAN, "#ffffff")),
+    "quick_fingers": lambda: burst("#0e4a44", "#1e9a80", "#7af0b8", 520, 400, 22, seed=45) + "".join(f'<g opacity="{o}">{obj(P.glove_open(), x, y, a, 1.7, light="#fff6b0")}</g>' for x, y, a, o in ((250, 460, -34, .35), (360, 430, -18, .6))) + obj(P.glove_open(), 520, 420, 0, 2.05, light="#fff6b0") + "".join(obj(P.bullet(), x, y, a, .95) for x, y, a in ((800, 180, 30), (860, 370, 80), (800, 560, 130), (640, 130, -10))) + swoosh(YEL, "M610,150 C760,100 900,240 890,420", 16),
+    "concentrated_fire": lambda: burst("#5a0a0a", "#c02a14", "#ffb02e", 800, 380, 30, seed=46) + "".join(trail(790, 380 + o * .12, a, 980, 30, ("#ff5a1e", "#ffd23e", "#fffbe0")) for o, a in ((-90, 24), (-40, 12), (0, 0), (40, -12), (90, -24))) + g(P.crosshair(150, "#fffbe0", 15), 800, 380) + g(P.flash(R(14)), 800, 380, s=1.5),
+    "hail_of_bullets": lambda: swirl("#20283a", "#485878", "#8898b8", 47) + "".join(fly(x, y, 64, z, length=330) for x, y, z in ((150, 330, .75), (330, 560, .95), (400, 220, .7), (560, 470, 1.05), (640, 180, .7), (760, 640, 1.0), (840, 350, .85), (950, 540, .75), (120, 660, .7))),
+    "sweeping_fire": lambda: desert("#a83018", "#ff8a2e", "#5a1a1c", "#22080e", None, 560, 420, seed=48) + swoosh("#ffd23e", "M330,470 C520,250 800,240 1010,330", 54, .9) + "".join(fly(x, y, a, .62, length=460) for x, y, a in ((640, 190, -28), (820, 260, -16), (900, 400, -4), (840, 540, 10))) + hero(240, 740, 1.75, AIM) + g(P.flash(R(6)), 240 + 1.75 * joints(AIM, MUZZLE)[0], 740 + 1.75 * joints(AIM, MUZZLE)[1], s=.9),
+    "heavy_caliber": lambda: burst("#3a1a08", "#8a4a14", "#f0a02e", 500, 400, 20, seed=49) + ground("#24100a", 640) + obj(P.bullet(w=3.4), 500, 370, -90, 3.6, shade=10) + "".join(obj(P.bullet(), x, 610, -90, .8, shade=8) for x in (190, 280, 730, 820)) + sparks(49, 500, 300, 460, 20),
+    "kneecap": lambda: burst("#3a0e2a", "#8a1e4a", "#f05a6a", 640, 520, 20, seed=50) + silhouette(650, 730, 1.95, flip=-1, pose=dict(READY, body=(-8, 0, 0)), edge="#ffb0c0", dx=5) + fly(560, 600, 6, 1.2, length=560) + g(P.flash(R(8), ("#ff2a4a", "#ffb03a", "#ffffff")), 640, 610, s=.95) + sparks(50, 640, 560, 330, 14, ("#ffd0a0", YEL)),
+    "four_of_a_kind": lambda: burst("#0e3a2a", "#1e7a4a", "#6ad08a", 500, 380, seed=51) + "".join(obj(P.playing_card("A", u), 500 + math.sin(math.radians(a)) * 600, 960 - math.cos(math.radians(a)) * 600, a, 1.5, light="#fffbe0", shade=9) + circle(500 + math.sin(math.radians(a)) * 640, 960 - math.cos(math.radians(a)) * 640, 24, "#140c10") for u, a in (("club", -30), ("spade", -10), ("club", 10), ("spade", 30))) + "".join(fly(300 + i * 160, 650, -8, .5, length=260) for i in range(4)),
+    "hand_cannon": lambda: burst("#4a0a08", "#b8280e", "#ffc02e", 760, 330, 26, seed=52) + g(P.flash(R(13), n=13), 840, 285, s=2.6) + gun(330, 440, -8, 2.7, fire=False) + sparks(52, 780, 300, 420, 26),
+    "lead_storm": lambda: swirl("#2a0a10", "#6e1a1a", "#c8481e", 53) + "".join(fly(500 + math.cos(a) * d, 390 + math.sin(a) * d * .8, math.degrees(a), .72, length=260) for a, d in [(i * math.pi / 6 + .15, 330 + (i % 2) * 90) for i in range(12)]) + hero(490, 690, 1.5, dict(AIM, coat_l=24, coat_r=-24, scarf_a=24), light="#ffd23e") + g(P.flash(R(5)), 490 + 1.5 * joints(AIM, MUZZLE)[0], 690 + 1.5 * joints(AIM, MUZZLE)[1], s=.75),
+    "wall_of_lead": lambda: burst("#142238", "#34507a", "#8ab0d8", 500, 340, seed=54) + "".join(obj(P.bullet(w=5, **SIL), 110 + i * 130 - (r % 2) * 60, 640 - r * 190, -90, 1.15, light="#ffffff", shade=8) for r in range(3) for i in range(8)) + fly(250, 200, 24, .8, length=300) + g(P.flash(R(9)), 300, 226, s=.8),
+    "spent_brass": lambda: burst("#4a3008", "#a8781a", "#ffe07a", 500, 300, 22, seed=55) + "".join(obj(P.casing(), x, y, r, z, light="#fffbe0", shade=8) for x, y, r, z in ((170, 640, 20, 1.5), (390, 670, -34, 1.6), (620, 650, 60, 1.6), (840, 660, 8, 1.5), (290, 560, 80, 1.4), (510, 550, -12, 1.5), (730, 560, 36, 1.4), (400, 440, 50, 1.3), (620, 430, -40, 1.3), (510, 310, 10, 1.3))) + obj(P.badge(), 510, 330, 6, 1.15) + sparks(55, 500, 260, 420, 18),
+    "eject_shells": lambda: burst("#2a1a4a", "#5a3a9a", "#b08af0", 420, 500, seed=56) + gun(380, 540, -40, 1.7, fire=False, hand=True) + "".join(obj(P.casing(), x, y, r, 1.35, light="#fff6c8", shade=8) for x, y, r in ((330, 210, -60), (520, 130, 20), (180, 330, 40), (720, 170, 70))) + swoosh("#fff6c8", "M330,420 C340,250 470,110 700,90", 16, .8),
+    "gatling": lambda: burst("#38140a", "#8a3a14", "#f08a2a", 640, 350, 24, seed=57) + obj(barrels(), 470, 390, -6, 1.75, shade=16) + g(P.flash(R(4)), 850, 240, s=1.0) + g(P.flash(R(5)), 880, 350, s=1.25) + g(P.flash(R(7)), 850, 460, s=.9) + "".join(obj(P.casing(), x, y, r, .9, shade=7) for x, y, r in ((330, 660, 20), (460, 690, -40), (580, 650, 66))),
+    "lead_frenzy": lambda: burst("#4a0e4a", "#a81e6a", "#ff7a5a", 500, 380, 26, seed=58) + face(500, 400, .92, light="#ff9ad0") + "".join(fly(x, y, a, .7, length=380) for x, y, a in ((250, 130, -150), (770, 140, -30), (180, 620, 150), (840, 610, 30))),
+    "ammo_crate": lambda: swirl("#1c2a14", "#3e5a24", "#7a9a3a", 59) + ground("#121a0c", 620) + "".join(obj(P.bullet(), 260 + i * 80, 330 - (i * 37 % 60), -90 + (i % 3 - 1) * 9, 1.25) for i in range(7)) + crate(500, 540, 2.3) + obj(P.bullet(), 500, 560, 0, .95, shade=8),
+    "hold_the_line": lambda: desert("#1e3a6a", "#4a90c8", "#14264a", "#0a142c", "#e8f8ff", 700, 230, 80, seed=60) + hero(470, 700, 1.8, AIM, light=CYAN) + "".join(crate(x, y, z) for x, y, z in ((210, 660, 1.0), (440, 690, .95), (680, 670, 1.05), (890, 700, .9))),
+    "count_the_rounds": lambda: burst("#123a4a", "#1e7a90", "#6ad8e0", 500, 380, seed=61) + obj(P.glove_open(), 500, 570, 0, 1.9, light="#fff6b0") + "".join(obj(P.bullet(), 170 + i * 132, 190 + abs(i - 2.5) * 26, -90, 1.0) for i in range(6)) + sparks(61, 500, 230, 440, 14),
+    "light_the_fuse": lambda: burst("#2a0a08", "#8a2a0e", "#ff9a2e", 660, 300, 22, seed=62) + "".join(obj(shape("M-44,-150 L44,-150 L44,150 L-44,150Z", "#d8301e", [("M4,-160 L60,-160 L60,160 L4,160Z", "#8e141a"), ("M-50,-60 L50,-60 L50,-20 L-50,-20Z", "#f0d8a0"), ("M-50,60 L50,60 L50,90 L-50,90Z", "#f0d8a0")], w=8), 330 + i * 100, 500 - (i % 2) * 24, -8 + i * 6, 1.3) for i in range(3)) + fuse("M460,310 C470,200 560,250 620,190 C660,150 690,170 730,140", 740, 140) + sparks(62, 740, 140, 260, 18),
+    "bounty_hunter": lambda: desert("#6a1a2a", "#e05a3a", "#3a0e20", "#1a060e", "#ffe0a0", 740, 260, 120, seed=63) + "".join(obj(P.poster(g(face(0, 0, .235), 6, 20), holes=h), x, y, a, 1.0, light="#fff6c8", shade=9) for x, y, a, h in ((640, 300, 8, ((40, 60),)), (840, 450, -7, ()))) + silhouette(290, 750, 1.95, pose=READY, edge="#ffb03a"),
+    "alchemist_belt": lambda: swirl("#26123e", "#5a2a7a", "#a85ab8", 64) + obj(strap(), 500, 560, -5, 1.05) + "".join(obj(P.bullet(w=5, **kw), 150 + i * 175, 300 + abs(i - 2) * 26, -90, 1.55, light="#ffffff", shade=8) for i, kw in enumerate((SIL, FIRE, VENOM, FROST, SHOCK))) + sparks(64, 500, 260, 460, 22, (YEL, CYAN, PINK)),
+    "collect_bounty": lambda: burst("#1a3a12", "#4a8a1e", "#d8e04a", 500, 400, 24, seed=65) + obj(P.poster(g(face(0, 0, .235), 6, 20), holes=((-20, -10), (50, 60), (-70, 80))), 370, 360, -10, 1.45, light="#fff6c8", shade=10) + "".join(obj(P.coin(), x, y, a, z, light="#fffbe0", shade=8) for x, y, a, z in ((700, 560, 10, 1.15), (850, 430, -20, .8), (610, 680, 30, .8), (840, 660, 0, .95), (720, 260, 16, .6))) + sparks(65, 720, 480, 340, 16),
+    "overturned_table": lambda: swirl("#2a160e", "#5e3420", "#a8683a", 66) + ground("#180c0a", 650) + hero(500, 660, 1.6, dict(CROUCH, head=-8), light=YEL) + obj(shape("M-300,-150 L280,-170 L310,130 L-290,150Z", "#8d5230", [("M-300,60 L320,30 L320,160 L-300,170Z", "#512c22"), ("M-310,-160 L300,-180 L300,-140 L-300,-116Z", "#c08450")], w=9) + line("M-290,-50 L300,-68 M-294,50 L304,30", INK, 6) + circle(-130, -20, 20, "#1a0d10") + circle(90, 70, 17, "#1a0d10") + circle(170, -80, 18, "#1a0d10"), 520, 560, -4, 1.1, shade=16) + "".join(obj(P.playing_card(k, u), x, y, a, .55, shade=6) for k, u, x, y, a in (("8", "club", 160, 220, -30), ("A", "spade", 830, 200, 24), ("A", "club", 890, 440, 60))),
 }
 
 

@@ -48,7 +48,7 @@ def frame(art, dark=False):
 
 
 def button(locked=False):
-    figure = f'<g transform="translate(232,372) scale(1.12)">{bust(not locked)}</g>'
+    figure = f'<g transform="translate(313,312)">{bust(not locked)}</g>'
     if locked:
         return frame('<rect width="528" height="780" fill="#3c3c3c"/><filter id="blk"><feFlood flood-color="#000"/><feComposite in2="SourceAlpha" operator="in"/></filter>' + DEFS + f'<g filter="url(#blk)">{figure}</g>')
     return frame(f'<rect width="528" height="780" fill="{GOLD}"/>' + painted(figure))
@@ -64,7 +64,7 @@ def scene(boxes):
     tracks = {
         "Figure/Body:position": pair(keys(T, 1.5), keys(T, 5, .1)), "Figure/Body:scale": pair(keys(T, .004, .1, 1), keys(T, .008, .1, 1)),
         "Figure/Head:position": pair(keys(T, 2, -.05), keys(T, 6, .02)), "Figure/Head:rotation": keys(T, .011, .2),
-        "Figure/Scarf:position": pair(keys(T, 1.5), keys(T, 5.5, .07)), "Figure/Arm:position": pair(keys(T, 3, .3), keys(T, 8, -.08)), "Figure/Arm:rotation": keys(T, .012, .35),
+        "Figure/Arm:position": pair(keys(T, 3, .3), keys(T, 8, -.08)), "Figure/Arm:rotation": keys(T, .012, .35),
         "Figure/Head/Eyes:modulate": [(t, (v, v, v, 1)) for t, v in keys(T, .22, 0, 1.05)], "Sun:modulate": [(t, (1, 1, 1, v)) for t, v in keys(T, .07, .4, .2)],
     }
     names = ["backdrop", *boxes, "glow", "smoke"]
@@ -90,8 +90,7 @@ def scene(boxes):
     piece("Figure/Body", "coat")
     piece("Figure/Head", "head")
     piece("Figure/Head/Eyes", "eyes")
-    piece("Figure/Scarf", "scarf")
-    out.append('[node name="Cigar" ' + dust.format(p="Figure/Head", x=262, y=128, n=16, life=4.5, t="smoke", ex=3, ey=3, gx=-6, gy=-26, v0=8.0, v1=22.0, s0=.5, s1=1.1, c="Color(1, 0.93, 0.85, 0.4)") + '\nscale_amount_curve = SubResource("grow")')
+    out.append('[node name="Cigar" ' + dust.format(p="Figure/Head", x=94, y=73, n=16, life=4.5, t="smoke", ex=3, ey=3, gx=-6, gy=-26, v0=8.0, v1=22.0, s0=.5, s1=1.1, c="Color(1, 0.93, 0.85, 0.4)") + '\nscale_amount_curve = SubResource("grow")')
     piece("Figure/Arm", "arm")
     out.append('[node name="Embers" ' + dust.format(p=".", x=960, y=760, n=34, life=9.0, t="glow", ex=1100, ey=420, gx=6, gy=-14, v0=10.0, v1=46.0, s0=.05, s1=.2, c="Color(1, 0.72, 0.35, 0.95)") + '\nmaterial = SubResource("add")')
     out.append('[node name="AnimationPlayer" type="AnimationPlayer" parent="."]\nlibraries = {\n&"": SubResource("lib")\n}\nautoplay = "Loop"')

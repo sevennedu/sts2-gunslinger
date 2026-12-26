@@ -85,7 +85,7 @@ SMOKE = (MUZZLE[0] - pivot("gun")[0], MUZZLE[1] - pivot("gun")[1])
 CLEAR, SHOWN = (1, 1, 1, 0), (1, 1, 1, 1)
 FX_REST = {  # property -> resting value, set by every animation so none leaves something switched on
     f"{GUN}/Flash:modulate": CLEAR, f"{GUN}/Flash:scale": (1, 1), f"{GUN}/Smoke:modulate": CLEAR, f"{GUN}/Smoke:position": SMOKE, f"{GUN}/Smoke:scale": (.4, .4), f"{HAND}/Round:modulate": CLEAR,
-    f"{HEAD}/Eyes:modulate": SHOWN, f"{HEAD}/Eyes:scale": (1, 1), f"{HEAD}/Glow:modulate": (1, 1, 1, .45), f"{HEAD}/Ember:modulate": SHOWN, f"{HEAD}/Wisp:modulate": CLEAR, f"{HEAD}/Wisp:position": (46, -14),
+    f"{HEAD}/Eyes:modulate": SHOWN, f"{HEAD}/Eyes:scale": (1, 1), f"{HEAD}/Glow:modulate": (1, 1, 1, .45), f"{HEAD}/Ember:modulate": SHOWN, f"{HEAD}/Wisp:modulate": CLEAR, f"{HEAD}/Wisp:position": (63, -9),
     "Visuals/Aura:modulate": CLEAR, "Visuals/Aura:scale": (.3, .3), "Visuals/Aura:rotation": 0, "Visuals/Cylinder:modulate": CLEAR, "Visuals/Cylinder:scale": (.4, .4), "Visuals/Cylinder:rotation": 0,
     "Visuals/Rig:rotation": 0, "Visuals/Rig:position": (0, 0), "Visuals/Rig:modulate": SHOWN, "Visuals/Shadow:scale": (1, .2), "Visuals/Shadow:position": (0, -2), "Visuals/Dust:modulate": CLEAR, "Visuals/Dust:scale": (1, .3),
 }
@@ -219,7 +219,7 @@ def idle():
                     "arm_b": wave(2.2, -.05, 2), "fore_b": wave(3.2, -.18, 2), "coat_l": wave(.8, -.1), "coat_r": wave(-.7, -.1)}, loop=True,
                 fx={f"{HEAD}/Glow:modulate": [(T * i / 16, (1, 1, 1, .42 + .16 * math.sin(math.pi * i / 4))) for i in range(17)], f"{HEAD}/Eyes:scale": [(0, (1, 1)), (2.7, (1, 1)), (2.76, (1, .08)), (2.84, (1, 1)), (T, (1, 1))],
                     f"{HEAD}/Ember:modulate": [(0, (1, .9, .9, 1)), (1.4, (1.6, 1.2, 1, 1)), (2.2, (1.5, 1.1, 1, 1)), (T, (1, .9, .9, 1))],
-                    f"{HEAD}/Wisp:modulate": [(0, CLEAR), (.9, (1, 1, 1, .34)), (3.0, (1, 1, 1, .1)), (T, CLEAR)], f"{HEAD}/Wisp:position": [(0, (46, -14)), (1.3, (41, -36)), (2.6, (49, -60)), (T, (42, -84))]})
+                    f"{HEAD}/Wisp:modulate": [(0, CLEAR), (.9, (1, 1, 1, .34)), (3.0, (1, 1, 1, .1)), (T, CLEAR)], f"{HEAD}/Wisp:position": [(0, (63, -9)), (1.3, (58, -31)), (2.6, (66, -55)), (T, (59, -79))]})
 
 
 def attack():
@@ -329,7 +329,7 @@ def rig_scene(placed):
     subs.append('[sub_resource type="CanvasItemMaterial" id="add"]\nblend_mode = 1')
     subs.append('[sub_resource type="AnimationLibrary" id="lib"]\n_data = {\n' + ",\n".join(lib) + "\n}")
     nodes = ['[node name="GunslingerVisuals" type="Node2D"]',
-             '[node name="Bounds" type="Control" parent="."]\nunique_name_in_owner = true\noffset_left = -120.0\noffset_top = -325.0\noffset_right = 120.0\noffset_bottom = 0.0',
+             '[node name="Bounds" type="Control" parent="."]\nunique_name_in_owner = true\noffset_left = -120.0\noffset_top = -355.0\noffset_right = 120.0\noffset_bottom = 0.0',
              '[node name="Visuals" type="Node2D" parent="."]\nunique_name_in_owner = true']
 
     def vec(x, y):
@@ -361,10 +361,10 @@ def rig_scene(placed):
         nodes.append(f'[node name="Sprite" type="Sprite2D" parent="{PATH[n]}"]\nposition = {vec(left - px, top - py)}\nscale = {vec(1 / PX, 1 / PX)}\ntexture = ExtResource("{n}")\ncentered = false' + (f'\nmaterial = SubResource("m_{n}")' if n in CLOTH else ""))
         if n == "head":
             p = pivot("head")
-            sprite(HEAD, "Glow", "fx_glow", 21 - p[0], -250 - p[1], alpha=.45, add=True)
-            sprite(HEAD, "Eyes", "fx_eyes", 18 - p[0], -250 - p[1], about=(18, -250))
+            sprite(HEAD, "Glow", "fx_glow", 28 - p[0], -259 - p[1], alpha=.45, add=True)
+            sprite(HEAD, "Eyes", "fx_eyes", 28 - p[0], -259 - p[1], about=(28, -259))
             sprite(HEAD, "Ember", "fx_ember", 0, 0, about=p)
-            sprite(HEAD, "Wisp", "fx_smoke", 46, -14, alpha=0, scale=(.32, .4))
+            sprite(HEAD, "Wisp", "fx_smoke", 63, -9, alpha=0, scale=(.32, .4))
         if n == "fore_b":
             p = pivot(n)
             sprite(HAND, "Round", "fx_bullet", 90 - p[0], -88 - p[1], alpha=0)
@@ -387,7 +387,7 @@ def main():
     placed = save_textures()
     with open(os.path.join(ROOT, "scenes", "gunslinger_visuals.tscn"), "w", encoding="utf-8", newline="\n") as f:
         f.write(rig_scene(placed))
-    box = (400, 360, "-185 -345 400 360")
+    box = (400, 387, "-185 -372 400 387")
     for name, im in zip(("gunslinger_merchant", "gunslinger_rest"), render([(*box, g(figure(p), filt="paint")) for p in (CALM, SIT)])):
         im.save(os.path.join(OUT, name + ".png"))
 

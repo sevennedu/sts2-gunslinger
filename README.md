@@ -2,9 +2,13 @@
 
 Mod de personagem completo para **Slay the Spire 2** (Steam `v0.115.0+`), construído em **C# (.NET 9.0)** e **Godot 4.5.1 Mono** sobre o framework **BaseLib**.
 
-![Tela de seleção](preview/selecao.gif)
+![O Pistoleiro](preview/capa.jpg)
 
-![Tambor em combate](preview/tambor.gif)
+![Animações](preview/animacoes.gif)
+
+![Munições especiais](preview/municoes.jpg)
+
+![Cartas que gastam mais balas](preview/cartas.jpg)
 
 ## Instalação
 
@@ -16,13 +20,13 @@ Mod de personagem completo para **Slay the Spire 2** (Steam `v0.115.0+`), constr
 * **Munição / Tambor (`AmmoResource` — tambor acima do personagem que gira e se esvazia a cada tiro):** O Pistoleiro possui um revólver de **6 câmaras** (expansível até 10+ com *Bandoleira Dupla* e *Tambor de Obsidiana*). Ataques de disparo mostram custo em **Munição** ao lado do custo de Energia, e a munição **persiste entre turnos**. Se o turno começar com o tambor vazio, entram 2 balas.
 * **Última Bala (*Last Chamber*):** Quando um disparo consome a última bala do tambor (levando a Munição exatamente a `0`), cartas com **[Última Bala]** brilham em dourado na mão e ativam efeitos devastadores — além de disparar a relíquia inicial **Pacificador de Latão** (+1 Energia e +1 carta na 1ª vez por turno) e detonar **Pólvora Viva** pelo dobro do dano!
 * **Tambor Vazio (*Recarga Rápida*):** Cartas de recarga tática brilham em dourado quando sua Munição está em `0`, concedendo Energia extra, compra de cartas e munição bônus. Esvaziar o tambor no timing certo é o motor de combo do personagem!
-* **Munições Especiais & Duelo:** Carregue **Balas Perfurantes** (+5 de dano no primeiro acerto e +1 Vulnerável por ataque) e **Balas Incendiárias** (+4 de **Pólvora Viva** explosiva por tiro), marque alvos com **Marca de Caça** e ganhe Proteção automática a cada recarga com **Sangue-Frio**.
+* **Munições Especiais & Duelo:** Carregue **Balas Perfurantes** (+5 de dano no primeiro acerto e +1 Vulnerável por ataque), **Balas Incendiárias** (+4 de **Pólvora Viva** explosiva por tiro), **Balas Venenosas** (4 de Veneno), **Balas de Gelo** (1 de Fraqueza) e **Balas de Raio** (4 de dano a todos os inimigos). Elas se somam no mesmo tiro. Marque alvos com **Marca de Caça** e ganhe Proteção automática a cada recarga com **Sangue-Frio**.
 
 ## Conteúdo Incluso
 
 * **Personagem Jogável (`O Pistoleiro` / `The Gunslinger`):** 72 PV iniciais, 99 Ouro, animações customizadas de combate (`Idle`, `Attack`, `Cast`, `PowerUp`, `Hurt`, `Dead`), cena de Fogueira e Mercador, retrato de seleção e ícones de mapa/HUD.
-* **41 Cartas Customizadas** (4 Básicas, 14 Comuns, 14 Incomuns, 8 Raras, 1 Token), todas com ilustração própria em `250x190` e `1000x760`, no estilo das cartas do jogo.
-* **9 Poderes**, **7 Relíquias** e **3 Poções** com ícones próprios.
+* **66 Cartas Customizadas** (4 Básicas, 20 Comuns, 29 Incomuns, 12 Raras, 1 Token), todas com ilustração própria em `250x190` e `1000x760`, no estilo das cartas do jogo.
+* **18 Poderes**, **7 Relíquias** e **3 Poções** com ícones próprios.
 * **Trilha de Épocas** na Linha do Tempo, como a dos personagens base:
 
 | Época | Como liberar | O que desbloqueia |
@@ -53,5 +57,6 @@ python tools/art/rig.py                      # boneco articulado, cenas e anima�
 python tools/art/assets.py                   # cartas, ícones e épocas
 python tools/art/charselect.py               # fundo animado e quadro da seleção, ícone do topo e imagem do mod
 python tools/art/hud.py                      # relógio de Energia e tambor de Munição
+python tools/pagina.py                       # imagens e texto da página da Steam
 python tools/preview_animations.py --open    # abre as animações numa janela do Godot
 ```

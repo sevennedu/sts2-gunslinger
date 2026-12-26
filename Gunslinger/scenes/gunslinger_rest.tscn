@@ -3,5 +3,5 @@
 [ext_resource type="Texture2D" path="res://Gunslinger/images/character/gunslinger_rest.png" id="1_rest"]
 
 [node name="GunslingerRest" type="Sprite2D"]
-position = Vector2(0, -160)
+position = Vector2(0, -173.5)
 texture = ExtResource("1_rest")

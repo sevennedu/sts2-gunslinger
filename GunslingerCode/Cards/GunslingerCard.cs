@@ -4,7 +4,10 @@ using BaseLib.Utils;
 using Gunslinger.GunslingerCode.Character;
 using Gunslinger.GunslingerCode.Extensions;
 using Gunslinger.GunslingerCode.Mechanics;
+using MegaCrit.Sts2.Core.Commands;
+using MegaCrit.Sts2.Core.Commands.Builders;
 using MegaCrit.Sts2.Core.Entities.Cards;
+using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 
 namespace Gunslinger.GunslingerCode.Cards;
 
@@ -50,6 +53,18 @@ public abstract class GunslingerCard : CustomCardModel
     protected override bool ShouldGlowGoldInternal =>
         (GlowOnLastChamber && ChamberManager.WillCardEmptyCylinder(this)) ||
         (GlowOnEmptyCylinder && IsCylinderEmpty);
+
+    /// <summary>Fires this card's Damage at its target (or at ALL enemies) and settles special rounds and the Last Chamber.</summary>
+    protected async Task<AttackCommand> ShootAsync(PlayerChoiceContext choiceContext, CardPlay cardPlay, int hits = 1)
+    {
+        bool lastChamber = WasLastChamber;
+        var targets = TargetType == TargetType.AnyEnemy ? [cardPlay.Target!] : CombatState!.HittableEnemies.ToList();
+        var attack = DamageCmd.Attack(DynamicVars.Damage.BaseValue).WithHitCount(hits).FromCard(this, cardPlay);
+        attack = TargetType == TargetType.AnyEnemy ? attack.Targeting(cardPlay.Target!) : attack.TargetingAllOpponents(CombatState!);
+        await attack.WithHitFx("vfx/vfx_heavy_blunt", null, "heavy_attack.mp3").Execute(choiceContext);
+        await ChamberManager.ResolveShotOnTargetsAsync(choiceContext, Owner, this, cardPlay, targets, lastChamber);
+        return attack;
+    }
 
     protected override string PortraitPngPath => $"{Id.Entry.RemovePrefix().ToLowerInvariant()}.png".BigCardImagePath();
     public override string PortraitPath => $"{Id.Entry.RemovePrefix().ToLowerInvariant()}.png".CardImagePath();

@@ -22,6 +22,7 @@ public static class ChamberManager
     private sealed class CardShotState
     {
         public bool FiredLastChamber;
+        public int AmmoSpent;
     }
 
     private static readonly ConditionalWeakTable<AbstractModel, CardShotState> ShotStates = new();
@@ -36,6 +37,13 @@ public static class ChamberManager
     {
         return model != null && ShotStates.TryGetValue(model, out var state) && state.FiredLastChamber;
     }
+
+    public static void SetAmmoSpentOn(AbstractModel? model, int amount)
+    {
+        if (model != null) ShotStates.GetOrCreateValue(model).AmmoSpent = amount;
+    }
+
+    public static int AmmoSpentOn(AbstractModel model) => ShotStates.TryGetValue(model, out var state) ? state.AmmoSpent : 0;
 
     public static AmmoResource? GetResource(Player? player)
     {
@@ -155,7 +163,7 @@ public static class ChamberManager
     }
 
     /// <summary>
-    /// Consumes 1 stack of active Specialty Rounds (Piercing / Incendiary) after a bullet attack and
+    /// Consumes 1 stack of active Specialty Rounds (Piercing / Incendiary / Venom / Cryo / Storm) after a bullet attack and
     /// triggers Powder Burn detonation if this shot fired the Last Chamber!
     /// </summary>
     public static async Task ResolveShotOnTargetsAsync(
@@ -169,6 +177,9 @@ public static class ChamberManager
         var targets = rawTargets.Where(t => t != null && t.IsAlive).Distinct().ToList();
         var shooter = owner.Creature;
         if (shooter == null || !shooter.IsAlive) return;
+
+        if (shooter.CombatState != null && shooter.GetPower<HailOfBulletsPower>()?.IsSpreading(cardSource) == true)
+            targets = shooter.CombatState.HittableEnemies.ToList();
 
         // 1. Armor-Piercing Round: applies 1 Vulnerable to hit targets & consumes 1 stack
         var piercing = shooter.GetPower<PiercingAmmoPower>();
@@ -200,7 +211,29 @@ public static class ChamberManager
             await PowerCmd.ModifyAmount(choiceContext, incendiary, -1m, shooter, cardSource);
         }
 
-        // 3. Last Chamber Detonation: if this shot emptied the cylinder, detonate any Powder Burn on hit targets for 2x damage!
+        // 3. Venom and Cryo Rounds: apply Poison / Weak to hit targets & consume 1 stack
+        if (shooter.GetPower<VenomAmmoPower>() is { Amount: > 0 } venom)
+        {
+            venom.TriggerFlash();
+            await PowerCmd.Apply<PoisonPower>(choiceContext, targets.Where(t => t.IsAlive).ToList(), VenomAmmoPower.PoisonPerShot, shooter, cardSource);
+            await PowerCmd.ModifyAmount(choiceContext, venom, -1m, shooter, cardSource);
+        }
+        if (shooter.GetPower<CryoAmmoPower>() is { Amount: > 0 } cryo)
+        {
+            cryo.TriggerFlash();
+            await PowerCmd.Apply<WeakPower>(choiceContext, targets.Where(t => t.IsAlive).ToList(), CryoAmmoPower.WeakPerShot, shooter, cardSource);
+            await PowerCmd.ModifyAmount(choiceContext, cryo, -1m, shooter, cardSource);
+        }
+
+        // 4. Storm Round: lightning jumps to ALL enemies, not only the hit ones & consumes 1 stack
+        if (shooter.GetPower<StormAmmoPower>() is { Amount: > 0 } storm && shooter.CombatState != null)
+        {
+            storm.TriggerFlash();
+            await PowerCmd.ModifyAmount(choiceContext, storm, -1m, shooter, cardSource);
+            await CreatureCmd.Damage(choiceContext, shooter.CombatState.HittableEnemies.ToList(), StormAmmoPower.DamagePerShot, ValueProp.Unpowered, shooter);
+        }
+
+        // 5. Last Chamber Detonation: if this shot emptied the cylinder, detonate any Powder Burn on hit targets for 2x damage!
         if (wasLastChamber)
         {
             foreach (var target in targets)
