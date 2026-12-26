@@ -136,5 +136,7 @@
   "GUNSLINGER-BURN_POWDER.title": "Bruciare Polvere",
   "GUNSLINGER-BURN_POWDER.description": "Ottieni {EnergyGain:diff()} Energia.",
   "GUNSLINGER-HOT_BARREL.title": "Canna Rovente",
-  "GUNSLINGER-HOT_BARREL.description": "La prima volta in ogni turno che una carta spende [blue]3[/blue] o più [gold]Munizioni[/gold], ottieni {HotBarrelPower:diff()} Energia."
+  "GUNSLINGER-HOT_BARREL.description": "La prima volta in ogni turno che una carta spende [blue]3[/blue] o più [gold]Munizioni[/gold], ottieni {HotBarrelPower:diff()} Energia.",
+  "GUNSLINGER-GOLD_RUSH.title": "Corsa all'Oro",
+  "GUNSLINGER-GOLD_RUSH.description": "Inizio turno: ottieni {GoldRushPower:diff()} Energia."
 }

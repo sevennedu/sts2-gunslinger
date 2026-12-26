@@ -52,5 +52,8 @@
   "GUNSLINGER-BOUNTY_HUNTER_POWER.smartDescription": "Tur başı: TÜM düşmanlara [blue]{Amount}[/blue] [gold]Av İşareti[/gold] uygula.",
   "GUNSLINGER-HOT_BARREL_POWER.title": "Kızgın Namlu",
   "GUNSLINGER-HOT_BARREL_POWER.description": "Her tur bir kart ilk kez [blue]3[/blue] veya daha fazla [gold]Mermi[/gold] harcadığında [blue]1[/blue] Enerji kazan.",
-  "GUNSLINGER-HOT_BARREL_POWER.smartDescription": "Her tur bir kart ilk kez [blue]3[/blue] veya daha fazla [gold]Mermi[/gold] harcadığında [blue]{Amount}[/blue] Enerji kazan."
+  "GUNSLINGER-HOT_BARREL_POWER.smartDescription": "Her tur bir kart ilk kez [blue]3[/blue] veya daha fazla [gold]Mermi[/gold] harcadığında [blue]{Amount}[/blue] Enerji kazan.",
+  "GUNSLINGER-GOLD_RUSH_POWER.title": "Altına Hücum",
+  "GUNSLINGER-GOLD_RUSH_POWER.description": "Tur başı: [blue]1[/blue] Enerji kazan.",
+  "GUNSLINGER-GOLD_RUSH_POWER.smartDescription": "Tur başı: [blue]{Amount}[/blue] Enerji kazan."
 }

@@ -52,5 +52,8 @@
   "GUNSLINGER-BOUNTY_HUNTER_POWER.smartDescription": "Inicio del turno: aplica [blue]{Amount}[/blue] de [gold]Marca de Caza[/gold] a TODOS los enemigos.",
   "GUNSLINGER-HOT_BARREL_POWER.title": "Cañón Caliente",
   "GUNSLINGER-HOT_BARREL_POWER.description": "La primera vez en cada turno que una carta gaste [blue]3[/blue] o más de [gold]Munición[/gold], gana [blue]1[/blue] de Energía.",
-  "GUNSLINGER-HOT_BARREL_POWER.smartDescription": "La primera vez en cada turno que una carta gaste [blue]3[/blue] o más de [gold]Munición[/gold], gana [blue]{Amount}[/blue] de Energía."
+  "GUNSLINGER-HOT_BARREL_POWER.smartDescription": "La primera vez en cada turno que una carta gaste [blue]3[/blue] o más de [gold]Munición[/gold], gana [blue]{Amount}[/blue] de Energía.",
+  "GUNSLINGER-GOLD_RUSH_POWER.title": "Fiebre del Oro",
+  "GUNSLINGER-GOLD_RUSH_POWER.description": "Inicio del turno: gana [blue]1[/blue] de Energía.",
+  "GUNSLINGER-GOLD_RUSH_POWER.smartDescription": "Inicio del turno: gana [blue]{Amount}[/blue] de Energía."
 }

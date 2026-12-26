@@ -52,5 +52,8 @@
   "GUNSLINGER-BOUNTY_HUNTER_POWER.smartDescription": "Start of turn: apply [blue]{Amount}[/blue] [gold]Bounty Mark[/gold] to ALL enemies.",
   "GUNSLINGER-HOT_BARREL_POWER.title": "Hot Barrel",
   "GUNSLINGER-HOT_BARREL_POWER.description": "The first time each turn a card spends [blue]3[/blue] or more [gold]Ammo[/gold], gain [blue]1[/blue] Energy.",
-  "GUNSLINGER-HOT_BARREL_POWER.smartDescription": "The first time each turn a card spends [blue]3[/blue] or more [gold]Ammo[/gold], gain [blue]{Amount}[/blue] Energy."
+  "GUNSLINGER-HOT_BARREL_POWER.smartDescription": "The first time each turn a card spends [blue]3[/blue] or more [gold]Ammo[/gold], gain [blue]{Amount}[/blue] Energy.",
+  "GUNSLINGER-GOLD_RUSH_POWER.title": "Gold Rush",
+  "GUNSLINGER-GOLD_RUSH_POWER.description": "Start of turn: gain [blue]1[/blue] Energy.",
+  "GUNSLINGER-GOLD_RUSH_POWER.smartDescription": "Start of turn: gain [blue]{Amount}[/blue] Energy."
 }

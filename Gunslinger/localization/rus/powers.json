@@ -52,5 +52,8 @@
   "GUNSLINGER-BOUNTY_HUNTER_POWER.smartDescription": "В начале хода: накладывает [blue]{Amount}[/blue] [gold]Метки охотника[/gold] на ВСЕХ врагов.",
   "GUNSLINGER-HOT_BARREL_POWER.title": "Горячий ствол",
   "GUNSLINGER-HOT_BARREL_POWER.description": "Когда карта впервые за ход тратит [blue]3[/blue] или больше [gold]Патронов[/gold], дает [blue]1[/blue] энергии.",
-  "GUNSLINGER-HOT_BARREL_POWER.smartDescription": "Когда карта впервые за ход тратит [blue]3[/blue] или больше [gold]Патронов[/gold], дает [blue]{Amount}[/blue] энергии."
+  "GUNSLINGER-HOT_BARREL_POWER.smartDescription": "Когда карта впервые за ход тратит [blue]3[/blue] или больше [gold]Патронов[/gold], дает [blue]{Amount}[/blue] энергии.",
+  "GUNSLINGER-GOLD_RUSH_POWER.title": "Золотая лихорадка",
+  "GUNSLINGER-GOLD_RUSH_POWER.description": "В начале хода: дает [blue]1[/blue] энергии.",
+  "GUNSLINGER-GOLD_RUSH_POWER.smartDescription": "В начале хода: дает [blue]{Amount}[/blue] энергии."
 }

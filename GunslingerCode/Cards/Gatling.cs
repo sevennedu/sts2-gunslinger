@@ -7,7 +7,7 @@ using MegaCrit.Sts2.Core.HoverTips;
 
 namespace Gunslinger.GunslingerCode.Cards;
 
-public sealed class Gatling() : GunslingerCard(2, CardType.Power, CardRarity.Uncommon, TargetType.Self)
+public sealed class Gatling() : GunslingerCard(3, CardType.Power, CardRarity.Uncommon, TargetType.Self)
 {
     protected override IEnumerable<IHoverTip> ExtraHoverTips =>
     [

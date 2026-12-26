@@ -136,5 +136,7 @@
   "GUNSLINGER-BURN_POWDER.title": "Quemar Pólvora",
   "GUNSLINGER-BURN_POWDER.description": "Gana {EnergyGain:diff()} de Energía.",
   "GUNSLINGER-HOT_BARREL.title": "Cañón Caliente",
-  "GUNSLINGER-HOT_BARREL.description": "La primera vez en cada turno que una carta gaste [blue]3[/blue] o más de [gold]Munición[/gold], gana {HotBarrelPower:diff()} de Energía."
+  "GUNSLINGER-HOT_BARREL.description": "La primera vez en cada turno que una carta gaste [blue]3[/blue] o más de [gold]Munición[/gold], gana {HotBarrelPower:diff()} de Energía.",
+  "GUNSLINGER-GOLD_RUSH.title": "Fiebre del Oro",
+  "GUNSLINGER-GOLD_RUSH.description": "Inicio del turno: gana {GoldRushPower:diff()} de Energía."
 }

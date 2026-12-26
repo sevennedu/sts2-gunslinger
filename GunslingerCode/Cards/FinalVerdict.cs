@@ -8,13 +8,13 @@ using MegaCrit.Sts2.Core.ValueProps;
 
 namespace Gunslinger.GunslingerCode.Cards;
 
-public sealed class FinalVerdict() : GunslingerCard(3, CardType.Attack, CardRarity.Rare, TargetType.AnyEnemy, ammoCost: 1)
+public sealed class FinalVerdict() : GunslingerCard(4, CardType.Attack, CardRarity.Rare, TargetType.AnyEnemy, ammoCost: 2)
 {
     protected override bool GlowOnLastChamber => true;
 
     protected override IEnumerable<DynamicVar> CanonicalVars =>
     [
-        new DamageVar(20m, ValueProp.Move)
+        new DamageVar(24m, ValueProp.Move)
     ];
 
     protected override IEnumerable<IHoverTip> ExtraHoverTips =>

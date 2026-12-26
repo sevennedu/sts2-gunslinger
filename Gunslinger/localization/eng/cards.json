@@ -136,5 +136,7 @@
   "GUNSLINGER-BURN_POWDER.title": "Burn Powder",
   "GUNSLINGER-BURN_POWDER.description": "Gain {EnergyGain:diff()} Energy.",
   "GUNSLINGER-HOT_BARREL.title": "Hot Barrel",
-  "GUNSLINGER-HOT_BARREL.description": "The first time each turn a card spends [blue]3[/blue] or more [gold]Ammo[/gold], gain {HotBarrelPower:diff()} Energy."
+  "GUNSLINGER-HOT_BARREL.description": "The first time each turn a card spends [blue]3[/blue] or more [gold]Ammo[/gold], gain {HotBarrelPower:diff()} Energy.",
+  "GUNSLINGER-GOLD_RUSH.title": "Gold Rush",
+  "GUNSLINGER-GOLD_RUSH.description": "Start of turn: gain {GoldRushPower:diff()} Energy."
 }

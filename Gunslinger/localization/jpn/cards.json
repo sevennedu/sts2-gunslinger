@@ -136,5 +136,7 @@
   "GUNSLINGER-BURN_POWDER.title": "火薬燃焼",
   "GUNSLINGER-BURN_POWDER.description": "エナジーを{EnergyGain:diff()}得る。",
   "GUNSLINGER-HOT_BARREL.title": "灼けた銃身",
-  "GUNSLINGER-HOT_BARREL.description": "各ターン、カードが初めて[gold]弾薬[/gold]を[blue]3[/blue]以上消費した時、エナジーを{HotBarrelPower:diff()}得る。"
+  "GUNSLINGER-HOT_BARREL.description": "各ターン、カードが初めて[gold]弾薬[/gold]を[blue]3[/blue]以上消費した時、エナジーを{HotBarrelPower:diff()}得る。",
+  "GUNSLINGER-GOLD_RUSH.title": "ゴールドラッシュ",
+  "GUNSLINGER-GOLD_RUSH.description": "ターン開始時：エナジーを{GoldRushPower:diff()}得る。"
 }

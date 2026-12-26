@@ -9,7 +9,7 @@ using MegaCrit.Sts2.Core.ValueProps;
 
 namespace Gunslinger.GunslingerCode.Cards;
 
-public sealed class WarningShot() : GunslingerCard(1, CardType.Attack, CardRarity.Common, TargetType.AnyEnemy, ammoCost: 1)
+public sealed class WarningShot() : GunslingerCard(1, CardType.Attack, CardRarity.Common, TargetType.AnyEnemy, ammoCost: 2)
 {
     protected override IEnumerable<DynamicVar> CanonicalVars =>
     [

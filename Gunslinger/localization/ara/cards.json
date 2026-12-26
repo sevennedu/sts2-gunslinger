@@ -136,5 +136,7 @@
   "GUNSLINGER-BURN_POWDER.title": "حرق البارود",
   "GUNSLINGER-BURN_POWDER.description": "اكسب {EnergyGain:diff()} طاقة.",
   "GUNSLINGER-HOT_BARREL.title": "ماسورة ساخنة",
-  "GUNSLINGER-HOT_BARREL.description": "أول مرة في كل دور تستهلك فيها بطاقة [blue]3[/blue] [gold]ذخيرة[/gold] أو أكثر، اكسب {HotBarrelPower:diff()} طاقة."
+  "GUNSLINGER-HOT_BARREL.description": "أول مرة في كل دور تستهلك فيها بطاقة [blue]3[/blue] [gold]ذخيرة[/gold] أو أكثر، اكسب {HotBarrelPower:diff()} طاقة.",
+  "GUNSLINGER-GOLD_RUSH.title": "حمى الذهب",
+  "GUNSLINGER-GOLD_RUSH.description": "بداية الدور: اكسب {GoldRushPower:diff()} طاقة."
 }

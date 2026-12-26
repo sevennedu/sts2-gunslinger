@@ -52,5 +52,8 @@
   "GUNSLINGER-BOUNTY_HUNTER_POWER.smartDescription": "回合开始时：给予所有敌人[blue]{Amount}[/blue]层[gold]悬赏印记[/gold]。",
   "GUNSLINGER-HOT_BARREL_POWER.title": "灼热枪管",
   "GUNSLINGER-HOT_BARREL_POWER.description": "每回合首次有牌消耗[blue]3[/blue]发或更多[gold]弹药[/gold]时，获得[blue]1[/blue]点能量。",
-  "GUNSLINGER-HOT_BARREL_POWER.smartDescription": "每回合首次有牌消耗[blue]3[/blue]发或更多[gold]弹药[/gold]时，获得[blue]{Amount}[/blue]点能量。"
+  "GUNSLINGER-HOT_BARREL_POWER.smartDescription": "每回合首次有牌消耗[blue]3[/blue]发或更多[gold]弹药[/gold]时，获得[blue]{Amount}[/blue]点能量。",
+  "GUNSLINGER-GOLD_RUSH_POWER.title": "淘金热",
+  "GUNSLINGER-GOLD_RUSH_POWER.description": "回合开始时：获得[blue]1[/blue]点能量。",
+  "GUNSLINGER-GOLD_RUSH_POWER.smartDescription": "回合开始时：获得[blue]{Amount}[/blue]点能量。"
 }

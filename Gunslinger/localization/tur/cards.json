@@ -136,5 +136,7 @@
   "GUNSLINGER-BURN_POWDER.title": "Barut Yak",
   "GUNSLINGER-BURN_POWDER.description": "{EnergyGain:diff()} Enerji kazan.",
   "GUNSLINGER-HOT_BARREL.title": "Kızgın Namlu",
-  "GUNSLINGER-HOT_BARREL.description": "Her tur bir kart ilk kez [blue]3[/blue] veya daha fazla [gold]Mermi[/gold] harcadığında {HotBarrelPower:diff()} Enerji kazan."
+  "GUNSLINGER-HOT_BARREL.description": "Her tur bir kart ilk kez [blue]3[/blue] veya daha fazla [gold]Mermi[/gold] harcadığında {HotBarrelPower:diff()} Enerji kazan.",
+  "GUNSLINGER-GOLD_RUSH.title": "Altına Hücum",
+  "GUNSLINGER-GOLD_RUSH.description": "Tur başı: {GoldRushPower:diff()} Enerji kazan."
 }

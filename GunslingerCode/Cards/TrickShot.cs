@@ -8,7 +8,7 @@ using MegaCrit.Sts2.Core.ValueProps;
 
 namespace Gunslinger.GunslingerCode.Cards;
 
-public sealed class TrickShot() : GunslingerCard(0, CardType.Attack, CardRarity.Uncommon, TargetType.AnyEnemy, ammoCost: 1)
+public sealed class TrickShot() : GunslingerCard(1, CardType.Attack, CardRarity.Uncommon, TargetType.AnyEnemy, ammoCost: 1)
 {
     protected override bool ShouldGlowGoldInternal =>
         base.ShouldGlowGoldInternal || (Owner != null && ChamberManager.ReloadedThisTurn(Owner));

@@ -25,8 +25,8 @@ Mod de personagem completo para **Slay the Spire 2** (Steam `v0.115.0+`), constr
 ## Conteúdo Incluso
 
 * **Personagem Jogável (`O Pistoleiro` / `The Gunslinger`):** 72 PV iniciais, 99 Ouro, animações customizadas de combate (`Idle`, `Attack`, `Cast`, `PowerUp`, `Hurt`, `Dead`), cena de Fogueira e Mercador, retrato de seleção e ícones de mapa/HUD.
-* **69 Cartas Customizadas** (4 Básicas, 21 Comuns, 31 Incomuns, 12 Raras, 1 Token), todas com ilustração própria em `250x190` e `1000x760`, no estilo das cartas do jogo. Lista completa, com custos e efeitos: [CARTAS.md](CARTAS.md).
-* **19 Poderes**, **7 Relíquias** e **3 Poções** com ícones próprios.
+* **70 Cartas Customizadas** (4 Básicas, 21 Comuns, 31 Incomuns, 13 Raras, 1 Token), todas com ilustração própria em `250x190` e `1000x760`, no estilo das cartas do jogo. Lista completa, com custos e efeitos: [CARTAS.md](CARTAS.md).
+* **20 Poderes**, **7 Relíquias** e **3 Poções** com ícones próprios.
 * **Trilha de Épocas** na Linha do Tempo, como a dos personagens base:
 
 | Época | Como liberar | O que desbloqueia |

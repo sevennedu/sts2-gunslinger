@@ -52,5 +52,8 @@
   "GUNSLINGER-BOUNTY_HUNTER_POWER.smartDescription": "턴 시작 시: 적 전체에게 [gold]현상금 표식[/gold]을 [blue]{Amount}[/blue] 부여합니다.",
   "GUNSLINGER-HOT_BARREL_POWER.title": "달궈진 총열",
   "GUNSLINGER-HOT_BARREL_POWER.description": "매 턴 처음으로 카드가 [gold]탄약[/gold]을 [blue]3[/blue] 이상 소모하면 에너지를 [blue]1[/blue] 얻습니다.",
-  "GUNSLINGER-HOT_BARREL_POWER.smartDescription": "매 턴 처음으로 카드가 [gold]탄약[/gold]을 [blue]3[/blue] 이상 소모하면 에너지를 [blue]{Amount}[/blue] 얻습니다."
+  "GUNSLINGER-HOT_BARREL_POWER.smartDescription": "매 턴 처음으로 카드가 [gold]탄약[/gold]을 [blue]3[/blue] 이상 소모하면 에너지를 [blue]{Amount}[/blue] 얻습니다.",
+  "GUNSLINGER-GOLD_RUSH_POWER.title": "골드러시",
+  "GUNSLINGER-GOLD_RUSH_POWER.description": "턴 시작 시: 에너지를 [blue]1[/blue] 얻습니다.",
+  "GUNSLINGER-GOLD_RUSH_POWER.smartDescription": "턴 시작 시: 에너지를 [blue]{Amount}[/blue] 얻습니다."
 }

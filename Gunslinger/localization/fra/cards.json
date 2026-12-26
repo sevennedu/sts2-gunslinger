@@ -136,5 +136,7 @@
   "GUNSLINGER-BURN_POWDER.title": "Brûler la Poudre",
   "GUNSLINGER-BURN_POWDER.description": "Gagnez {EnergyGain:diff()} d'Énergie.",
   "GUNSLINGER-HOT_BARREL.title": "Canon Brûlant",
-  "GUNSLINGER-HOT_BARREL.description": "La première fois à chaque tour qu'une carte dépense [blue]3[/blue] [gold]Munitions[/gold] ou plus, gagnez {HotBarrelPower:diff()} d'Énergie."
+  "GUNSLINGER-HOT_BARREL.description": "La première fois à chaque tour qu'une carte dépense [blue]3[/blue] [gold]Munitions[/gold] ou plus, gagnez {HotBarrelPower:diff()} d'Énergie.",
+  "GUNSLINGER-GOLD_RUSH.title": "Ruée vers l'Or",
+  "GUNSLINGER-GOLD_RUSH.description": "Début du tour : gagnez {GoldRushPower:diff()} d'Énergie."
 }

@@ -52,5 +52,8 @@
   "GUNSLINGER-BOUNTY_HUNTER_POWER.smartDescription": "เริ่มเทิร์น: สร้าง [blue]{Amount}[/blue] [gold]ตราค่าหัว[/gold] แก่ศัตรูทั้งหมด",
   "GUNSLINGER-HOT_BARREL_POWER.title": "ลำกล้องร้อน",
   "GUNSLINGER-HOT_BARREL_POWER.description": "ครั้งแรกในแต่ละเทิร์นที่การ์ดใช้ [gold]กระสุน[/gold] [blue]3[/blue] ขึ้นไป ได้รับพลังงาน [blue]1[/blue]",
-  "GUNSLINGER-HOT_BARREL_POWER.smartDescription": "ครั้งแรกในแต่ละเทิร์นที่การ์ดใช้ [gold]กระสุน[/gold] [blue]3[/blue] ขึ้นไป ได้รับพลังงาน [blue]{Amount}[/blue]"
+  "GUNSLINGER-HOT_BARREL_POWER.smartDescription": "ครั้งแรกในแต่ละเทิร์นที่การ์ดใช้ [gold]กระสุน[/gold] [blue]3[/blue] ขึ้นไป ได้รับพลังงาน [blue]{Amount}[/blue]",
+  "GUNSLINGER-GOLD_RUSH_POWER.title": "ตื่นทอง",
+  "GUNSLINGER-GOLD_RUSH_POWER.description": "เริ่มเทิร์น: ได้รับพลังงาน [blue]1[/blue]",
+  "GUNSLINGER-GOLD_RUSH_POWER.smartDescription": "เริ่มเทิร์น: ได้รับพลังงาน [blue]{Amount}[/blue]"
 }

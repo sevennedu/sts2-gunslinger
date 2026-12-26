@@ -10,7 +10,7 @@ using MegaCrit.Sts2.Core.Nodes.Vfx;
 
 namespace Gunslinger.GunslingerCode.Cards;
 
-public sealed class Desperado() : GunslingerCard(2, CardType.Power, CardRarity.Rare, TargetType.Self)
+public sealed class Desperado() : GunslingerCard(3, CardType.Power, CardRarity.Rare, TargetType.Self)
 {
     protected override IEnumerable<DynamicVar> CanonicalVars =>
     [

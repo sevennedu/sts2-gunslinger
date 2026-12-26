@@ -9,7 +9,7 @@ using MegaCrit.Sts2.Core.ValueProps;
 
 namespace Gunslinger.GunslingerCode.Cards;
 
-public sealed class HighNoon() : GunslingerCard(2, CardType.Attack, CardRarity.Rare, TargetType.AllEnemies, ammoCost: 1)
+public sealed class HighNoon() : GunslingerCard(3, CardType.Attack, CardRarity.Rare, TargetType.AllEnemies, ammoCost: 2)
 {
     protected override bool GlowOnLastChamber => true;
 

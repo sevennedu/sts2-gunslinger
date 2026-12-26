@@ -9,7 +9,7 @@ using MegaCrit.Sts2.Core.ValueProps;
 
 namespace Gunslinger.GunslingerCode.Cards;
 
-public sealed class ExplosiveShell() : GunslingerCard(2, CardType.Attack, CardRarity.Uncommon, TargetType.AllEnemies, ammoCost: 2)
+public sealed class ExplosiveShell() : GunslingerCard(2, CardType.Attack, CardRarity.Uncommon, TargetType.AllEnemies, ammoCost: 3)
 {
     protected override IEnumerable<DynamicVar> CanonicalVars =>
     [

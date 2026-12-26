@@ -136,5 +136,7 @@
   "GUNSLINGER-BURN_POWDER.title": "화약 태우기",
   "GUNSLINGER-BURN_POWDER.description": "에너지를 {EnergyGain:diff()} 얻습니다.",
   "GUNSLINGER-HOT_BARREL.title": "달궈진 총열",
-  "GUNSLINGER-HOT_BARREL.description": "매 턴 처음으로 카드가 [gold]탄약[/gold]을 [blue]3[/blue] 이상 소모하면 에너지를 {HotBarrelPower:diff()} 얻습니다."
+  "GUNSLINGER-HOT_BARREL.description": "매 턴 처음으로 카드가 [gold]탄약[/gold]을 [blue]3[/blue] 이상 소모하면 에너지를 {HotBarrelPower:diff()} 얻습니다.",
+  "GUNSLINGER-GOLD_RUSH.title": "골드러시",
+  "GUNSLINGER-GOLD_RUSH.description": "턴 시작 시: 에너지를 {GoldRushPower:diff()} 얻습니다."
 }

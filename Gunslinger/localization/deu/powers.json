@@ -52,5 +52,8 @@
   "GUNSLINGER-BOUNTY_HUNTER_POWER.smartDescription": "Zugbeginn: Wende [blue]{Amount}[/blue] [gold]Kopfgeldmal[/gold] auf ALLE Gegner an.",
   "GUNSLINGER-HOT_BARREL_POWER.title": "Heißer Lauf",
   "GUNSLINGER-HOT_BARREL_POWER.description": "Wenn in einem Zug zum ersten Mal eine Karte [blue]3[/blue] oder mehr [gold]Munition[/gold] verbraucht, erhalte [blue]1[/blue] Energie.",
-  "GUNSLINGER-HOT_BARREL_POWER.smartDescription": "Wenn in einem Zug zum ersten Mal eine Karte [blue]3[/blue] oder mehr [gold]Munition[/gold] verbraucht, erhalte [blue]{Amount}[/blue] Energie."
+  "GUNSLINGER-HOT_BARREL_POWER.smartDescription": "Wenn in einem Zug zum ersten Mal eine Karte [blue]3[/blue] oder mehr [gold]Munition[/gold] verbraucht, erhalte [blue]{Amount}[/blue] Energie.",
+  "GUNSLINGER-GOLD_RUSH_POWER.title": "Goldrausch",
+  "GUNSLINGER-GOLD_RUSH_POWER.description": "Zugbeginn: erhalte [blue]1[/blue] Energie.",
+  "GUNSLINGER-GOLD_RUSH_POWER.smartDescription": "Zugbeginn: erhalte [blue]{Amount}[/blue] Energie."
 }

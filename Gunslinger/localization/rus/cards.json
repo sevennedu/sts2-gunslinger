@@ -136,5 +136,7 @@
   "GUNSLINGER-BURN_POWDER.title": "Сжечь порох",
   "GUNSLINGER-BURN_POWDER.description": "Дает {EnergyGain:diff()} энергии.",
   "GUNSLINGER-HOT_BARREL.title": "Горячий ствол",
-  "GUNSLINGER-HOT_BARREL.description": "Когда карта впервые за ход тратит [blue]3[/blue] или больше [gold]Патронов[/gold], дает {HotBarrelPower:diff()} энергии."
+  "GUNSLINGER-HOT_BARREL.description": "Когда карта впервые за ход тратит [blue]3[/blue] или больше [gold]Патронов[/gold], дает {HotBarrelPower:diff()} энергии.",
+  "GUNSLINGER-GOLD_RUSH.title": "Золотая лихорадка",
+  "GUNSLINGER-GOLD_RUSH.description": "В начале хода: дает {GoldRushPower:diff()} энергии."
 }

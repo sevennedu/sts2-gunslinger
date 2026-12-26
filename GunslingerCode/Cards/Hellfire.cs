@@ -9,7 +9,7 @@ using MegaCrit.Sts2.Core.ValueProps;
 
 namespace Gunslinger.GunslingerCode.Cards;
 
-public sealed class Hellfire() : GunslingerCard(2, CardType.Attack, CardRarity.Rare, TargetType.AllEnemies, ammoCost: 3)
+public sealed class Hellfire() : GunslingerCard(3, CardType.Attack, CardRarity.Rare, TargetType.AllEnemies, ammoCost: 3)
 {
     protected override IEnumerable<DynamicVar> CanonicalVars =>
     [

@@ -8,12 +8,12 @@ using MegaCrit.Sts2.Core.ValueProps;
 
 namespace Gunslinger.GunslingerCode.Cards;
 
-public sealed class CoveringFire() : GunslingerCard(1, CardType.Attack, CardRarity.Uncommon, TargetType.AllEnemies, ammoCost: 2)
+public sealed class CoveringFire() : GunslingerCard(2, CardType.Attack, CardRarity.Uncommon, TargetType.AllEnemies, ammoCost: 2)
 {
     protected override IEnumerable<DynamicVar> CanonicalVars =>
     [
-        new DamageVar(6m, ValueProp.Move),
-        new BlockVar(8m, ValueProp.Move)
+        new DamageVar(8m, ValueProp.Move),
+        new BlockVar(10m, ValueProp.Move)
     ];
 
     protected override IEnumerable<IHoverTip> ExtraHoverTips =>

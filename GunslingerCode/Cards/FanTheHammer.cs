@@ -9,7 +9,7 @@ using MegaCrit.Sts2.Core.ValueProps;
 
 namespace Gunslinger.GunslingerCode.Cards;
 
-public sealed class FanTheHammer() : GunslingerCard(3, CardType.Attack, CardRarity.Rare, TargetType.RandomEnemy, ammoCost: int.MinValue)
+public sealed class FanTheHammer() : GunslingerCard(4, CardType.Attack, CardRarity.Rare, TargetType.RandomEnemy, ammoCost: int.MinValue)
 {
     protected override bool GlowOnLastChamber => true;
 

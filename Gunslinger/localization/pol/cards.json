@@ -136,5 +136,7 @@
   "GUNSLINGER-BURN_POWDER.title": "Spalić Proch",
   "GUNSLINGER-BURN_POWDER.description": "Zyskaj {EnergyGain:diff()} Energii.",
   "GUNSLINGER-HOT_BARREL.title": "Gorąca Lufa",
-  "GUNSLINGER-HOT_BARREL.description": "Gdy karta po raz pierwszy w turze zużyje [blue]3[/blue] lub więcej [gold]Amunicji[/gold], zyskaj {HotBarrelPower:diff()} Energii."
+  "GUNSLINGER-HOT_BARREL.description": "Gdy karta po raz pierwszy w turze zużyje [blue]3[/blue] lub więcej [gold]Amunicji[/gold], zyskaj {HotBarrelPower:diff()} Energii.",
+  "GUNSLINGER-GOLD_RUSH.title": "Gorączka Złota",
+  "GUNSLINGER-GOLD_RUSH.description": "Początek tury: zyskaj {GoldRushPower:diff()} Energii."
 }

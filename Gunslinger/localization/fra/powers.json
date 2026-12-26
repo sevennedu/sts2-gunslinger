@@ -52,5 +52,8 @@
   "GUNSLINGER-BOUNTY_HUNTER_POWER.smartDescription": "Début du tour : appliquez [blue]{Amount}[/blue] [gold]Marque de Prime[/gold] à TOUS les ennemis.",
   "GUNSLINGER-HOT_BARREL_POWER.title": "Canon Brûlant",
   "GUNSLINGER-HOT_BARREL_POWER.description": "La première fois à chaque tour qu'une carte dépense [blue]3[/blue] [gold]Munitions[/gold] ou plus, gagnez [blue]1[/blue] d'Énergie.",
-  "GUNSLINGER-HOT_BARREL_POWER.smartDescription": "La première fois à chaque tour qu'une carte dépense [blue]3[/blue] [gold]Munitions[/gold] ou plus, gagnez [blue]{Amount}[/blue] d'Énergie."
+  "GUNSLINGER-HOT_BARREL_POWER.smartDescription": "La première fois à chaque tour qu'une carte dépense [blue]3[/blue] [gold]Munitions[/gold] ou plus, gagnez [blue]{Amount}[/blue] d'Énergie.",
+  "GUNSLINGER-GOLD_RUSH_POWER.title": "Ruée vers l'Or",
+  "GUNSLINGER-GOLD_RUSH_POWER.description": "Début du tour : gagnez [blue]1[/blue] d'Énergie.",
+  "GUNSLINGER-GOLD_RUSH_POWER.smartDescription": "Début du tour : gagnez [blue]{Amount}[/blue] d'Énergie."
 }

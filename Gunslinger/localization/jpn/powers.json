@@ -52,5 +52,8 @@
   "GUNSLINGER-BOUNTY_HUNTER_POWER.smartDescription": "ターン開始時：敵全体に[gold]賞金首の刻印[/gold][blue]{Amount}[/blue]を付与する。",
   "GUNSLINGER-HOT_BARREL_POWER.title": "灼けた銃身",
   "GUNSLINGER-HOT_BARREL_POWER.description": "各ターン、カードが初めて[gold]弾薬[/gold]を[blue]3[/blue]以上消費した時、エナジーを[blue]1[/blue]得る。",
-  "GUNSLINGER-HOT_BARREL_POWER.smartDescription": "各ターン、カードが初めて[gold]弾薬[/gold]を[blue]3[/blue]以上消費した時、エナジーを[blue]{Amount}[/blue]得る。"
+  "GUNSLINGER-HOT_BARREL_POWER.smartDescription": "各ターン、カードが初めて[gold]弾薬[/gold]を[blue]3[/blue]以上消費した時、エナジーを[blue]{Amount}[/blue]得る。",
+  "GUNSLINGER-GOLD_RUSH_POWER.title": "ゴールドラッシュ",
+  "GUNSLINGER-GOLD_RUSH_POWER.description": "ターン開始時：エナジーを[blue]1[/blue]得る。",
+  "GUNSLINGER-GOLD_RUSH_POWER.smartDescription": "ターン開始時：エナジーを[blue]{Amount}[/blue]得る。"
 }

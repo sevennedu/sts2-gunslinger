@@ -52,5 +52,8 @@
   "GUNSLINGER-BOUNTY_HUNTER_POWER.smartDescription": "بداية الدور: طبّق [blue]{Amount}[/blue] [gold]علامة الصيد[/gold] على جميع الأعداء.",
   "GUNSLINGER-HOT_BARREL_POWER.title": "ماسورة ساخنة",
   "GUNSLINGER-HOT_BARREL_POWER.description": "أول مرة في كل دور تستهلك فيها بطاقة [blue]3[/blue] [gold]ذخيرة[/gold] أو أكثر، اكسب [blue]1[/blue] طاقة.",
-  "GUNSLINGER-HOT_BARREL_POWER.smartDescription": "أول مرة في كل دور تستهلك فيها بطاقة [blue]3[/blue] [gold]ذخيرة[/gold] أو أكثر، اكسب [blue]{Amount}[/blue] طاقة."
+  "GUNSLINGER-HOT_BARREL_POWER.smartDescription": "أول مرة في كل دور تستهلك فيها بطاقة [blue]3[/blue] [gold]ذخيرة[/gold] أو أكثر، اكسب [blue]{Amount}[/blue] طاقة.",
+  "GUNSLINGER-GOLD_RUSH_POWER.title": "حمى الذهب",
+  "GUNSLINGER-GOLD_RUSH_POWER.description": "بداية الدور: اكسب [blue]1[/blue] طاقة.",
+  "GUNSLINGER-GOLD_RUSH_POWER.smartDescription": "بداية الدور: اكسب [blue]{Amount}[/blue] طاقة."
 }

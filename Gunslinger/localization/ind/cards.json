@@ -136,5 +136,7 @@
   "GUNSLINGER-BURN_POWDER.title": "Bakar Mesiu",
   "GUNSLINGER-BURN_POWDER.description": "Dapatkan {EnergyGain:diff()} Energi.",
   "GUNSLINGER-HOT_BARREL.title": "Laras Panas",
-  "GUNSLINGER-HOT_BARREL.description": "Pertama kali tiap giliran sebuah kartu memakai [blue]3[/blue] [gold]Amunisi[/gold] atau lebih, dapatkan {HotBarrelPower:diff()} Energi."
+  "GUNSLINGER-HOT_BARREL.description": "Pertama kali tiap giliran sebuah kartu memakai [blue]3[/blue] [gold]Amunisi[/gold] atau lebih, dapatkan {HotBarrelPower:diff()} Energi.",
+  "GUNSLINGER-GOLD_RUSH.title": "Demam Emas",
+  "GUNSLINGER-GOLD_RUSH.description": "Awal giliran: dapatkan {GoldRushPower:diff()} Energi."
 }

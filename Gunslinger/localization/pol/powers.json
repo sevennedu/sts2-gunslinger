@@ -52,5 +52,8 @@
   "GUNSLINGER-BOUNTY_HUNTER_POWER.smartDescription": "Początek tury: nałóż [blue]{Amount}[/blue] pkt. [gold]Znaku Łowcy[/gold] na WSZYSTKICH wrogów.",
   "GUNSLINGER-HOT_BARREL_POWER.title": "Gorąca Lufa",
   "GUNSLINGER-HOT_BARREL_POWER.description": "Gdy karta po raz pierwszy w turze zużyje [blue]3[/blue] lub więcej [gold]Amunicji[/gold], zyskaj [blue]1[/blue] Energii.",
-  "GUNSLINGER-HOT_BARREL_POWER.smartDescription": "Gdy karta po raz pierwszy w turze zużyje [blue]3[/blue] lub więcej [gold]Amunicji[/gold], zyskaj [blue]{Amount}[/blue] Energii."
+  "GUNSLINGER-HOT_BARREL_POWER.smartDescription": "Gdy karta po raz pierwszy w turze zużyje [blue]3[/blue] lub więcej [gold]Amunicji[/gold], zyskaj [blue]{Amount}[/blue] Energii.",
+  "GUNSLINGER-GOLD_RUSH_POWER.title": "Gorączka Złota",
+  "GUNSLINGER-GOLD_RUSH_POWER.description": "Początek tury: zyskaj [blue]1[/blue] Energii.",
+  "GUNSLINGER-GOLD_RUSH_POWER.smartDescription": "Początek tury: zyskaj [blue]{Amount}[/blue] Energii."
 }

@@ -1,4 +1,4 @@
-# O Pistoleiro: todas as cartas, relíquias, poções e poderes (v1.2.2)
+# O Pistoleiro: todas as cartas, relíquias, poções e poderes (v1.3.0)
 
 72 de vida, 99 de Ouro, tambor com 6 balas. Textos tirados do jogo.
 
@@ -16,23 +16,23 @@
 | **Rajada Tripla** (Época 7) | Comum | 1 | 3 | Cause 5 de dano 3 vezes. | Cause 7 de dano 3 vezes. |
 | **Tiro Duplo** | Comum | 1 | 2 | Cause 6 de dano 2 vezes. | Cause 8 de dano 2 vezes. |
 | **Tiro Ricochete** | Comum | 1 | 2 | Cause 4 de dano a inimigos aleatórios 3 vezes. | Cause 5 de dano a inimigos aleatórios 4 vezes. |
-| **Tiro de Aviso** | Comum | 1 | 1 | Cause 7 de dano.<br>Aplique 1 de Fraqueza e receba 4 de Proteção. | Cause 9 de dano.<br>Aplique 2 de Fraqueza e receba 6 de Proteção. |
+| **Tiro de Aviso** | Comum | 1 | 2 | Cause 7 de dano.<br>Aplique 1 de Fraqueza e receba 4 de Proteção. | Cause 9 de dano.<br>Aplique 2 de Fraqueza e receba 6 de Proteção. |
 | **Varredura** | Comum | 1 | 3 | Cause 4 de dano a TODOS os inimigos 3 vezes. | Cause 5 de dano a TODOS os inimigos 3 vezes. |
 | **À Queima-Roupa** | Comum | 1 | 1 | Cause 9 de dano.<br>Última Bala: Receba 6 de Proteção. | Cause 11 de dano.<br>Última Bala: Receba 8 de Proteção. |
 | **Quadra** | Comum | 2 | 4 | Cause 7 de dano 4 vezes. | Cause 9 de dano 4 vezes. |
-| **Tiro Acrobático** | Incomum | 0 | 1 | Cause 6 de dano e compre 1 carta.<br>Acerta 2 vezes se você já recarregou neste turno. | Cause 9 de dano e compre 1 carta.<br>Acerta 2 vezes se você já recarregou neste turno. |
 | **Cobrar a Recompensa** | Incomum | 1 | 2 | Cause 13 de dano.<br>Se isto matar o inimigo, receba 12 de Ouro.<br>Exaurir. | Cause 17 de dano.<br>Se isto matar o inimigo, receba 16 de Ouro.<br>Exaurir. |
-| **Duelo ao Meio-Dia** | Incomum | 1 | 1 | Cause 10 de dano. Acerta 2 vezes se o alvo tiver Marca de Caça.<br>Última Bala: Receba 1 de Energia. | Cause 14 de dano. Acerta 2 vezes se o alvo tiver Marca de Caça.<br>Última Bala: Receba 1 de Energia. |
-| **Fogo de Cobertura** | Incomum | 1 | 2 | Cause 6 de dano a TODOS os inimigos.<br>Receba 8 de Proteção. | Cause 8 de dano a TODOS os inimigos.<br>Receba 10 de Proteção. |
 | **Pistolas Gêmeas** | Incomum | 1 | 2 | Cause 7 de dano 2 vezes.<br>Última Bala: Adicione 1 Gatilho Leve na sua Mão. | Cause 9 de dano 2 vezes.<br>Última Bala: Adicione 1 Gatilho Leve na sua Mão. |
-| **Cartucho Explosivo** (Época 5) | Incomum | 2 | 2 | Cause 12 de dano a TODOS os inimigos.<br>Aplique 4 de Pólvora Viva a TODOS os inimigos. | Cause 15 de dano a TODOS os inimigos.<br>Aplique 6 de Pólvora Viva a TODOS os inimigos. |
+| **Tiro Acrobático** | Incomum | 1 | 1 | Cause 6 de dano e compre 1 carta.<br>Acerta 2 vezes se você já recarregou neste turno. | Cause 9 de dano e compre 1 carta.<br>Acerta 2 vezes se você já recarregou neste turno. |
+| **Cartucho Explosivo** (Época 5) | Incomum | 2 | 3 | Cause 12 de dano a TODOS os inimigos.<br>Aplique 4 de Pólvora Viva a TODOS os inimigos. | Cause 15 de dano a TODOS os inimigos.<br>Aplique 6 de Pólvora Viva a TODOS os inimigos. |
+| **Duelo ao Meio-Dia** | Incomum | 2 | 2 | Cause 12 de dano. Acerta 2 vezes se o alvo tiver Marca de Caça.<br>Última Bala: Receba 1 de Energia. | Cause 16 de dano. Acerta 2 vezes se o alvo tiver Marca de Caça.<br>Última Bala: Receba 1 de Energia. |
+| **Fogo de Cobertura** | Incomum | 2 | 2 | Cause 8 de dano a TODOS os inimigos.<br>Receba 10 de Proteção. | Cause 10 de dano a TODOS os inimigos.<br>Receba 12 de Proteção. |
 | **Tiro no Joelho** | Incomum | 2 | 3 | Cause 13 de dano.<br>Aplique 2 de Fraqueza e 2 de Vulnerável. | Cause 16 de dano.<br>Aplique 3 de Fraqueza e 3 de Vulnerável. |
-| **Acerto de Contas** | Rara | 2 | 1 | Cause 16 de dano a TODOS os inimigos.<br>Última Bala: Cause +8 de dano e aplique 2 de Vulnerável. | Cause 22 de dano a TODOS os inimigos.<br>Última Bala: Cause +12 de dano e aplique 2 de Vulnerável. |
-| **Fogo do Inferno** (Época 5) | Rara | 2 | 3 | Cause 10 de dano a TODOS os inimigos.<br>Aplique 8 de Pólvora Viva a TODOS os inimigos. | Cause 13 de dano a TODOS os inimigos.<br>Aplique 11 de Pólvora Viva a TODOS os inimigos. |
-| **Canhão de Mão** | Rara | 3 | 5 | Cause 40 de dano. | Cause 50 de dano. |
-| **Descarregar o Tambor** | Rara | 3 | todas | Gasta TODA a Munição restante (X).<br>Cause 7 de dano a inimigos aleatórios X vezes. | Custa 2 de Energia. |
-| **Tempestade de Chumbo** | Rara | 3 | 6 | Cause 7 de dano a TODOS os inimigos 4 vezes. | Cause 9 de dano a TODOS os inimigos 4 vezes. |
-| **Veredito Final** | Rara | 3 | 1 | Cause 20 de dano.<br>Última Bala: Acerta 2 vezes. | Cause 26 de dano.<br>Última Bala: Acerta 2 vezes. |
+| **Acerto de Contas** | Rara | 3 | 2 | Cause 16 de dano a TODOS os inimigos.<br>Última Bala: Cause +8 de dano e aplique 2 de Vulnerável. | Cause 22 de dano a TODOS os inimigos.<br>Última Bala: Cause +12 de dano e aplique 2 de Vulnerável. |
+| **Fogo do Inferno** (Época 5) | Rara | 3 | 3 | Cause 10 de dano a TODOS os inimigos.<br>Aplique 8 de Pólvora Viva a TODOS os inimigos. | Cause 13 de dano a TODOS os inimigos.<br>Aplique 11 de Pólvora Viva a TODOS os inimigos. |
+| **Canhão de Mão** | Rara | 4 | 5 | Cause 44 de dano. | Cause 54 de dano. |
+| **Descarregar o Tambor** | Rara | 4 | todas | Gasta TODA a Munição restante (X).<br>Cause 7 de dano a inimigos aleatórios X vezes. | Custa 3 de Energia. |
+| **Tempestade de Chumbo** | Rara | 4 | 6 | Cause 8 de dano a TODOS os inimigos 4 vezes. | Cause 10 de dano a TODOS os inimigos 4 vezes. |
+| **Veredito Final** | Rara | 4 | 2 | Cause 24 de dano.<br>Última Bala: Acerta 2 vezes. | Cause 30 de dano.<br>Última Bala: Acerta 2 vezes. |
 | **Gatilho Leve** | Gerada | 0 | 0 | Etérea.<br>Cause 5 de dano.<br>Última Bala: Compre 1 carta.<br>Exaurir. | Etérea.<br>Cause 8 de dano.<br>Última Bala: Compre 1 carta.<br>Exaurir. |
 
 ## Técnicas (32)
@@ -72,20 +72,21 @@
 | **Cinto do Alquimista** | Rara | 1 | 0 | Recarregue 2 de Munição.<br>Carregue 1 de cada bala especial.<br>Exaurir. | Recarregue 2 de Munição.<br>Carregue 2 de cada bala especial.<br>Exaurir. |
 | **Mão do Morto** (Época 2) | Rara | 1 | 0 | Adicione 3 Gatilho Leve na sua Mão.<br>Exaurir. | Adicione 4 Gatilho Leve na sua Mão.<br>Exaurir. |
 
-## Poderes (10)
+## Poderes (11)
 
 | Carta | Raridade | Energia | Balas | Efeito | Melhorada |
 |---|---|---|---|---|---|
-| **Bandoleira Dupla** | Incomum | 1 | 0 | Aumente a Munição máx. em 2 e recarregue 2.<br>Início do turno: recarregue 1 de Munição. Com 7 ou mais, receba 5 de Proteção. | Aumente a Munição máx. em 3 e recarregue 3.<br>Início do turno: recarregue 1 de Munição. Com 7 ou mais, receba 5 de Proteção. |
 | **Caçador de Recompensas** | Incomum | 1 | 0 | Início do turno: aplique 1 de Marca de Caça a TODOS os inimigos. | Início do turno: aplique 2 de Marca de Caça a TODOS os inimigos. |
 | **Frenesi de Chumbo** | Incomum | 1 | 0 | Sempre que uma carta gastar 3 ou mais de Munição, compre 1 carta. | Custa 0 de Energia. |
 | **Rastro de Pólvora** (Época 7) | Incomum | 1 | 0 | Sempre que você disparar sua Última Bala, aplique 5 de Pólvora Viva a TODOS os inimigos. | Sempre que você disparar sua Última Bala, aplique 7 de Pólvora Viva a TODOS os inimigos. |
 | **Sangue-Frio** | Incomum | 1 | 0 | Sempre que recarregar Munição ou disparar sua Última Bala, receba 3 de Proteção. | Sempre que recarregar Munição ou disparar sua Última Bala, receba 5 de Proteção. |
+| **Bandoleira Dupla** | Incomum | 2 | 0 | Aumente a Munição máx. em 2 e recarregue 2.<br>Início do turno: recarregue 1 de Munição. Com 7 ou mais, receba 5 de Proteção. | Aumente a Munição máx. em 3 e recarregue 3.<br>Início do turno: recarregue 1 de Munição. Com 7 ou mais, receba 5 de Proteção. |
 | **Cano Quente** | Incomum | 2 | 0 | Na primeira vez por turno que uma carta gastar 3 ou mais de Munição, receba 1 de Energia. | Custa 1 de Energia. |
-| **Metralhadora** | Incomum | 2 | 0 | Fim do turno: cause dano igual à sua Munição a TODOS os inimigos. | Custa 1 de Energia. |
+| **Metralhadora** | Incomum | 3 | 0 | Fim do turno: cause dano igual à sua Munição a TODOS os inimigos. | Custa 2 de Energia. |
 | **Fogo Concentrado** | Rara | 1 | 0 | Cartas que gastam Munição gastam 1 a mais, e seus Ataques causam 2 de dano adicional. | Cartas que gastam Munição gastam 1 a mais, e seus Ataques causam 3 de dano adicional. |
-| **Desperado** (Época 7) | Rara | 2 | 0 | Sempre que você disparar sua Última Bala, receba 2 de Força. | Sempre que você disparar sua Última Bala, receba 3 de Força. |
-| **Lenda do Oeste** | Rara | 3 | 0 | Início do turno: recarregue 2 de Munição, adicione 1 Gatilho Leve na Mão e carregue 1 Bala Perfurante e 1 Incendiária. | Custa 2 de Energia. |
+| **Corrida do Ouro** | Rara | 3 | 0 | Início do turno: receba 1 de Energia. | Custa 2 de Energia. |
+| **Desperado** (Época 7) | Rara | 3 | 0 | Sempre que você disparar sua Última Bala, receba 2 de Força. | Sempre que você disparar sua Última Bala, receba 3 de Força. |
+| **Lenda do Oeste** | Rara | 4 | 0 | Início do turno: recarregue 2 de Munição, adicione 1 Gatilho Leve na Mão e carregue 1 Bala Perfurante e 1 Incendiária. | Custa 3 de Energia. |
 
 ## Relíquias (7)
 
@@ -107,7 +108,7 @@
 | **Dinamite Líquida** | Aplique 12 de Pólvora Viva a TODOS os inimigos. |
 | **Óleo de Cobra** | Recarregue 3 de Munição. |
 
-## Efeitos (ícones em combate) (19)
+## Efeitos (ícones em combate) (20)
 
 | Nome | Efeito |
 |---|---|
@@ -118,6 +119,7 @@
 | **Balas de Gelo** | Seus próximos Ataques que gastam Munição aplicam 1 de Fraqueza. |
 | **Desperado** | Sempre que você disparar sua Última Bala, receba X de Força. |
 | **Metralhadora** | Fim do turno: cause dano igual à sua Munição a TODOS os inimigos. |
+| **Corrida do Ouro** | Início do turno: receba 1 de Energia. |
 | **Lenda do Oeste** | No início do seu turno, recarrega Munição, adiciona Gatilho Leve na Mão e carrega Bala Perfurante e Incendiária. |
 | **Rajada de Balas** | Seu próximo Ataque acerta TODOS os inimigos. |
 | **Cano Quente** | Na primeira vez por turno que uma carta gastar 3 ou mais de Munição, receba 1 de Energia. |

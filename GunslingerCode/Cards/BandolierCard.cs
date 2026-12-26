@@ -9,7 +9,7 @@ using MegaCrit.Sts2.Core.Nodes.Vfx;
 
 namespace Gunslinger.GunslingerCode.Cards;
 
-public sealed class BandolierCard() : GunslingerCard(1, CardType.Power, CardRarity.Uncommon, TargetType.Self)
+public sealed class BandolierCard() : GunslingerCard(2, CardType.Power, CardRarity.Uncommon, TargetType.Self)
 {
     protected override IEnumerable<DynamicVar> CanonicalVars =>
     [

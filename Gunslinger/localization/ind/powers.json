@@ -52,5 +52,8 @@
   "GUNSLINGER-BOUNTY_HUNTER_POWER.smartDescription": "Awal giliran: terapkan [blue]{Amount}[/blue] [gold]Tanda Buronan[/gold] ke SEMUA musuh.",
   "GUNSLINGER-HOT_BARREL_POWER.title": "Laras Panas",
   "GUNSLINGER-HOT_BARREL_POWER.description": "Pertama kali tiap giliran sebuah kartu memakai [blue]3[/blue] [gold]Amunisi[/gold] atau lebih, dapatkan [blue]1[/blue] Energi.",
-  "GUNSLINGER-HOT_BARREL_POWER.smartDescription": "Pertama kali tiap giliran sebuah kartu memakai [blue]3[/blue] [gold]Amunisi[/gold] atau lebih, dapatkan [blue]{Amount}[/blue] Energi."
+  "GUNSLINGER-HOT_BARREL_POWER.smartDescription": "Pertama kali tiap giliran sebuah kartu memakai [blue]3[/blue] [gold]Amunisi[/gold] atau lebih, dapatkan [blue]{Amount}[/blue] Energi.",
+  "GUNSLINGER-GOLD_RUSH_POWER.title": "Demam Emas",
+  "GUNSLINGER-GOLD_RUSH_POWER.description": "Awal giliran: dapatkan [blue]1[/blue] Energi.",
+  "GUNSLINGER-GOLD_RUSH_POWER.smartDescription": "Awal giliran: dapatkan [blue]{Amount}[/blue] Energi."
 }

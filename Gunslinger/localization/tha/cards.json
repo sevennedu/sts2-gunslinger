@@ -136,5 +136,7 @@
   "GUNSLINGER-BURN_POWDER.title": "เผาดินปืน",
   "GUNSLINGER-BURN_POWDER.description": "ได้รับพลังงาน {EnergyGain:diff()}",
   "GUNSLINGER-HOT_BARREL.title": "ลำกล้องร้อน",
-  "GUNSLINGER-HOT_BARREL.description": "ครั้งแรกในแต่ละเทิร์นที่การ์ดใช้ [gold]กระสุน[/gold] [blue]3[/blue] ขึ้นไป ได้รับพลังงาน {HotBarrelPower:diff()}"
+  "GUNSLINGER-HOT_BARREL.description": "ครั้งแรกในแต่ละเทิร์นที่การ์ดใช้ [gold]กระสุน[/gold] [blue]3[/blue] ขึ้นไป ได้รับพลังงาน {HotBarrelPower:diff()}",
+  "GUNSLINGER-GOLD_RUSH.title": "ตื่นทอง",
+  "GUNSLINGER-GOLD_RUSH.description": "เริ่มเทิร์น: ได้รับพลังงาน {GoldRushPower:diff()}"
 }
