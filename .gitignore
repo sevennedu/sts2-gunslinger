@@ -25,3 +25,4 @@ __pycache__/
 
 # Steam Workshop package
 workshop/
+mod-uploader.log
