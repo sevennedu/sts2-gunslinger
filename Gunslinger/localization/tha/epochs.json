@@ -1,0 +1,21 @@
+{
+  "STORY_GUNSLINGER": "มือปืน",
+  "GUNSLINGER2_EPOCH.title": "มือปืน",
+  "GUNSLINGER2_EPOCH.description": "เขาตามค่าหัวเข้าไปใน [gold]Spire[/gold] และพบว่าเป้าหมายตายไปแล้ว\nSpire จึงมอบเป้าหมายใหม่ให้เขา",
+  "GUNSLINGER2_EPOCH.unlockInfo": "เอาชนะ[gold]องก์[/gold] [blue]1[/blue] ด้วย[red]มือปืน[/red]",
+  "GUNSLINGER3_EPOCH.title": "ร่องรอยที่เย็นชืด",
+  "GUNSLINGER3_EPOCH.description": "ดินแดนรกร้างลุกไหม้อยู่เบื้องหลัง\nเขาเก็บเดือยรองเท้า ประกาศจับ และชื่อที่ไม่เอ่ยออกมาอีก",
+  "GUNSLINGER3_EPOCH.unlockInfo": "เอาชนะ[gold]องก์[/gold] [blue]2[/blue] ด้วย[red]มือปืน[/red]",
+  "GUNSLINGER4_EPOCH.title": "น้ำมันงู",
+  "GUNSLINGER4_EPOCH.description": "พ่อค้าเร่ขายขวดยากันตายให้เขา\nมันมีรสดินปืน และมันได้ผล",
+  "GUNSLINGER4_EPOCH.unlockInfo": "เอาชนะ[gold]องก์[/gold] [blue]3[/blue] ด้วย[red]มือปืน[/red]",
+  "GUNSLINGER5_EPOCH.title": "ดินปืนและเถ้าถ่าน",
+  "GUNSLINGER5_EPOCH.description": "กระสุนจบการต่อสู้ได้หนึ่งครั้ง\nไฟจบได้ทุกครั้ง",
+  "GUNSLINGER5_EPOCH.unlockInfo": "กำจัด[purple]อีลีท[/purple] [blue]15[/blue] ตัวด้วย[red]มือปืน[/red]",
+  "GUNSLINGER6_EPOCH.title": "กระสุนทอง",
+  "GUNSLINGER6_EPOCH.description": "เขาหล่อกระสุนหนึ่งนัดจากเงินรางวัลแรก\nไม่ว่าจะยิงกี่ครั้ง รุ่งเช้ามันก็กลับมาอยู่ในลูกโม่",
+  "GUNSLINGER6_EPOCH.unlockInfo": "กำจัด[red]บอส[/red] [blue]15[/blue] ตัวด้วย[red]มือปืน[/red]",
+  "GUNSLINGER7_EPOCH.title": "การดวลครั้งสุดท้าย",
+  "GUNSLINGER7_EPOCH.description": "ตอนเที่ยงวัน มีคนที่มีใบหน้าเหมือนเขารออยู่\nทั้งสองชักปืนพร้อมกัน",
+  "GUNSLINGER7_EPOCH.unlockInfo": "ชนะ [red]Ascension[/red] [blue]1[/blue] ด้วย[red]มือปืน[/red]"
+}

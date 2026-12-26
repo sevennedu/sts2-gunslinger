@@ -1,4 +1,8 @@
 {
   "GUNSLINGER-GUNPOWDER_TONIC.title": "مقوي البارود",
-  "GUNSLINGER-GUNPOWDER_TONIC.description": "أعد تعبئة كل [gold]ذخيرة[/gold] واكسب [blue]3[/blue] [gold]طلقات خارقة[/gold] و[blue]3[/blue] [gold]طلقات حارقة[/gold]."
+  "GUNSLINGER-GUNPOWDER_TONIC.description": "أعد تعبئة كل [gold]ذخيرة[/gold] واكسب [blue]3[/blue] [gold]طلقات خارقة[/gold] و[blue]3[/blue] [gold]طلقات حارقة[/gold].",
+  "GUNSLINGER-SNAKE_OIL.title": "زيت الأفعى",
+  "GUNSLINGER-SNAKE_OIL.description": "أعد تعبئة [blue]3[/blue] [gold]ذخيرة[/gold].\nاسحب [blue]2[/blue] بطاقات.",
+  "GUNSLINGER-LIQUID_DYNAMITE.title": "ديناميت سائل",
+  "GUNSLINGER-LIQUID_DYNAMITE.description": "طبّق [blue]12[/blue] [gold]احتراق البارود[/gold] على جميع الأعداء."
 }

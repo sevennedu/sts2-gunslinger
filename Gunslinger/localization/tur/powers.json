@@ -19,5 +19,11 @@
   "GUNSLINGER-IRON_GRIT_POWER.smartDescription": "Dolum veya [gold]Son Mermi[/gold]: [blue]{Amount}[/blue] [gold]Blok[/gold] elde et.",
   "GUNSLINGER-GUNSLINGER_FORM_POWER.title": "Batı Efsanesi",
   "GUNSLINGER-GUNSLINGER_FORM_POWER.description": "Tur başı: [gold]Mermi[/gold] doldurur, [gold]Hassas Tetik[/gold] ve özel mermiler verir.",
-  "GUNSLINGER-GUNSLINGER_FORM_POWER.smartDescription": "Tur başı: +[blue]2[/blue]x[blue]{Amount}[/blue] [gold]Mermi[/gold], +[blue]{Amount}[/blue] [gold]Hassas Tetik[/gold] ve özel mermi."
+  "GUNSLINGER-GUNSLINGER_FORM_POWER.smartDescription": "Tur başı: +[blue]2[/blue]x[blue]{Amount}[/blue] [gold]Mermi[/gold], +[blue]{Amount}[/blue] [gold]Hassas Tetik[/gold] ve özel mermi.",
+  "GUNSLINGER-POWDER_TRAIL_POWER.title": "Barut İzi",
+  "GUNSLINGER-POWDER_TRAIL_POWER.description": "[gold]Son Mermi[/gold] her ateşlendiğinde TÜM düşmanlara X [gold]Barut Yanığı[/gold] uygula.",
+  "GUNSLINGER-POWDER_TRAIL_POWER.smartDescription": "[gold]Son Mermi[/gold] her ateşlendiğinde TÜM düşmanlara [blue]{Amount}[/blue] [gold]Barut Yanığı[/gold] uygula.",
+  "GUNSLINGER-DESPERADO_POWER.title": "Desperado",
+  "GUNSLINGER-DESPERADO_POWER.description": "[gold]Son Mermi[/gold] her ateşlendiğinde X [gold]Kuvvet[/gold] kazan.",
+  "GUNSLINGER-DESPERADO_POWER.smartDescription": "[gold]Son Mermi[/gold] her ateşlendiğinde [blue]{Amount}[/blue] [gold]Kuvvet[/gold] kazan."
 }

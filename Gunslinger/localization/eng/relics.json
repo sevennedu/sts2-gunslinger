@@ -7,5 +7,17 @@
   "GUNSLINGER-LUCKY_SPUR.flavor": "Jingles just loud enough to warn fools out of the street.",
   "GUNSLINGER-OBSIDIAN_CYLINDER.title": "Obsidian Cylinder",
   "GUNSLINGER-OBSIDIAN_CYLINDER.description": "Increases maximum [gold]Ammo[/gold] capacity by [blue]2[/blue]. Start each combat with [blue]2[/blue] [gold]Piercing Rounds[/gold].",
-  "GUNSLINGER-OBSIDIAN_CYLINDER.flavor": "Forged from Spire volcanic glass; never warps, no matter how hot the barrel gets."
+  "GUNSLINGER-OBSIDIAN_CYLINDER.flavor": "Forged from Spire volcanic glass; never warps, no matter how hot the barrel gets.",
+  "GUNSLINGER-WANTED_POSTER.title": "Wanted Poster",
+  "GUNSLINGER-WANTED_POSTER.description": "At the start of each combat, apply [blue]3[/blue] [gold]Bounty Mark[/gold] to ALL enemies.",
+  "GUNSLINGER-WANTED_POSTER.flavor": "The face has been scratched out. The reward has not.",
+  "GUNSLINGER-TINDERBOX.title": "Tinderbox",
+  "GUNSLINGER-TINDERBOX.description": "At the start of each combat, load [blue]2[/blue] [gold]Incendiary Rounds[/gold].",
+  "GUNSLINGER-TINDERBOX.flavor": "One spark is all it ever asked for.",
+  "GUNSLINGER-LEATHER_HOLSTER.title": "Leather Holster",
+  "GUNSLINGER-LEATHER_HOLSTER.description": "At the start of each combat, add [blue]1[/blue] [gold]Hair Trigger[/gold] into your [gold]Hand[/gold].",
+  "GUNSLINGER-LEATHER_HOLSTER.flavor": "Worn smooth by a thousand fast draws.",
+  "GUNSLINGER-GOLDEN_BULLET.title": "Golden Bullet",
+  "GUNSLINGER-GOLDEN_BULLET.description": "Whenever you fire your [gold]Last Chamber[/gold], deal [blue]{Damage}[/blue] damage to ALL enemies.",
+  "GUNSLINGER-GOLDEN_BULLET.flavor": "Too valuable to fire. He fires it anyway."
 }

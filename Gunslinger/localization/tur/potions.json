@@ -1,4 +1,8 @@
 {
   "GUNSLINGER-GUNPOWDER_TONIC.title": "Barut Toniği",
-  "GUNSLINGER-GUNPOWDER_TONIC.description": "Tüm [gold]Mermi[/gold] kapasitesini doldur ve [blue]3[/blue] [gold]Delici[/gold] ile [blue]3[/blue] [gold]Yakıcı Mermi[/gold] kazan."
+  "GUNSLINGER-GUNPOWDER_TONIC.description": "Tüm [gold]Mermi[/gold] kapasitesini doldur ve [blue]3[/blue] [gold]Delici[/gold] ile [blue]3[/blue] [gold]Yakıcı Mermi[/gold] kazan.",
+  "GUNSLINGER-SNAKE_OIL.title": "Yılan Yağı",
+  "GUNSLINGER-SNAKE_OIL.description": "[blue]3[/blue] [gold]Mermi[/gold] doldur.\n[blue]2[/blue] kart çek.",
+  "GUNSLINGER-LIQUID_DYNAMITE.title": "Sıvı Dinamit",
+  "GUNSLINGER-LIQUID_DYNAMITE.description": "TÜM düşmanlara [blue]12[/blue] [gold]Barut Yanığı[/gold] uygula."
 }

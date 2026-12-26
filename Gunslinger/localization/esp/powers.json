@@ -19,5 +19,11 @@
   "GUNSLINGER-IRON_GRIT_POWER.smartDescription": "Al recargar [gold]Munición[/gold] o disparar [gold]Última Bala[/gold], gana [blue]{Amount}[/blue] de [gold]Bloqueo[/gold].",
   "GUNSLINGER-GUNSLINGER_FORM_POWER.title": "Leyenda del Oeste",
   "GUNSLINGER-GUNSLINGER_FORM_POWER.description": "Inicio del turno: recarga [gold]Munición[/gold], agrega [gold]Gatillo Sensible[/gold] y carga balas especiales.",
-  "GUNSLINGER-GUNSLINGER_FORM_POWER.smartDescription": "Inicio del turno: +[blue]2[/blue]x[blue]{Amount}[/blue] [gold]Munición[/gold], +[blue]{Amount}[/blue] [gold]Gatillo Sensible[/gold], +[blue]{Amount}[/blue] [gold]Perforante[/gold] e [gold]Incendiaria[/gold]."
+  "GUNSLINGER-GUNSLINGER_FORM_POWER.smartDescription": "Inicio del turno: +[blue]2[/blue]x[blue]{Amount}[/blue] [gold]Munición[/gold], +[blue]{Amount}[/blue] [gold]Gatillo Sensible[/gold], +[blue]{Amount}[/blue] [gold]Perforante[/gold] e [gold]Incendiaria[/gold].",
+  "GUNSLINGER-POWDER_TRAIL_POWER.title": "Rastro de Pólvora",
+  "GUNSLINGER-POWDER_TRAIL_POWER.description": "Cada vez que dispares tu [gold]Última Bala[/gold], aplicas X de [gold]Pólvora Viva[/gold] a TODOS los enemigos.",
+  "GUNSLINGER-POWDER_TRAIL_POWER.smartDescription": "Cada vez que dispares tu [gold]Última Bala[/gold], aplicas [blue]{Amount}[/blue] de [gold]Pólvora Viva[/gold] a TODOS los enemigos.",
+  "GUNSLINGER-DESPERADO_POWER.title": "Desperado",
+  "GUNSLINGER-DESPERADO_POWER.description": "Cada vez que dispares tu [gold]Última Bala[/gold], obtienes X de [gold]fuerza[/gold].",
+  "GUNSLINGER-DESPERADO_POWER.smartDescription": "Cada vez que dispares tu [gold]Última Bala[/gold], obtienes [blue]{Amount}[/blue] de [gold]fuerza[/gold]."
 }

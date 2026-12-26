@@ -19,5 +19,11 @@
   "GUNSLINGER-IRON_GRIT_POWER.smartDescription": "عند التعبئة أو [gold]الطلقة الأخيرة[/gold]: اكسب [blue]{Amount}[/blue] درعًا.",
   "GUNSLINGER-GUNSLINGER_FORM_POWER.title": "أسطورة الغرب",
   "GUNSLINGER-GUNSLINGER_FORM_POWER.description": "بداية الدور: تعبئة [gold]ذخيرة[/gold] وإضافة [gold]زناد حساس[/gold] وطلقات خاصة.",
-  "GUNSLINGER-GUNSLINGER_FORM_POWER.smartDescription": "بداية الدور: +[blue]2[/blue]x[blue]{Amount}[/blue] [gold]ذخيرة[/gold]، +[blue]{Amount}[/blue] [gold]زناد حساس[/gold] وطلقات خاصة."
+  "GUNSLINGER-GUNSLINGER_FORM_POWER.smartDescription": "بداية الدور: +[blue]2[/blue]x[blue]{Amount}[/blue] [gold]ذخيرة[/gold]، +[blue]{Amount}[/blue] [gold]زناد حساس[/gold] وطلقات خاصة.",
+  "GUNSLINGER-POWDER_TRAIL_POWER.title": "أثر البارود",
+  "GUNSLINGER-POWDER_TRAIL_POWER.description": "كلما أطلقت [gold]الطلقة الأخيرة[/gold]، طبّق X [gold]احتراق البارود[/gold] على جميع الأعداء.",
+  "GUNSLINGER-POWDER_TRAIL_POWER.smartDescription": "كلما أطلقت [gold]الطلقة الأخيرة[/gold]، طبّق [blue]{Amount}[/blue] [gold]احتراق البارود[/gold] على جميع الأعداء.",
+  "GUNSLINGER-DESPERADO_POWER.title": "الخارج عن القانون",
+  "GUNSLINGER-DESPERADO_POWER.description": "كلما أطلقت [gold]الطلقة الأخيرة[/gold]، اكسب X [gold]قوة[/gold].",
+  "GUNSLINGER-DESPERADO_POWER.smartDescription": "كلما أطلقت [gold]الطلقة الأخيرة[/gold]، اكسب [blue]{Amount}[/blue] [gold]قوة[/gold]."
 }

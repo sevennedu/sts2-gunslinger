@@ -1,0 +1,103 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Texture2D" path="res://Gunslinger/images/charui/energy_case.png" id="energy_case"]
+
+[ext_resource type="Texture2D" path="res://Gunslinger/images/charui/energy_dial.png" id="energy_dial"]
+
+[ext_resource type="Texture2D" path="res://Gunslinger/images/charui/energy_minute.png" id="energy_minute"]
+
+[ext_resource type="Texture2D" path="res://Gunslinger/images/charui/energy_hour.png" id="energy_hour"]
+
+[ext_resource type="Texture2D" path="res://Gunslinger/images/charui/energy_glass.png" id="energy_glass"]
+
+[node name="GunslingerEnergyCounter" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 128.0
+offset_bottom = 128.0
+pivot_offset = Vector2(64, 64)
+
+[node name="Layers" type="Control" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Case" type="TextureRect" parent="Layers"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+pivot_offset = Vector2(64, 64)
+texture = ExtResource("energy_case")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Dial" type="TextureRect" parent="Layers"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+pivot_offset = Vector2(64, 64)
+texture = ExtResource("energy_dial")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="RotationLayers" type="Control" parent="Layers"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Hour" type="TextureRect" parent="Layers/RotationLayers"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+pivot_offset = Vector2(64, 64)
+texture = ExtResource("energy_hour")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Minute" type="TextureRect" parent="Layers/RotationLayers"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+pivot_offset = Vector2(64, 64)
+texture = ExtResource("energy_minute")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Glass" type="TextureRect" parent="Layers"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+pivot_offset = Vector2(64, 64)
+texture = ExtResource("energy_glass")
+expand_mode = 1
+stretch_mode = 5

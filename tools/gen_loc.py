@@ -1,6 +1,6 @@
 import json, os
 
-base = r"C:\Users\Eduardo\.gemini\antigravity\scratch\Gunslinger\Gunslinger\localization"
+base = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "Gunslinger", "localization")
 
 def save_loc(lang, table, data):
     folder = os.path.join(base, lang)

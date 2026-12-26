@@ -1,4 +1,8 @@
 {
   "GUNSLINGER-GUNPOWDER_TONIC.title": "Pulvertonikum",
-  "GUNSLINGER-GUNPOWDER_TONIC.description": "Lade deine gesamte [gold]Munition[/gold] nach und erhalte [blue]3[/blue] [gold]Panzerbrechende Munition[/gold] sowie [blue]3[/blue] [gold]Brandmunition[/gold]."
+  "GUNSLINGER-GUNPOWDER_TONIC.description": "Lade deine gesamte [gold]Munition[/gold] nach und erhalte [blue]3[/blue] [gold]Panzerbrechende Munition[/gold] sowie [blue]3[/blue] [gold]Brandmunition[/gold].",
+  "GUNSLINGER-SNAKE_OIL.title": "Schlangenöl",
+  "GUNSLINGER-SNAKE_OIL.description": "Lade [blue]3[/blue] [gold]Munition[/gold] nach.\nZiehe [blue]2[/blue] Karten.",
+  "GUNSLINGER-LIQUID_DYNAMITE.title": "Flüssiges Dynamit",
+  "GUNSLINGER-LIQUID_DYNAMITE.description": "Wende [blue]12[/blue] [gold]Pulverbrand[/gold] auf ALLE Gegner an."
 }

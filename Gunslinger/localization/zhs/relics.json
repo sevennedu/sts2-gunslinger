@@ -7,5 +7,17 @@
   "GUNSLINGER-LUCKY_SPUR.flavor": "清脆的叮当声足以警告蠢货让开道路。",
   "GUNSLINGER-OBSIDIAN_CYLINDER.title": "黑曜石弹巢",
   "GUNSLINGER-OBSIDIAN_CYLINDER.description": "[gold]弹药[/gold]上限提高[blue]2[/blue]。每场战斗开始时获得[blue]2[/blue]层[gold]穿甲弹[/gold]。",
-  "GUNSLINGER-OBSIDIAN_CYLINDER.flavor": "由高塔火山玻璃锻造而成，永不变形。"
+  "GUNSLINGER-OBSIDIAN_CYLINDER.flavor": "由高塔火山玻璃锻造而成，永不变形。",
+  "GUNSLINGER-WANTED_POSTER.title": "通缉令",
+  "GUNSLINGER-WANTED_POSTER.description": "每场战斗开始时，给予所有敌人[blue]3[/blue]层[gold]悬赏印记[/gold]。",
+  "GUNSLINGER-WANTED_POSTER.flavor": "脸被划掉了，赏金没有。",
+  "GUNSLINGER-TINDERBOX.title": "火绒盒",
+  "GUNSLINGER-TINDERBOX.description": "每场战斗开始时，装填[blue]2[/blue]层[gold]燃烧弹[/gold]。",
+  "GUNSLINGER-TINDERBOX.flavor": "它要的从来只是一点火星。",
+  "GUNSLINGER-LEATHER_HOLSTER.title": "皮枪套",
+  "GUNSLINGER-LEATHER_HOLSTER.description": "每场战斗开始时，将[blue]1[/blue]张[gold]一触即发[/gold]加入你的[gold]手牌[/gold]。",
+  "GUNSLINGER-LEATHER_HOLSTER.flavor": "被千百次快拔磨得光滑。",
+  "GUNSLINGER-GOLDEN_BULLET.title": "黄金子弹",
+  "GUNSLINGER-GOLDEN_BULLET.description": "每当你射出[gold]最后一发[/gold]时，对所有敌人造成[blue]{Damage}[/blue]点伤害。",
+  "GUNSLINGER-GOLDEN_BULLET.flavor": "贵重得不该射出去。他还是射了。"
 }

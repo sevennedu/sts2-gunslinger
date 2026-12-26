@@ -1,0 +1,21 @@
+{
+  "STORY_GUNSLINGER": "Sang Penembak",
+  "GUNSLINGER2_EPOCH.title": "Sang Penembak",
+  "GUNSLINGER2_EPOCH.description": "Ia mengejar buronan ke dalam [gold]Spire[/gold] dan menemukan targetnya sudah mati.\nSpire menawarinya target baru.",
+  "GUNSLINGER2_EPOCH.unlockInfo": "Taklukan [gold]Babak[/gold] [blue]1[/blue] sebagai [red]Penembak[/red]{IsRevealed:| untuk mengungkap zaman ini}.",
+  "GUNSLINGER3_EPOCH.title": "Jejak Dingin",
+  "GUNSLINGER3_EPOCH.description": "Tanah tandus terbakar di belakangnya.\nIa menyimpan sebuah taji, selembar poster, dan nama yang tak lagi ia ucapkan.",
+  "GUNSLINGER3_EPOCH.unlockInfo": "Taklukan [gold]Babak[/gold] [blue]2[/blue] sebagai [red]Penembak[/red]{IsRevealed:| untuk mengungkap zaman ini}.",
+  "GUNSLINGER4_EPOCH.title": "Minyak Ular",
+  "GUNSLINGER4_EPOCH.description": "Seorang penjaja menjual sebotol penangkal kematian kepadanya.\nRasanya seperti mesiu. Ternyata manjur.",
+  "GUNSLINGER4_EPOCH.unlockInfo": "Taklukan [gold]Babak[/gold] [blue]3[/blue] sebagai [red]Penembak[/red]{IsRevealed:| untuk mengungkap zaman ini}.",
+  "GUNSLINGER5_EPOCH.title": "Mesiu dan Abu",
+  "GUNSLINGER5_EPOCH.description": "Peluru mengakhiri satu pertarungan.\nApi mengakhiri semuanya.",
+  "GUNSLINGER5_EPOCH.unlockInfo": "{IsRevealed:Sudah membunuh|Bunuh} [blue]15[/blue] [purple]Elit[/purple] sebagai [red]Penembak[/red]{IsRevealed:| untuk mengungkap zaman ini}.",
+  "GUNSLINGER6_EPOCH.title": "Peluru Emas",
+  "GUNSLINGER6_EPOCH.description": "Ia menempa satu peluru dari hadiah pertamanya.\nBerapa kali pun ditembakkan, saat fajar peluru itu kembali ke silinder.",
+  "GUNSLINGER6_EPOCH.unlockInfo": "{IsRevealed:Sudah membunuh|Bunuh} [blue]15[/blue] [red]Bos[/red] sebagai [red]Penembak[/red]{IsRevealed:| untuk mengungkap zaman ini}.",
+  "GUNSLINGER7_EPOCH.title": "Duel Terakhir",
+  "GUNSLINGER7_EPOCH.description": "Tepat tengah hari, seseorang dengan wajahnya telah menunggu.\nMereka mencabut pistol bersamaan.",
+  "GUNSLINGER7_EPOCH.unlockInfo": "Taklukan [red]Angkatan[/red] [blue]1[/blue] sebagai [red]Penembak[/red]{IsRevealed:| untuk mengungkap zaman ini}."
+}

@@ -1,4 +1,8 @@
 {
   "GUNSLINGER-GUNPOWDER_TONIC.title": "Пороховой тоник",
-  "GUNSLINGER-GUNPOWDER_TONIC.description": "Полностью перезаряжает [gold]Патроны[/gold] и дает по [blue]3[/blue] [gold]Бронебойных[/gold] и [gold]Зажигательных патрона[/gold]."
+  "GUNSLINGER-GUNPOWDER_TONIC.description": "Полностью перезаряжает [gold]Патроны[/gold] и дает по [blue]3[/blue] [gold]Бронебойных[/gold] и [gold]Зажигательных патрона[/gold].",
+  "GUNSLINGER-SNAKE_OIL.title": "Змеиное масло",
+  "GUNSLINGER-SNAKE_OIL.description": "Перезаряжает [blue]3[/blue] [gold]Патронов[/gold].\nВы берете [blue]2[/blue] карты.",
+  "GUNSLINGER-LIQUID_DYNAMITE.title": "Жидкий динамит",
+  "GUNSLINGER-LIQUID_DYNAMITE.description": "Накладывает [blue]12[/blue] [gold]Порохового ожога[/gold] на ВСЕХ врагов."
 }

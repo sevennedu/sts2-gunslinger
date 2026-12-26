@@ -19,5 +19,11 @@
   "GUNSLINGER-IRON_GRIT_POWER.smartDescription": "En rechargeant ou en tirant la [gold]Dernière Balle[/gold], gagnez [blue]{Amount}[/blue] d'[gold]Armure[/gold].",
   "GUNSLINGER-GUNSLINGER_FORM_POWER.title": "Légende de l'Ouest",
   "GUNSLINGER-GUNSLINGER_FORM_POWER.description": "Début du tour : recharge des [gold]Munitions[/gold], ajoute [gold]Détente Sensible[/gold] et charge des balles spéciales.",
-  "GUNSLINGER-GUNSLINGER_FORM_POWER.smartDescription": "Début du tour : +[blue]2[/blue]x[blue]{Amount}[/blue] [gold]Munitions[/gold], +[blue]{Amount}[/blue] [gold]Détente Sensible[/gold], +[blue]{Amount}[/blue] [gold]Perforante[/gold] & [gold]Incendiaire[/gold]."
+  "GUNSLINGER-GUNSLINGER_FORM_POWER.smartDescription": "Début du tour : +[blue]2[/blue]x[blue]{Amount}[/blue] [gold]Munitions[/gold], +[blue]{Amount}[/blue] [gold]Détente Sensible[/gold], +[blue]{Amount}[/blue] [gold]Perforante[/gold] & [gold]Incendiaire[/gold].",
+  "GUNSLINGER-POWDER_TRAIL_POWER.title": "Traînée de Poudre",
+  "GUNSLINGER-POWDER_TRAIL_POWER.description": "Chaque fois que vous tirez votre [gold]Dernière Balle[/gold], appliquez X [gold]Brûlure de Poudre[/gold] à TOUS les ennemis.",
+  "GUNSLINGER-POWDER_TRAIL_POWER.smartDescription": "Chaque fois que vous tirez votre [gold]Dernière Balle[/gold], appliquez [blue]{Amount}[/blue] [gold]Brûlure de Poudre[/gold] à TOUS les ennemis.",
+  "GUNSLINGER-DESPERADO_POWER.title": "Desperado",
+  "GUNSLINGER-DESPERADO_POWER.description": "Chaque fois que vous tirez votre [gold]Dernière Balle[/gold], gagnez X [gold]Force[/gold].",
+  "GUNSLINGER-DESPERADO_POWER.smartDescription": "Chaque fois que vous tirez votre [gold]Dernière Balle[/gold], gagnez [blue]{Amount}[/blue] [gold]Force[/gold]."
 }

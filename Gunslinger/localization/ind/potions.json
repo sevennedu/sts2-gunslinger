@@ -1,4 +1,8 @@
 {
   "GUNSLINGER-GUNPOWDER_TONIC.title": "Tonik Mesiu",
-  "GUNSLINGER-GUNPOWDER_TONIC.description": "Isi penuh [gold]Amunisi[/gold] dan dapatkan [blue]3[/blue] [gold]Peluru Penembus[/gold] serta [blue]3[/blue] [gold]Peluru Pembakar[/gold]."
+  "GUNSLINGER-GUNPOWDER_TONIC.description": "Isi penuh [gold]Amunisi[/gold] dan dapatkan [blue]3[/blue] [gold]Peluru Penembus[/gold] serta [blue]3[/blue] [gold]Peluru Pembakar[/gold].",
+  "GUNSLINGER-SNAKE_OIL.title": "Minyak Ular",
+  "GUNSLINGER-SNAKE_OIL.description": "Isi ulang [blue]3[/blue] [gold]Amunisi[/gold].\nAmbil [blue]2[/blue] kartu.",
+  "GUNSLINGER-LIQUID_DYNAMITE.title": "Dinamit Cair",
+  "GUNSLINGER-LIQUID_DYNAMITE.description": "Terapkan [blue]12[/blue] [gold]Luka Mesiu[/gold] ke SEMUA musuh."
 }

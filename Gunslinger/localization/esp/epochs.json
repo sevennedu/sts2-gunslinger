@@ -1,0 +1,21 @@
+{
+  "STORY_GUNSLINGER": "El Pistolero",
+  "GUNSLINGER2_EPOCH.title": "El Pistolero",
+  "GUNSLINGER2_EPOCH.description": "Siguió una recompensa hasta la [gold]Torre[/gold] y encontró a su objetivo ya muerto.\nLa Torre le ofreció otro.",
+  "GUNSLINGER2_EPOCH.unlockInfo": "{IsRevealed:Completaste|Completa} el [gold]acto[/gold] [blue]1[/blue] con [red]El Pistolero[/red]{IsRevealed:| para revelar esta era}.",
+  "GUNSLINGER3_EPOCH.title": "Rastro Frío",
+  "GUNSLINGER3_EPOCH.description": "Las tierras baldías ardieron a su espalda.\nConservó una espuela, un cartel y un nombre que ya no dice en voz alta.",
+  "GUNSLINGER3_EPOCH.unlockInfo": "{IsRevealed:Completaste|Completa} el [gold]acto[/gold] [blue]2[/blue] con [red]El Pistolero[/red]{IsRevealed:| para revelar esta era}.",
+  "GUNSLINGER4_EPOCH.title": "Aceite de Serpiente",
+  "GUNSLINGER4_EPOCH.description": "Un buhonero le vendió una botella contra la muerte.\nSabía a pólvora. Funcionó.",
+  "GUNSLINGER4_EPOCH.unlockInfo": "{IsRevealed:Completaste|Completa} el [gold]acto[/gold] [blue]3[/blue] con [red]El Pistolero[/red]{IsRevealed:| para revelar esta era}.",
+  "GUNSLINGER5_EPOCH.title": "Pólvora y Cenizas",
+  "GUNSLINGER5_EPOCH.description": "Una bala termina una pelea.\nEl fuego las termina todas.",
+  "GUNSLINGER5_EPOCH.unlockInfo": "{IsRevealed:Eliminaste|Elimina} [blue]15[/blue] [purple]enemigos élite[/purple] con [red]El Pistolero[/red]{IsRevealed:| para revelar esta era}.",
+  "GUNSLINGER6_EPOCH.title": "La Bala de Oro",
+  "GUNSLINGER6_EPOCH.description": "Fundió una bala con su primera recompensa.\nPor más veces que la dispare, al amanecer está de vuelta en el tambor.",
+  "GUNSLINGER6_EPOCH.unlockInfo": "{IsRevealed:Eliminaste|Elimina} [blue]15[/blue] [red]jefes[/red] con [red]El Pistolero[/red]{IsRevealed:| para revelar esta era}.",
+  "GUNSLINGER7_EPOCH.title": "El Último Duelo",
+  "GUNSLINGER7_EPOCH.description": "Al mediodía lo esperaba alguien con su mismo rostro.\nDesenfundaron al mismo tiempo.",
+  "GUNSLINGER7_EPOCH.unlockInfo": "{IsRevealed:Completaste|Completa} [red]ascensión[/red] [blue]1[/blue] con [red]El Pistolero[/red]{IsRevealed:| para revelar esta era}."
+}

@@ -7,5 +7,17 @@
   "GUNSLINGER-LUCKY_SPUR.flavor": "Tinte juste assez fort pour écarter les imprudents.",
   "GUNSLINGER-OBSIDIAN_CYLINDER.title": "Barillet d'Obsidienne",
   "GUNSLINGER-OBSIDIAN_CYLINDER.description": "Augmente les [gold]Munitions[/gold] max. de [blue]2[/blue]. Commencez chaque combat avec [blue]2[/blue] [gold]Balles Perforantes[/gold].",
-  "GUNSLINGER-OBSIDIAN_CYLINDER.flavor": "Forgé dans le verre volcanique de la Flèche ; indéformable."
+  "GUNSLINGER-OBSIDIAN_CYLINDER.flavor": "Forgé dans le verre volcanique de la Flèche ; indéformable.",
+  "GUNSLINGER-WANTED_POSTER.title": "Avis de Recherche",
+  "GUNSLINGER-WANTED_POSTER.description": "Au début de chaque combat, appliquez [blue]3[/blue] [gold]Marque de Prime[/gold] à TOUS les ennemis.",
+  "GUNSLINGER-WANTED_POSTER.flavor": "Le visage a été rayé. Pas la récompense.",
+  "GUNSLINGER-TINDERBOX.title": "Boîte à Amadou",
+  "GUNSLINGER-TINDERBOX.description": "Au début de chaque combat, chargez [blue]2[/blue] [gold]Balles Incendiaires[/gold].",
+  "GUNSLINGER-TINDERBOX.flavor": "Une étincelle, c'est tout ce qu'elle a jamais demandé.",
+  "GUNSLINGER-LEATHER_HOLSTER.title": "Étui en Cuir",
+  "GUNSLINGER-LEATHER_HOLSTER.description": "Au début de chaque combat, ajoutez [blue]1[/blue] [gold]Détente Sensible[/gold] dans votre [gold]Main[/gold].",
+  "GUNSLINGER-LEATHER_HOLSTER.flavor": "Poli par mille dégainages éclair.",
+  "GUNSLINGER-GOLDEN_BULLET.title": "Balle en Or",
+  "GUNSLINGER-GOLDEN_BULLET.description": "Chaque fois que vous tirez votre [gold]Dernière Balle[/gold], infligez [blue]{Damage}[/blue] dégâts à TOUS les ennemis.",
+  "GUNSLINGER-GOLDEN_BULLET.flavor": "Trop précieuse pour être tirée. Il la tire quand même."
 }

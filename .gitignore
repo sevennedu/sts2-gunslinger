@@ -19,3 +19,6 @@ Directory.Build.props
 # Rider
 .idea/
 *.sln.DotSettings.user
+
+# Python
+__pycache__/

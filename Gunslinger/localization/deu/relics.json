@@ -7,5 +7,17 @@
   "GUNSLINGER-LUCKY_SPUR.flavor": "Klingelt laut genug, um Narren von der Straße zu warnen.",
   "GUNSLINGER-OBSIDIAN_CYLINDER.title": "Obsidiantrommel",
   "GUNSLINGER-OBSIDIAN_CYLINDER.description": "Erhöht die maximale [gold]Munition[/gold] um [blue]2[/blue]. Beginne jeden Kampf mit [blue]2[/blue] [gold]Panzerbrechender Munition[/gold].",
-  "GUNSLINGER-OBSIDIAN_CYLINDER.flavor": "Aus Vulkanglas des Turms geschmiedet; verzieht sich nie."
+  "GUNSLINGER-OBSIDIAN_CYLINDER.flavor": "Aus Vulkanglas des Turms geschmiedet; verzieht sich nie.",
+  "GUNSLINGER-WANTED_POSTER.title": "Steckbrief",
+  "GUNSLINGER-WANTED_POSTER.description": "Zu Beginn jedes Kampfes: Wende [blue]3[/blue] [gold]Kopfgeldmal[/gold] auf ALLE Gegner an.",
+  "GUNSLINGER-WANTED_POSTER.flavor": "Das Gesicht wurde zerkratzt. Die Belohnung nicht.",
+  "GUNSLINGER-TINDERBOX.title": "Zunderbüchse",
+  "GUNSLINGER-TINDERBOX.description": "Zu Beginn jedes Kampfes: Lade [blue]2[/blue] [gold]Brandmunition[/gold].",
+  "GUNSLINGER-TINDERBOX.flavor": "Mehr als einen Funken hat sie nie verlangt.",
+  "GUNSLINGER-LEATHER_HOLSTER.title": "Lederholster",
+  "GUNSLINGER-LEATHER_HOLSTER.description": "Zu Beginn jedes Kampfes: Nimm [blue]1[/blue] [gold]Feinabzug[/gold] auf deine [gold]Hand[/gold].",
+  "GUNSLINGER-LEATHER_HOLSTER.flavor": "Glatt gewetzt von tausend schnellen Zügen.",
+  "GUNSLINGER-GOLDEN_BULLET.title": "Goldene Kugel",
+  "GUNSLINGER-GOLDEN_BULLET.description": "Immer wenn du deine [gold]Letzte Kugel[/gold] abfeuerst: Füge ALLEN Gegnern [blue]{Damage}[/blue] Schaden zu.",
+  "GUNSLINGER-GOLDEN_BULLET.flavor": "Zu wertvoll zum Abfeuern. Er tut es trotzdem."
 }

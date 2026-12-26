@@ -7,5 +7,17 @@
   "GUNSLINGER-LUCKY_SPUR.flavor": "愚か者に道を空けさせるには十分な音色だ。",
   "GUNSLINGER-OBSIDIAN_CYLINDER.title": "黒曜石のシリンダー",
   "GUNSLINGER-OBSIDIAN_CYLINDER.description": "最大[gold]弾薬[/gold]+[blue]2[/blue]。戦闘開始時、[gold]徹甲弾[/gold][blue]2[/blue]を得る。",
-  "GUNSLINGER-OBSIDIAN_CYLINDER.flavor": "尖塔の火山ガラスで鍛えられた逸品。"
+  "GUNSLINGER-OBSIDIAN_CYLINDER.flavor": "尖塔の火山ガラスで鍛えられた逸品。",
+  "GUNSLINGER-WANTED_POSTER.title": "手配書",
+  "GUNSLINGER-WANTED_POSTER.description": "戦闘開始時、敵全体に[gold]賞金首の刻印[/gold][blue]3[/blue]を付与する。",
+  "GUNSLINGER-WANTED_POSTER.flavor": "顔は削り取られている。賞金額はそのままだ。",
+  "GUNSLINGER-TINDERBOX.title": "火口箱",
+  "GUNSLINGER-TINDERBOX.description": "戦闘開始時、[gold]焼夷弾[/gold][blue]2[/blue]を装填する。",
+  "GUNSLINGER-TINDERBOX.flavor": "求めるのは、いつも火花ひとつだけ。",
+  "GUNSLINGER-LEATHER_HOLSTER.title": "革のホルスター",
+  "GUNSLINGER-LEATHER_HOLSTER.description": "戦闘開始時、[gold]ヘアトリガー[/gold][blue]1[/blue]枚を[gold]手札[/gold]に加える。",
+  "GUNSLINGER-LEATHER_HOLSTER.flavor": "千度の早撃ちで滑らかに擦り切れている。",
+  "GUNSLINGER-GOLDEN_BULLET.title": "黄金の弾丸",
+  "GUNSLINGER-GOLDEN_BULLET.description": "[gold]ラストバレット[/gold]を撃つたび、敵全体に[blue]{Damage}[/blue]ダメージを与える。",
+  "GUNSLINGER-GOLDEN_BULLET.flavor": "撃つには惜しい。それでも彼は撃つ。"
 }

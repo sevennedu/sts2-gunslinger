@@ -1,0 +1,21 @@
+{
+  "STORY_GUNSLINGER": "حامل السلاح",
+  "GUNSLINGER2_EPOCH.title": "حامل السلاح",
+  "GUNSLINGER2_EPOCH.description": "تبع مكافأة إلى داخل [gold]Spire[/gold] فوجد هدفه ميتًا.\nفعرض عليه Spire هدفًا جديدًا.",
+  "GUNSLINGER2_EPOCH.unlockInfo": "اهزم [gold]الفصل[/gold] [blue]1[/blue] بـ [red]حامل السلاح[/red]{IsRevealed:| لكشف هذه الحقبة}.",
+  "GUNSLINGER3_EPOCH.title": "أثر بارد",
+  "GUNSLINGER3_EPOCH.description": "احترقت الأراضي القاحلة خلفه.\nاحتفظ بمهماز وملصق واسم لم يعد ينطق به.",
+  "GUNSLINGER3_EPOCH.unlockInfo": "اهزم [gold]الفصل[/gold] [blue]2[/blue] بـ [red]حامل السلاح[/red]{IsRevealed:| لكشف هذه الحقبة}.",
+  "GUNSLINGER4_EPOCH.title": "زيت الأفعى",
+  "GUNSLINGER4_EPOCH.description": "باعه بائع متجول زجاجة ضد الموت.\nكان طعمها كالبارود. وقد نجحت.",
+  "GUNSLINGER4_EPOCH.unlockInfo": "اهزم [gold]الفصل[/gold] [blue]3[/blue] بـ [red]حامل السلاح[/red]{IsRevealed:| لكشف هذه الحقبة}.",
+  "GUNSLINGER5_EPOCH.title": "بارود ورماد",
+  "GUNSLINGER5_EPOCH.description": "الرصاصة تنهي قتالًا واحدًا.\nوالنار تنهيها جميعًا.",
+  "GUNSLINGER5_EPOCH.unlockInfo": "{IsRevealed:قتلت|اقتل} [blue]15[/blue] من [purple]النخب[/purple] بـ [red]حامل السلاح[/red]{IsRevealed:| لكشف هذه الحقبة}.",
+  "GUNSLINGER6_EPOCH.title": "الرصاصة الذهبية",
+  "GUNSLINGER6_EPOCH.description": "سبك رصاصة من مكافأته الأولى.\nومهما أطلقها، تعود إلى الأسطوانة عند الفجر.",
+  "GUNSLINGER6_EPOCH.unlockInfo": "{IsRevealed:قتلت|اقتل} [blue]15[/blue] من [red]الزعماء[/red] بـ [red]حامل السلاح[/red]{IsRevealed:| لكشف هذه الحقبة}.",
+  "GUNSLINGER7_EPOCH.title": "المبارزة الأخيرة",
+  "GUNSLINGER7_EPOCH.description": "عند الظهيرة كان ينتظره شخص يحمل وجهه.\nسحبا سلاحيهما في اللحظة نفسها.",
+  "GUNSLINGER7_EPOCH.unlockInfo": "اهزم [red]الارتقاء[/red] [blue]1[/blue] بـ [red]حامل السلاح[/red]{IsRevealed:| لكشف هذه الحقبة}."
+}

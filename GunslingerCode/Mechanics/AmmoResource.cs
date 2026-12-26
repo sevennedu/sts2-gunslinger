@@ -9,7 +9,7 @@ namespace Gunslinger.GunslingerCode.Mechanics;
 
 /// <summary>
 /// Custom combat resource representing bullets loaded in the Gunslinger's revolver cylinder (Tambor / Munição).
-/// Automatically registered by BaseLib to display next to the Energy Orb and render bullet costs on cards.
+/// Automatically registered by BaseLib to render bullet costs on cards; AmmoDisplay shows the amount.
 /// </summary>
 public sealed class AmmoResource() : BasicCustomResource(ResourceId, -1)
 {
@@ -27,16 +27,8 @@ public sealed class AmmoResource() : BasicCustomResource(ResourceId, -1)
     public override string? IconPath => "charui/text_ammo.png".ImagePath();
     public override Color MainColor => new("D98E2B");
 
-    public override bool ShouldShowDisplay()
-    {
-        return Owner?.Character is Character.Gunslinger || Amount > 0;
-    }
-
-    public override string GetTextForAmount(int displayAmount)
-    {
-        int cap = ChamberManager.GetMaxAmmo(Owner);
-        return $"{displayAmount}/{cap}";
-    }
+    // AmmoDisplay shows it above the character instead of BaseLib's counter beside the Energy.
+    public override bool ShouldShowDisplay() => false;
 
     public override void PrepForCombat<T>(PlayerCombatState playerCombatState)
     {

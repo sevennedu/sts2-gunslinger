@@ -19,5 +19,11 @@
   "GUNSLINGER-IRON_GRIT_POWER.smartDescription": "เมื่อรีโหลดหรือยิง [gold]กระสุนนัดสุดท้าย[/gold]: ได้รับ [blue]{Amount}[/blue] [gold]บล็อก[/gold]",
   "GUNSLINGER-GUNSLINGER_FORM_POWER.title": "ตำนานแดนตะวันตก",
   "GUNSLINGER-GUNSLINGER_FORM_POWER.description": "เริ่มเทิร์น: รีโหลด [gold]กระสุน[/gold] เพิ่ม [gold]ไกลั่นไว[/gold] และบรรจุกระสุนพิเศษ",
-  "GUNSLINGER-GUNSLINGER_FORM_POWER.smartDescription": "เริ่มเทิร์น: +[blue]2[/blue]x[blue]{Amount}[/blue] [gold]กระสุน[/gold], +[blue]{Amount}[/blue] [gold]ไกลั่นไว[/gold] และกระสุนพิเศษ"
+  "GUNSLINGER-GUNSLINGER_FORM_POWER.smartDescription": "เริ่มเทิร์น: +[blue]2[/blue]x[blue]{Amount}[/blue] [gold]กระสุน[/gold], +[blue]{Amount}[/blue] [gold]ไกลั่นไว[/gold] และกระสุนพิเศษ",
+  "GUNSLINGER-POWDER_TRAIL_POWER.title": "รอยดินปืน",
+  "GUNSLINGER-POWDER_TRAIL_POWER.description": "ทุกครั้งที่ยิง [gold]กระสุนนัดสุดท้าย[/gold] สร้าง X [gold]เพลิงดินปืน[/gold] แก่ศัตรูทั้งหมด",
+  "GUNSLINGER-POWDER_TRAIL_POWER.smartDescription": "ทุกครั้งที่ยิง [gold]กระสุนนัดสุดท้าย[/gold] สร้าง [blue]{Amount}[/blue] [gold]เพลิงดินปืน[/gold] แก่ศัตรูทั้งหมด",
+  "GUNSLINGER-DESPERADO_POWER.title": "เดสเพอราโด",
+  "GUNSLINGER-DESPERADO_POWER.description": "ทุกครั้งที่ยิง [gold]กระสุนนัดสุดท้าย[/gold] ได้รับ X [gold]ความแข็งแรง[/gold]",
+  "GUNSLINGER-DESPERADO_POWER.smartDescription": "ทุกครั้งที่ยิง [gold]กระสุนนัดสุดท้าย[/gold] ได้รับ [blue]{Amount}[/blue] [gold]ความแข็งแรง[/gold]"
 }

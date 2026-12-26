@@ -19,5 +19,11 @@
   "GUNSLINGER-IRON_GRIT_POWER.smartDescription": "Saat isi ulang atau [gold]Peluru Terakhir[/gold]: dapatkan [blue]{Amount}[/blue] [gold]Blok[/gold].",
   "GUNSLINGER-GUNSLINGER_FORM_POWER.title": "Legenda Barat",
   "GUNSLINGER-GUNSLINGER_FORM_POWER.description": "Awal giliran: isi [gold]Amunisi[/gold], tambah [gold]Picu Sensitif[/gold], dan muat peluru khusus.",
-  "GUNSLINGER-GUNSLINGER_FORM_POWER.smartDescription": "Awal giliran: +[blue]2[/blue]x[blue]{Amount}[/blue] [gold]Amunisi[/gold], +[blue]{Amount}[/blue] [gold]Picu Sensitif[/gold] & peluru khusus."
+  "GUNSLINGER-GUNSLINGER_FORM_POWER.smartDescription": "Awal giliran: +[blue]2[/blue]x[blue]{Amount}[/blue] [gold]Amunisi[/gold], +[blue]{Amount}[/blue] [gold]Picu Sensitif[/gold] & peluru khusus.",
+  "GUNSLINGER-POWDER_TRAIL_POWER.title": "Jejak Mesiu",
+  "GUNSLINGER-POWDER_TRAIL_POWER.description": "Setiap kali kamu menembakkan [gold]Peluru Terakhir[/gold], terapkan X [gold]Luka Mesiu[/gold] ke SEMUA musuh.",
+  "GUNSLINGER-POWDER_TRAIL_POWER.smartDescription": "Setiap kali kamu menembakkan [gold]Peluru Terakhir[/gold], terapkan [blue]{Amount}[/blue] [gold]Luka Mesiu[/gold] ke SEMUA musuh.",
+  "GUNSLINGER-DESPERADO_POWER.title": "Desperado",
+  "GUNSLINGER-DESPERADO_POWER.description": "Setiap kali kamu menembakkan [gold]Peluru Terakhir[/gold], dapatkan X [gold]Kekuatan[/gold].",
+  "GUNSLINGER-DESPERADO_POWER.smartDescription": "Setiap kali kamu menembakkan [gold]Peluru Terakhir[/gold], dapatkan [blue]{Amount}[/blue] [gold]Kekuatan[/gold]."
 }

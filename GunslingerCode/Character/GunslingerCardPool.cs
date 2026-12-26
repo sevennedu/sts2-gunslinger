@@ -1,6 +1,9 @@
-﻿using BaseLib.Abstracts;
+using BaseLib.Abstracts;
 using Gunslinger.GunslingerCode.Extensions;
 using Godot;
+using Gunslinger.GunslingerCode.Timeline;
+using MegaCrit.Sts2.Core.Models;
+using MegaCrit.Sts2.Core.Unlocks;
 
 namespace Gunslinger.GunslingerCode.Character;
 
@@ -19,4 +22,13 @@ public class GunslingerCardPool : CustomCardPoolModel
     public override Color DeckEntryCardColor => Gunslinger.Color;
 
     public override bool IsColorless => false;
+
+    protected override IEnumerable<CardModel> FilterThroughEpochs(UnlockState unlockState, IEnumerable<CardModel> cards)
+    {
+        var locked = new List<CardModel>();
+        if (!unlockState.IsEpochRevealed<Gunslinger2Epoch>()) locked.AddRange(Gunslinger2Epoch.Cards);
+        if (!unlockState.IsEpochRevealed<Gunslinger5Epoch>()) locked.AddRange(Gunslinger5Epoch.Cards);
+        if (!unlockState.IsEpochRevealed<Gunslinger7Epoch>()) locked.AddRange(Gunslinger7Epoch.Cards);
+        return cards.ExceptBy(locked.Select(c => c.Id), c => c.Id);
+    }
 }

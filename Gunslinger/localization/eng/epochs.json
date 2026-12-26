@@ -1,0 +1,21 @@
+{
+  "STORY_GUNSLINGER": "The Gunslinger",
+  "GUNSLINGER2_EPOCH.title": "The Gunslinger",
+  "GUNSLINGER2_EPOCH.description": "He followed a bounty into the [gold]Spire[/gold] and found the target already dead.\nThe Spire offered him a new one.",
+  "GUNSLINGER2_EPOCH.unlockInfo": "Beat [gold]Act[/gold] [blue]1[/blue] with the [red]Gunslinger[/red]{IsRevealed:| to reveal this Epoch}.",
+  "GUNSLINGER3_EPOCH.title": "Cold Trail",
+  "GUNSLINGER3_EPOCH.description": "The badlands burned behind him.\nHe kept a spur, a poster and a name he no longer says aloud.",
+  "GUNSLINGER3_EPOCH.unlockInfo": "Beat [gold]Act[/gold] [blue]2[/blue] with the [red]Gunslinger[/red]{IsRevealed:| to reveal this Epoch}.",
+  "GUNSLINGER4_EPOCH.title": "Snake Oil",
+  "GUNSLINGER4_EPOCH.description": "A peddler sold him a bottle against death.\nIt tasted of gunpowder. It worked.",
+  "GUNSLINGER4_EPOCH.unlockInfo": "Beat [gold]Act[/gold] [blue]3[/blue] with the [red]Gunslinger[/red]{IsRevealed:| to reveal this Epoch}.",
+  "GUNSLINGER5_EPOCH.title": "Powder and Ash",
+  "GUNSLINGER5_EPOCH.description": "A bullet ends one fight.\nFire ends all of them.",
+  "GUNSLINGER5_EPOCH.unlockInfo": "{IsRevealed:Killed|Kill} [blue]15[/blue] [purple]Elites[/purple] with the [red]Gunslinger[/red]{IsRevealed:| to reveal this Epoch}.",
+  "GUNSLINGER6_EPOCH.title": "The Golden Bullet",
+  "GUNSLINGER6_EPOCH.description": "He cast one bullet from his first reward.\nNo matter how often he fires it, it is back in the cylinder by dawn.",
+  "GUNSLINGER6_EPOCH.unlockInfo": "{IsRevealed:Killed|Kill} [blue]15[/blue] [red]Bosses[/red] with the [red]Gunslinger[/red]{IsRevealed:| to reveal this Epoch}.",
+  "GUNSLINGER7_EPOCH.title": "The Last Duel",
+  "GUNSLINGER7_EPOCH.description": "At high noon, someone wearing his face was waiting.\nThey drew at the same time.",
+  "GUNSLINGER7_EPOCH.unlockInfo": "Beat [red]Ascension[/red] [blue]1[/blue] with the [red]Gunslinger[/red]{IsRevealed:| to reveal this Epoch}."
+}

@@ -7,5 +7,17 @@
   "GUNSLINGER-LUCKY_SPUR.flavor": "Suena lo justo para advertir a los imprudentes.",
   "GUNSLINGER-OBSIDIAN_CYLINDER.title": "Tambor de Obsidiana",
   "GUNSLINGER-OBSIDIAN_CYLINDER.description": "Aumenta la capacidad máxima de [gold]Munición[/gold] en [blue]2[/blue]. Inicia cada combate con [blue]2[/blue] [gold]Balas Perforantes[/gold].",
-  "GUNSLINGER-OBSIDIAN_CYLINDER.flavor": "Forjado con vidrio volcánico de la Aguja; jamás se deforma."
+  "GUNSLINGER-OBSIDIAN_CYLINDER.flavor": "Forjado con vidrio volcánico de la Aguja; jamás se deforma.",
+  "GUNSLINGER-WANTED_POSTER.title": "Cartel de Se Busca",
+  "GUNSLINGER-WANTED_POSTER.description": "Al inicio de cada combate, aplica [blue]3[/blue] de [gold]Marca de Caza[/gold] a TODOS los enemigos.",
+  "GUNSLINGER-WANTED_POSTER.flavor": "La cara está tachada. La recompensa, no.",
+  "GUNSLINGER-TINDERBOX.title": "Caja de Yesca",
+  "GUNSLINGER-TINDERBOX.description": "Al inicio de cada combate, carga [blue]2[/blue] [gold]Balas Incendiarias[/gold].",
+  "GUNSLINGER-TINDERBOX.flavor": "Una chispa es todo lo que siempre pidió.",
+  "GUNSLINGER-LEATHER_HOLSTER.title": "Funda de Cuero",
+  "GUNSLINGER-LEATHER_HOLSTER.description": "Al inicio de cada combate, agrega [blue]1[/blue] [gold]Gatillo Sensible[/gold] a tu [gold]Mano[/gold].",
+  "GUNSLINGER-LEATHER_HOLSTER.flavor": "Desgastada por mil desenfundes rápidos.",
+  "GUNSLINGER-GOLDEN_BULLET.title": "Bala de Oro",
+  "GUNSLINGER-GOLDEN_BULLET.description": "Cada vez que dispares tu [gold]Última Bala[/gold], inflige [blue]{Damage}[/blue] de daño a TODOS los enemigos.",
+  "GUNSLINGER-GOLDEN_BULLET.flavor": "Demasiado valiosa para dispararla. Él la dispara igual."
 }

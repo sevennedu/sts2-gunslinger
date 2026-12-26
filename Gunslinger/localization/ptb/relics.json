@@ -7,5 +7,17 @@
   "GUNSLINGER-LUCKY_SPUR.flavor": "Tilinta alto o bastante para avisar os tolos a saírem do caminho.",
   "GUNSLINGER-OBSIDIAN_CYLINDER.title": "Tambor de Obsidiana",
   "GUNSLINGER-OBSIDIAN_CYLINDER.description": "Aumenta a capacidade máxima de [gold]Munição[/gold] em [blue]2[/blue]. Inicie cada combate com [blue]2[/blue] [gold]Balas Perfurantes[/gold].",
-  "GUNSLINGER-OBSIDIAN_CYLINDER.flavor": "Forjado em vidro vulcânico do Pináculo; nunca empena, não importa o calor do tiroteio."
+  "GUNSLINGER-OBSIDIAN_CYLINDER.flavor": "Forjado em vidro vulcânico do Pináculo; nunca empena, não importa o calor do tiroteio.",
+  "GUNSLINGER-WANTED_POSTER.title": "Cartaz de Procurado",
+  "GUNSLINGER-WANTED_POSTER.description": "No início de cada combate, aplique [blue]3[/blue] de [gold]Marca de Caça[/gold] a TODOS os inimigos.",
+  "GUNSLINGER-WANTED_POSTER.flavor": "O rosto foi riscado. A recompensa, não.",
+  "GUNSLINGER-TINDERBOX.title": "Caixa de Pederneira",
+  "GUNSLINGER-TINDERBOX.description": "No início de cada combate, carregue [blue]2[/blue] [gold]Balas Incendiárias[/gold].",
+  "GUNSLINGER-TINDERBOX.flavor": "Uma faísca é tudo o que ela sempre pediu.",
+  "GUNSLINGER-LEATHER_HOLSTER.title": "Coldre de Couro",
+  "GUNSLINGER-LEATHER_HOLSTER.description": "No início de cada combate, adicione [blue]1[/blue] [gold]Gatilho Leve[/gold] na sua [gold]Mão[/gold].",
+  "GUNSLINGER-LEATHER_HOLSTER.flavor": "Gasto por mil saques rápidos.",
+  "GUNSLINGER-GOLDEN_BULLET.title": "Bala de Ouro",
+  "GUNSLINGER-GOLDEN_BULLET.description": "Sempre que você disparar sua [gold]Última Bala[/gold], cause [blue]{Damage}[/blue] de dano a TODOS os inimigos.",
+  "GUNSLINGER-GOLDEN_BULLET.flavor": "Valiosa demais para disparar. Ele dispara mesmo assim."
 }

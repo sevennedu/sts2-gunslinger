@@ -1,0 +1,21 @@
+{
+  "STORY_GUNSLINGER": "O Pistoleiro",
+  "GUNSLINGER2_EPOCH.title": "O Pistoleiro",
+  "GUNSLINGER2_EPOCH.description": "Ele seguiu uma recompensa até o [gold]Pináculo[/gold] e encontrou o alvo já morto.\nO Pináculo lhe ofereceu outro.",
+  "GUNSLINGER2_EPOCH.unlockInfo": "{IsRevealed:Concluiu|Conclua} o [gold]Ato[/gold] [blue]1[/blue] com o [red]Pistoleiro[/red]{IsRevealed:| para revelar esta Época}.",
+  "GUNSLINGER3_EPOCH.title": "Rastro Frio",
+  "GUNSLINGER3_EPOCH.description": "As terras áridas arderam atrás dele.\nEle guardou uma espora, um cartaz e um nome que não diz mais em voz alta.",
+  "GUNSLINGER3_EPOCH.unlockInfo": "{IsRevealed:Concluiu|Conclua} o [gold]Ato[/gold] [blue]2[/blue] com o [red]Pistoleiro[/red]{IsRevealed:| para revelar esta Época}.",
+  "GUNSLINGER4_EPOCH.title": "Óleo de Cobra",
+  "GUNSLINGER4_EPOCH.description": "Um mascate lhe vendeu uma garrafa contra a morte.\nTinha gosto de pólvora. Funcionou.",
+  "GUNSLINGER4_EPOCH.unlockInfo": "{IsRevealed:Concluiu|Conclua} o [gold]Ato[/gold] [blue]3[/blue] com o [red]Pistoleiro[/red]{IsRevealed:| para revelar esta Época}.",
+  "GUNSLINGER5_EPOCH.title": "Pólvora e Cinzas",
+  "GUNSLINGER5_EPOCH.description": "Uma bala encerra uma luta.\nO fogo encerra todas.",
+  "GUNSLINGER5_EPOCH.unlockInfo": "{IsRevealed:Derrotou|Derrote} [blue]15[/blue] [purple]Elites[/purple] com o [red]Pistoleiro[/red]{IsRevealed:| para revelar esta Época}.",
+  "GUNSLINGER6_EPOCH.title": "A Bala de Ouro",
+  "GUNSLINGER6_EPOCH.description": "Ele fundiu uma bala com sua primeira recompensa.\nNão importa quantas vezes a dispare, ao amanhecer ela está de volta no tambor.",
+  "GUNSLINGER6_EPOCH.unlockInfo": "{IsRevealed:Derrotou|Derrote} [blue]15[/blue] [red]Chefes[/red] com o [red]Pistoleiro[/red]{IsRevealed:| para revelar esta Época}.",
+  "GUNSLINGER7_EPOCH.title": "O Último Duelo",
+  "GUNSLINGER7_EPOCH.description": "Ao meio-dia, alguém com o rosto dele o esperava.\nOs dois sacaram ao mesmo tempo.",
+  "GUNSLINGER7_EPOCH.unlockInfo": "{IsRevealed:Concluiu|Conclua} [red]Ascensão[/red] [blue]1[/blue] com o [red]Pistoleiro[/red]{IsRevealed:| para revelar esta Época}."
+}

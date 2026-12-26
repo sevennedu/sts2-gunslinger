@@ -7,5 +7,17 @@
   "GUNSLINGER-LUCKY_SPUR.flavor": "Tintinna abbastanza forte da avvertire gli stolti.",
   "GUNSLINGER-OBSIDIAN_CYLINDER.title": "Tamburo d'Ossidiana",
   "GUNSLINGER-OBSIDIAN_CYLINDER.description": "Aumenta le [gold]Munizioni[/gold] massime di [blue]2[/blue]. Inizi ogni combattimento con [blue]2[/blue] [gold]Proiettili Perforanti[/gold].",
-  "GUNSLINGER-OBSIDIAN_CYLINDER.flavor": "Forgiato nel vetro vulcanico della Guglia."
+  "GUNSLINGER-OBSIDIAN_CYLINDER.flavor": "Forgiato nel vetro vulcanico della Guglia.",
+  "GUNSLINGER-WANTED_POSTER.title": "Manifesto da Ricercato",
+  "GUNSLINGER-WANTED_POSTER.description": "All'inizio di ogni combattimento, applichi [blue]3[/blue] di [gold]Marchio di Taglia[/gold] a TUTTI i nemici.",
+  "GUNSLINGER-WANTED_POSTER.flavor": "Il volto è stato graffiato via. La ricompensa no.",
+  "GUNSLINGER-TINDERBOX.title": "Scatola dell'Esca",
+  "GUNSLINGER-TINDERBOX.description": "All'inizio di ogni combattimento, carica [blue]2[/blue] [gold]Proiettili Incendiari[/gold].",
+  "GUNSLINGER-TINDERBOX.flavor": "Una scintilla è tutto ciò che ha mai chiesto.",
+  "GUNSLINGER-LEATHER_HOLSTER.title": "Fondina di Cuoio",
+  "GUNSLINGER-LEATHER_HOLSTER.description": "All'inizio di ogni combattimento, aggiungi [blue]1[/blue] [gold]Grilletto Sensibile[/gold] alla tua [gold]Mano[/gold].",
+  "GUNSLINGER-LEATHER_HOLSTER.flavor": "Levigata da mille estrazioni fulminee.",
+  "GUNSLINGER-GOLDEN_BULLET.title": "Pallottola d'Oro",
+  "GUNSLINGER-GOLDEN_BULLET.description": "Ogni volta che spari la tua [gold]Ultima Pallottola[/gold], infliggi [blue]{Damage}[/blue] di danno a TUTTI i nemici.",
+  "GUNSLINGER-GOLDEN_BULLET.flavor": "Troppo preziosa per spararla. Lui la spara lo stesso."
 }

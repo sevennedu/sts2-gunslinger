@@ -1,0 +1,21 @@
+{
+  "STORY_GUNSLINGER": "Der Revolverheld",
+  "GUNSLINGER2_EPOCH.title": "Der Revolverheld",
+  "GUNSLINGER2_EPOCH.description": "Er folgte einem Kopfgeld in den [gold]Spire[/gold] und fand sein Ziel bereits tot vor.\nDer Spire bot ihm ein neues an.",
+  "GUNSLINGER2_EPOCH.unlockInfo": "{IsRevealed:Du hast|Besiege} [gold]Akt[/gold] [blue]1[/blue] mit dem [red]Revolverhelden[/red]{IsRevealed: besiegt|, um diese Epoche aufzudecken}.",
+  "GUNSLINGER3_EPOCH.title": "Kalte Spur",
+  "GUNSLINGER3_EPOCH.description": "Hinter ihm brannte das Ödland.\nEr behielt einen Sporn, einen Steckbrief und einen Namen, den er nicht mehr ausspricht.",
+  "GUNSLINGER3_EPOCH.unlockInfo": "{IsRevealed:Du hast|Besiege} [gold]Akt[/gold] [blue]2[/blue] mit dem [red]Revolverhelden[/red]{IsRevealed: besiegt|, um diese Epoche aufzudecken}.",
+  "GUNSLINGER4_EPOCH.title": "Schlangenöl",
+  "GUNSLINGER4_EPOCH.description": "Ein Hausierer verkaufte ihm eine Flasche gegen den Tod.\nSie schmeckte nach Schießpulver. Sie wirkte.",
+  "GUNSLINGER4_EPOCH.unlockInfo": "{IsRevealed:Du hast|Besiege} [gold]Akt[/gold] [blue]3[/blue] mit dem [red]Revolverhelden[/red]{IsRevealed: besiegt|, um diese Epoche aufzudecken}.",
+  "GUNSLINGER5_EPOCH.title": "Pulver und Asche",
+  "GUNSLINGER5_EPOCH.description": "Eine Kugel beendet einen Kampf.\nFeuer beendet sie alle.",
+  "GUNSLINGER5_EPOCH.unlockInfo": "{IsRevealed:Du hast|Töte} [blue]15[/blue] [purple]Eliten[/purple] mit dem [red]Revolverhelden[/red]{IsRevealed: getötet|, um diese Epoche aufzudecken}.",
+  "GUNSLINGER6_EPOCH.title": "Die goldene Kugel",
+  "GUNSLINGER6_EPOCH.description": "Aus seiner ersten Belohnung goss er eine Kugel.\nWie oft er sie auch abfeuert, im Morgengrauen steckt sie wieder in der Trommel.",
+  "GUNSLINGER6_EPOCH.unlockInfo": "{IsRevealed:Du hast|Töte} [blue]15[/blue] [red]Bosse[/red] mit dem [red]Revolverhelden[/red]{IsRevealed: getötet|, um diese Epoche aufzudecken}.",
+  "GUNSLINGER7_EPOCH.title": "Das letzte Duell",
+  "GUNSLINGER7_EPOCH.description": "Zur Mittagsstunde wartete jemand mit seinem Gesicht.\nSie zogen gleichzeitig.",
+  "GUNSLINGER7_EPOCH.unlockInfo": "{IsRevealed:Du hast|Besiege} [red]Aufstieg[/red] [blue]1[/blue] mit dem [red]Revolverhelden[/red]{IsRevealed: besiegt|, um diese Epoche aufzudecken}."
+}

@@ -19,5 +19,11 @@
   "GUNSLINGER-IRON_GRIT_POWER.smartDescription": "При перезарядке или [gold]Последнем патроне[/gold]: +[blue]{Amount}[/blue] [gold]защиты[/gold].",
   "GUNSLINGER-GUNSLINGER_FORM_POWER.title": "Легенда Запада",
   "GUNSLINGER-GUNSLINGER_FORM_POWER.description": "В начале хода перезаряжает [gold]Патроны[/gold], дает «[gold]Чуткий курок[/gold]» и спецпатроны.",
-  "GUNSLINGER-GUNSLINGER_FORM_POWER.smartDescription": "В начале хода: +[blue]2[/blue]x[blue]{Amount}[/blue] [gold]Патронов[/gold], +[blue]{Amount}[/blue] «[gold]Чуткий курок[/gold]» и спецпатроны."
+  "GUNSLINGER-GUNSLINGER_FORM_POWER.smartDescription": "В начале хода: +[blue]2[/blue]x[blue]{Amount}[/blue] [gold]Патронов[/gold], +[blue]{Amount}[/blue] «[gold]Чуткий курок[/gold]» и спецпатроны.",
+  "GUNSLINGER-POWDER_TRAIL_POWER.title": "Пороховая дорожка",
+  "GUNSLINGER-POWDER_TRAIL_POWER.description": "Каждый раз, когда вы выпускаете [gold]Последний патрон[/gold], накладывает X [gold]Порохового ожога[/gold] на ВСЕХ врагов.",
+  "GUNSLINGER-POWDER_TRAIL_POWER.smartDescription": "Каждый раз, когда вы выпускаете [gold]Последний патрон[/gold], накладывает [blue]{Amount}[/blue] [gold]Порохового ожога[/gold] на ВСЕХ врагов.",
+  "GUNSLINGER-DESPERADO_POWER.title": "Десперадо",
+  "GUNSLINGER-DESPERADO_POWER.description": "Каждый раз, когда вы выпускаете [gold]Последний патрон[/gold], дает X [gold]силы[/gold].",
+  "GUNSLINGER-DESPERADO_POWER.smartDescription": "Каждый раз, когда вы выпускаете [gold]Последний патрон[/gold], дает [blue]{Amount}[/blue] [gold]силы[/gold]."
 }

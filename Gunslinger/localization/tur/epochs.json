@@ -1,0 +1,21 @@
+{
+  "STORY_GUNSLINGER": "Silahşör",
+  "GUNSLINGER2_EPOCH.title": "Silahşör",
+  "GUNSLINGER2_EPOCH.description": "Bir ödülün peşinden [gold]Spire[/gold]'a girdi ve hedefini çoktan ölmüş buldu.\nSpire ona yenisini sundu.",
+  "GUNSLINGER2_EPOCH.unlockInfo": "{IsRevealed:|Bu Çağ'ı ortaya çıkarmak için }[red]Silahşör[/red] ile [blue]1.[/blue] [gold]Sahne[/gold]'yi tamamla.",
+  "GUNSLINGER3_EPOCH.title": "Soğuk İz",
+  "GUNSLINGER3_EPOCH.description": "Çorak topraklar arkasında yandı.\nBir mahmuz, bir ilan ve artık yüksek sesle söylemediği bir isim sakladı.",
+  "GUNSLINGER3_EPOCH.unlockInfo": "{IsRevealed:|Bu Çağ'ı ortaya çıkarmak için }[red]Silahşör[/red] ile [blue]2.[/blue] [gold]Sahne[/gold]'yi tamamla.",
+  "GUNSLINGER4_EPOCH.title": "Yılan Yağı",
+  "GUNSLINGER4_EPOCH.description": "Bir seyyar satıcı ona ölüme karşı bir şişe sattı.\nTadı barut gibiydi. İşe yaradı.",
+  "GUNSLINGER4_EPOCH.unlockInfo": "{IsRevealed:|Bu Çağ'ı ortaya çıkarmak için }[red]Silahşör[/red] ile [blue]3.[/blue] [gold]Sahne[/gold]'yi tamamla.",
+  "GUNSLINGER5_EPOCH.title": "Barut ve Kül",
+  "GUNSLINGER5_EPOCH.description": "Bir kurşun bir dövüşü bitirir.\nAteş hepsini bitirir.",
+  "GUNSLINGER5_EPOCH.unlockInfo": "{IsRevealed:|Bu Çağ'ı ortaya çıkarmak için }[red]Silahşör[/red] ile [blue]15[/blue] [purple]Elit[/purple] {IsRevealed:öldürdün|öldür}.",
+  "GUNSLINGER6_EPOCH.title": "Altın Kurşun",
+  "GUNSLINGER6_EPOCH.description": "İlk ödülünden tek bir kurşun döktü.\nKaç kez ateşlerse ateşlesin, şafakta yine toptadır.",
+  "GUNSLINGER6_EPOCH.unlockInfo": "{IsRevealed:|Bu Çağ'ı ortaya çıkarmak için }[red]Silahşör[/red] ile [blue]15[/blue] [red]Boss[/red] {IsRevealed:öldürdün|öldür}.",
+  "GUNSLINGER7_EPOCH.title": "Son Düello",
+  "GUNSLINGER7_EPOCH.description": "Öğle vakti, onun yüzünü taşıyan biri bekliyordu.\nSilahlarını aynı anda çektiler.",
+  "GUNSLINGER7_EPOCH.unlockInfo": "{IsRevealed:|Bu Çağ'ı ortaya çıkarmak için }[red]Silahşör[/red] ile [red]Yükseliş[/red] [blue]1[/blue]'i tamamla."
+}

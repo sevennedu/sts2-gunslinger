@@ -19,5 +19,11 @@
   "GUNSLINGER-IRON_GRIT_POWER.smartDescription": "装填或触发[gold]最后一发[/gold]时，获得[blue]{Amount}[/blue]点[gold]格挡[/gold]。",
   "GUNSLINGER-GUNSLINGER_FORM_POWER.title": "西部传奇",
   "GUNSLINGER-GUNSLINGER_FORM_POWER.description": "回合开始时：装填[gold]弹药[/gold]，将[gold]一触即发[/gold]加入手牌并装填特殊弹药。",
-  "GUNSLINGER-GUNSLINGER_FORM_POWER.smartDescription": "回合开始：+[blue]2[/blue]x[blue]{Amount}[/blue][gold]弹药[/gold]，+[blue]{Amount}[/blue][gold]一触即发[/gold]与特殊弹药。"
+  "GUNSLINGER-GUNSLINGER_FORM_POWER.smartDescription": "回合开始：+[blue]2[/blue]x[blue]{Amount}[/blue][gold]弹药[/gold]，+[blue]{Amount}[/blue][gold]一触即发[/gold]与特殊弹药。",
+  "GUNSLINGER-POWDER_TRAIL_POWER.title": "火药引线",
+  "GUNSLINGER-POWDER_TRAIL_POWER.description": "每当你射出[gold]最后一发[/gold]时，给予所有敌人X层[gold]火药灼烧[/gold]。",
+  "GUNSLINGER-POWDER_TRAIL_POWER.smartDescription": "每当你射出[gold]最后一发[/gold]时，给予所有敌人[blue]{Amount}[/blue]层[gold]火药灼烧[/gold]。",
+  "GUNSLINGER-DESPERADO_POWER.title": "亡命之徒",
+  "GUNSLINGER-DESPERADO_POWER.description": "每当你射出[gold]最后一发[/gold]时，获得X点[gold]力量[/gold]。",
+  "GUNSLINGER-DESPERADO_POWER.smartDescription": "每当你射出[gold]最后一发[/gold]时，获得[blue]{Amount}[/blue]点[gold]力量[/gold]。"
 }

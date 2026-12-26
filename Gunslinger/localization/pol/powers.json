@@ -19,5 +19,11 @@
   "GUNSLINGER-IRON_GRIT_POWER.smartDescription": "Przeładowanie lub [gold]Ostatni Nabój[/gold]: +[blue]{Amount}[/blue] pkt. [gold]Bloku[/gold].",
   "GUNSLINGER-GUNSLINGER_FORM_POWER.title": "Legenda Zachodu",
   "GUNSLINGER-GUNSLINGER_FORM_POWER.description": "Początek tury: przeładowuje [gold]Amunicję[/gold], dodaje [gold]Czuły Spust[/gold] i specjalne naboje.",
-  "GUNSLINGER-GUNSLINGER_FORM_POWER.smartDescription": "Początek tury: +[blue]2[/blue]x[blue]{Amount}[/blue] [gold]Amunicji[/gold], +[blue]{Amount}[/blue] [gold]Czuły Spust[/gold] i naboje."
+  "GUNSLINGER-GUNSLINGER_FORM_POWER.smartDescription": "Początek tury: +[blue]2[/blue]x[blue]{Amount}[/blue] [gold]Amunicji[/gold], +[blue]{Amount}[/blue] [gold]Czuły Spust[/gold] i naboje.",
+  "GUNSLINGER-POWDER_TRAIL_POWER.title": "Ścieżka Prochu",
+  "GUNSLINGER-POWDER_TRAIL_POWER.description": "Za każdym razem, gdy wystrzelisz [gold]Ostatni Nabój[/gold], nałóż X pkt. [gold]Prochowego Żaru[/gold] na WSZYSTKICH wrogów.",
+  "GUNSLINGER-POWDER_TRAIL_POWER.smartDescription": "Za każdym razem, gdy wystrzelisz [gold]Ostatni Nabój[/gold], nałóż [blue]{Amount}[/blue] pkt. [gold]Prochowego Żaru[/gold] na WSZYSTKICH wrogów.",
+  "GUNSLINGER-DESPERADO_POWER.title": "Desperado",
+  "GUNSLINGER-DESPERADO_POWER.description": "Za każdym razem, gdy wystrzelisz [gold]Ostatni Nabój[/gold], zyskaj X pkt. [gold]Siły[/gold].",
+  "GUNSLINGER-DESPERADO_POWER.smartDescription": "Za każdym razem, gdy wystrzelisz [gold]Ostatni Nabój[/gold], zyskaj [blue]{Amount}[/blue] pkt. [gold]Siły[/gold]."
 }

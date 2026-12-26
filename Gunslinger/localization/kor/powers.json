@@ -19,5 +19,11 @@
   "GUNSLINGER-IRON_GRIT_POWER.smartDescription": "재장전 또는 [gold]마지막 탄환[/gold] 발사 시 [gold]방어도[/gold] [blue]{Amount}[/blue] 획득.",
   "GUNSLINGER-GUNSLINGER_FORM_POWER.title": "서부의 전설",
   "GUNSLINGER-GUNSLINGER_FORM_POWER.description": "턴 시작 시 [gold]탄약[/gold] 재장전, [gold]민감한 방아쇠[/gold] 및 특수탄을 얻습니다.",
-  "GUNSLINGER-GUNSLINGER_FORM_POWER.smartDescription": "턴 시작 시: [gold]탄약[/gold] +[blue]2[/blue]x[blue]{Amount}[/blue], [gold]민감한 방아쇠[/gold] +[blue]{Amount}[/blue], 특수탄 +[blue]{Amount}[/blue]."
+  "GUNSLINGER-GUNSLINGER_FORM_POWER.smartDescription": "턴 시작 시: [gold]탄약[/gold] +[blue]2[/blue]x[blue]{Amount}[/blue], [gold]민감한 방아쇠[/gold] +[blue]{Amount}[/blue], 특수탄 +[blue]{Amount}[/blue].",
+  "GUNSLINGER-POWDER_TRAIL_POWER.title": "화약 자취",
+  "GUNSLINGER-POWDER_TRAIL_POWER.description": "[gold]마지막 탄환[/gold]을 발사할 때마다 적 전체에게 [gold]화약 작열[/gold]을 X 부여합니다.",
+  "GUNSLINGER-POWDER_TRAIL_POWER.smartDescription": "[gold]마지막 탄환[/gold]을 발사할 때마다 적 전체에게 [gold]화약 작열[/gold]을 [blue]{Amount}[/blue] 부여합니다.",
+  "GUNSLINGER-DESPERADO_POWER.title": "데스페라도",
+  "GUNSLINGER-DESPERADO_POWER.description": "[gold]마지막 탄환[/gold]을 발사할 때마다 [gold]힘[/gold]을 X 얻습니다.",
+  "GUNSLINGER-DESPERADO_POWER.smartDescription": "[gold]마지막 탄환[/gold]을 발사할 때마다 [gold]힘[/gold]을 [blue]{Amount}[/blue] 얻습니다."
 }

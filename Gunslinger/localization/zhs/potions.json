@@ -1,4 +1,8 @@
 {
   "GUNSLINGER-GUNPOWDER_TONIC.title": "火药烈酒",
-  "GUNSLINGER-GUNPOWDER_TONIC.description": "装满[gold]弹药[/gold]，并获得[blue]3[/blue]层[gold]穿甲弹[/gold]和[blue]3[/blue]层[gold]燃烧弹[/gold]。"
+  "GUNSLINGER-GUNPOWDER_TONIC.description": "装满[gold]弹药[/gold]，并获得[blue]3[/blue]层[gold]穿甲弹[/gold]和[blue]3[/blue]层[gold]燃烧弹[/gold]。",
+  "GUNSLINGER-SNAKE_OIL.title": "蛇油",
+  "GUNSLINGER-SNAKE_OIL.description": "装填[blue]3[/blue]发[gold]弹药[/gold]。\n抽[blue]2[/blue]张牌。",
+  "GUNSLINGER-LIQUID_DYNAMITE.title": "液体炸药",
+  "GUNSLINGER-LIQUID_DYNAMITE.description": "给予所有敌人[blue]12[/blue]层[gold]火药灼烧[/gold]。"
 }

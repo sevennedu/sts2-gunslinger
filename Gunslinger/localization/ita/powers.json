@@ -19,5 +19,11 @@
   "GUNSLINGER-IRON_GRIT_POWER.smartDescription": "Quando ricarichi o spari l'[gold]Ultima Pallottola[/gold], ottieni [blue]{Amount}[/blue] di [gold]Blocco[/gold].",
   "GUNSLINGER-GUNSLINGER_FORM_POWER.title": "Leggenda del West",
   "GUNSLINGER-GUNSLINGER_FORM_POWER.description": "Inizio turno: ricarica [gold]Munizioni[/gold], aggiunge [gold]Grilletto Sensibile[/gold] e carica proiettili speciali.",
-  "GUNSLINGER-GUNSLINGER_FORM_POWER.smartDescription": "Inizio turno: +[blue]2[/blue]x[blue]{Amount}[/blue] [gold]Munizioni[/gold], +[blue]{Amount}[/blue] [gold]Grilletto Sensibile[/gold], +[blue]{Amount}[/blue] proiettili speciali."
+  "GUNSLINGER-GUNSLINGER_FORM_POWER.smartDescription": "Inizio turno: +[blue]2[/blue]x[blue]{Amount}[/blue] [gold]Munizioni[/gold], +[blue]{Amount}[/blue] [gold]Grilletto Sensibile[/gold], +[blue]{Amount}[/blue] proiettili speciali.",
+  "GUNSLINGER-POWDER_TRAIL_POWER.title": "Scia di Polvere",
+  "GUNSLINGER-POWDER_TRAIL_POWER.description": "Ogni volta che spari la tua [gold]Ultima Pallottola[/gold], applichi X di [gold]Polvere Viva[/gold] a TUTTI i nemici.",
+  "GUNSLINGER-POWDER_TRAIL_POWER.smartDescription": "Ogni volta che spari la tua [gold]Ultima Pallottola[/gold], applichi [blue]{Amount}[/blue] di [gold]Polvere Viva[/gold] a TUTTI i nemici.",
+  "GUNSLINGER-DESPERADO_POWER.title": "Desperado",
+  "GUNSLINGER-DESPERADO_POWER.description": "Ogni volta che spari la tua [gold]Ultima Pallottola[/gold], ottieni X di [gold]Forza[/gold].",
+  "GUNSLINGER-DESPERADO_POWER.smartDescription": "Ogni volta che spari la tua [gold]Ultima Pallottola[/gold], ottieni [blue]{Amount}[/blue] di [gold]Forza[/gold]."
 }

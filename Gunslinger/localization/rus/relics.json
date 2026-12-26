@@ -7,5 +7,17 @@
   "GUNSLINGER-LUCKY_SPUR.flavor": "Звенит достаточно громко, чтобы глупцы ушли с дороги.",
   "GUNSLINGER-OBSIDIAN_CYLINDER.title": "Обсидиановый барабан",
   "GUNSLINGER-OBSIDIAN_CYLINDER.description": "Увеличивает максимум [gold]Патронов[/gold] на [blue]2[/blue]. В начале боя дает [blue]2[/blue] [gold]Бронебойных патрона[/gold].",
-  "GUNSLINGER-OBSIDIAN_CYLINDER.flavor": "Выкован из вулканического стекла Шпиля."
+  "GUNSLINGER-OBSIDIAN_CYLINDER.flavor": "Выкован из вулканического стекла Шпиля.",
+  "GUNSLINGER-WANTED_POSTER.title": "Плакат о розыске",
+  "GUNSLINGER-WANTED_POSTER.description": "В начале каждого боя накладывает [blue]3[/blue] [gold]Метки охотника[/gold] на ВСЕХ врагов.",
+  "GUNSLINGER-WANTED_POSTER.flavor": "Лицо зацарапано. Награда осталась.",
+  "GUNSLINGER-TINDERBOX.title": "Огниво",
+  "GUNSLINGER-TINDERBOX.description": "В начале каждого боя заряжает [blue]2[/blue] [gold]Зажигательных патронов[/gold].",
+  "GUNSLINGER-TINDERBOX.flavor": "Одна искра. Больше ей ничего и не нужно.",
+  "GUNSLINGER-LEATHER_HOLSTER.title": "Кожаная кобура",
+  "GUNSLINGER-LEATHER_HOLSTER.description": "В начале каждого боя добавляет [blue]1[/blue] «[gold]Чуткий курок[/gold]» в [gold]руку[/gold].",
+  "GUNSLINGER-LEATHER_HOLSTER.flavor": "Истерта тысячей быстрых выхватываний.",
+  "GUNSLINGER-GOLDEN_BULLET.title": "Золотая пуля",
+  "GUNSLINGER-GOLDEN_BULLET.description": "Каждый раз, когда вы выпускаете [gold]Последний патрон[/gold], наносит [blue]{Damage}[/blue] урона ВСЕМ врагам.",
+  "GUNSLINGER-GOLDEN_BULLET.flavor": "Слишком ценная, чтобы стрелять. Но он все равно стреляет."
 }

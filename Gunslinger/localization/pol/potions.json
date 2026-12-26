@@ -1,4 +1,8 @@
 {
   "GUNSLINGER-GUNPOWDER_TONIC.title": "Tonik Prochowy",
-  "GUNSLINGER-GUNPOWDER_TONIC.description": "Przeładuj całą [gold]Amunicję[/gold] oraz zyskaj po [blue]3[/blue] [gold]Naboje Przebijające[/gold] i [gold]Zapalające[/gold]."
+  "GUNSLINGER-GUNPOWDER_TONIC.description": "Przeładuj całą [gold]Amunicję[/gold] oraz zyskaj po [blue]3[/blue] [gold]Naboje Przebijające[/gold] i [gold]Zapalające[/gold].",
+  "GUNSLINGER-SNAKE_OIL.title": "Olej z Węża",
+  "GUNSLINGER-SNAKE_OIL.description": "Przeładuj [blue]3[/blue] [gold]Amunicji[/gold].\nDobierz [blue]2[/blue] karty.",
+  "GUNSLINGER-LIQUID_DYNAMITE.title": "Płynny Dynamit",
+  "GUNSLINGER-LIQUID_DYNAMITE.description": "Nałóż [blue]12[/blue] pkt. [gold]Prochowego Żaru[/gold] na WSZYSTKICH wrogów."
 }

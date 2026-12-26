@@ -7,5 +7,17 @@
   "GUNSLINGER-LUCKY_SPUR.flavor": "Dzwoni dość głośno, by ostrzec głupców.",
   "GUNSLINGER-OBSIDIAN_CYLINDER.title": "Obsydianowy Bębenek",
   "GUNSLINGER-OBSIDIAN_CYLINDER.description": "Zwiększa maks. [gold]Amunicję[/gold] o [blue]2[/blue]. Zaczynasz walkę z [blue]2[/blue] [gold]Nabojami Przebijającymi[/gold].",
-  "GUNSLINGER-OBSIDIAN_CYLINDER.flavor": "Wykuty z wulkanicznego szkła Iglicy."
+  "GUNSLINGER-OBSIDIAN_CYLINDER.flavor": "Wykuty z wulkanicznego szkła Iglicy.",
+  "GUNSLINGER-WANTED_POSTER.title": "List Gończy",
+  "GUNSLINGER-WANTED_POSTER.description": "Na początku każdej walki nałóż [blue]3[/blue] pkt. [gold]Znaku Łowcy[/gold] na WSZYSTKICH wrogów.",
+  "GUNSLINGER-WANTED_POSTER.flavor": "Twarz wydrapano. Nagrody nie.",
+  "GUNSLINGER-TINDERBOX.title": "Krzesiwo",
+  "GUNSLINGER-TINDERBOX.description": "Na początku każdej walki załaduj [blue]2[/blue] [gold]Naboje Zapalające[/gold].",
+  "GUNSLINGER-TINDERBOX.flavor": "Jedna iskra to wszystko, o co kiedykolwiek prosiło.",
+  "GUNSLINGER-LEATHER_HOLSTER.title": "Skórzana Kabura",
+  "GUNSLINGER-LEATHER_HOLSTER.description": "Na początku każdej walki dodaj [blue]1[/blue] [gold]Czuły Spust[/gold] na [gold]Rękę[/gold].",
+  "GUNSLINGER-LEATHER_HOLSTER.flavor": "Wytarta przez tysiąc szybkich dobyć.",
+  "GUNSLINGER-GOLDEN_BULLET.title": "Złota Kula",
+  "GUNSLINGER-GOLDEN_BULLET.description": "Za każdym razem, gdy wystrzelisz [gold]Ostatni Nabój[/gold], zadaj [blue]{Damage}[/blue] pkt. obrażeń WSZYSTKIM wrogom.",
+  "GUNSLINGER-GOLDEN_BULLET.flavor": "Zbyt cenna, by ją wystrzelić. On i tak to robi."
 }

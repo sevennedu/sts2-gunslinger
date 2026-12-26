@@ -19,5 +19,11 @@
   "GUNSLINGER-IRON_GRIT_POWER.smartDescription": "Sempre que recarregar [gold]Munição[/gold] ou disparar sua [gold]Última Bala[/gold], receba [blue]{Amount}[/blue] de [gold]Proteção[/gold].",
   "GUNSLINGER-GUNSLINGER_FORM_POWER.title": "Lenda do Oeste",
   "GUNSLINGER-GUNSLINGER_FORM_POWER.description": "No início do seu turno, recarrega [gold]Munição[/gold], adiciona [gold]Gatilho Leve[/gold] na Mão e carrega [gold]Bala Perfurante[/gold] e [gold]Incendiária[/gold].",
-  "GUNSLINGER-GUNSLINGER_FORM_POWER.smartDescription": "No início do turno, recarregue [blue]2[/blue]x[blue]{Amount}[/blue] de [gold]Munição[/gold], adicione [blue]{Amount}[/blue] [gold]Gatilho Leve[/gold] na [gold]Mão[/gold] e receba [blue]{Amount}[/blue] [gold]Bala Perfurante[/gold] e [gold]Incendiária[/gold]."
+  "GUNSLINGER-GUNSLINGER_FORM_POWER.smartDescription": "No início do turno, recarregue [blue]2[/blue]x[blue]{Amount}[/blue] de [gold]Munição[/gold], adicione [blue]{Amount}[/blue] [gold]Gatilho Leve[/gold] na [gold]Mão[/gold] e receba [blue]{Amount}[/blue] [gold]Bala Perfurante[/gold] e [gold]Incendiária[/gold].",
+  "GUNSLINGER-POWDER_TRAIL_POWER.title": "Rastro de Pólvora",
+  "GUNSLINGER-POWDER_TRAIL_POWER.description": "Sempre que você disparar sua [gold]Última Bala[/gold], aplique X de [gold]Pólvora Viva[/gold] a TODOS os inimigos.",
+  "GUNSLINGER-POWDER_TRAIL_POWER.smartDescription": "Sempre que você disparar sua [gold]Última Bala[/gold], aplique [blue]{Amount}[/blue] de [gold]Pólvora Viva[/gold] a TODOS os inimigos.",
+  "GUNSLINGER-DESPERADO_POWER.title": "Desperado",
+  "GUNSLINGER-DESPERADO_POWER.description": "Sempre que você disparar sua [gold]Última Bala[/gold], receba X de [gold]Força[/gold].",
+  "GUNSLINGER-DESPERADO_POWER.smartDescription": "Sempre que você disparar sua [gold]Última Bala[/gold], receba [blue]{Amount}[/blue] de [gold]Força[/gold]."
 }

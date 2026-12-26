@@ -1,0 +1,318 @@
+[gd_scene load_steps=16 format=3]
+
+[ext_resource type="Texture2D" path="res://Gunslinger/images/charselect/backdrop.png" id="backdrop"]
+
+[ext_resource type="Texture2D" path="res://Gunslinger/images/charselect/tail.png" id="tail"]
+
+[ext_resource type="Texture2D" path="res://Gunslinger/images/charselect/coat.png" id="coat"]
+
+[ext_resource type="Texture2D" path="res://Gunslinger/images/charselect/head.png" id="head"]
+
+[ext_resource type="Texture2D" path="res://Gunslinger/images/charselect/eyes.png" id="eyes"]
+
+[ext_resource type="Texture2D" path="res://Gunslinger/images/charselect/scarf.png" id="scarf"]
+
+[ext_resource type="Texture2D" path="res://Gunslinger/images/charselect/arm.png" id="arm"]
+
+[ext_resource type="Texture2D" path="res://Gunslinger/images/charselect/glow.png" id="glow"]
+
+[ext_resource type="Texture2D" path="res://Gunslinger/images/charselect/smoke.png" id="smoke"]
+
+[sub_resource type="Animation" id="Loop"]
+resource_name = "Loop"
+length = 6.0
+loop_mode = 1
+step = 0.02
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Figure/Body:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5, 1, 1.5, 2, 2.5, 3, 3.5, 4, 4.5, 5, 5.5, 6),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(0, 2.939), Vector2(0.75, 4.568), Vector2(1.299, 4.973), Vector2(1.5, 4.045), Vector2(1.299, 2.034), Vector2(0.75, -0.5226), Vector2(1.837e-16, -2.939), Vector2(-0.75, -4.568), Vector2(-1.299, -4.973), Vector2(-1.5, -4.045), Vector2(-1.299, -2.034), Vector2(-0.75, 0.5226), Vector2(-3.674e-16, 2.939)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Figure/Body:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.5, 1, 1.5, 2, 2.5, 3, 3.5, 4, 4.5, 5, 5.5, 6),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(1.002, 1.005), Vector2(1.004, 1.007), Vector2(1.004, 1.008), Vector2(1.003, 1.006), Vector2(1.002, 1.003), Vector2(0.9996, 0.9992), Vector2(0.9976, 0.9953), Vector2(0.9963, 0.9927), Vector2(0.996, 0.992), Vector2(0.9968, 0.9935), Vector2(0.9984, 0.9967), Vector2(1, 1.001), Vector2(1.002, 1.005)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Figure/Head:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.5, 1, 1.5, 2, 2.5, 3, 3.5, 4, 4.5, 5, 5.5, 6),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(-0.618, 0.752), Vector2(0.4158, 3.628), Vector2(1.338, 5.531), Vector2(1.902, 5.953), Vector2(1.956, 4.779), Vector2(1.486, 2.325), Vector2(0.618, -0.752), Vector2(-0.4158, -3.628), Vector2(-1.338, -5.531), Vector2(-1.902, -5.953), Vector2(-1.956, -4.779), Vector2(-1.486, -2.325), Vector2(-0.618, 0.752)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Figure/Head:rotation")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.5, 1, 1.5, 2, 2.5, 3, 3.5, 4, 4.5, 5, 5.5, 6),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.010462, 0.01076, 0.0081746, 0.0033992, -0.002287, -0.0073604, -0.010462, -0.01076, -0.0081746, -0.0033992, 0.002287, 0.0073604, 0.010462]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Figure/Scarf:position")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 0.5, 1, 1.5, 2, 2.5, 3, 3.5, 4, 4.5, 5, 5.5, 6),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(0, 2.342), Vector2(0.75, 4.516), Vector2(1.299, 5.481), Vector2(1.5, 4.977), Vector2(1.299, 3.139), Vector2(0.75, 0.4602), Vector2(1.837e-16, -2.342), Vector2(-0.75, -4.516), Vector2(-1.299, -5.481), Vector2(-1.5, -4.977), Vector2(-1.299, -3.139), Vector2(-0.75, -0.4602), Vector2(-3.674e-16, 2.342)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Figure/Arm:position")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 0.5, 1, 1.5, 2, 2.5, 3, 3.5, 4, 4.5, 5, 5.5, 6),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(2.853, -3.854), Vector2(2.007, 0.1675), Vector2(0.6237, 4.144), Vector2(-0.9271, 7.01), Vector2(-2.229, 7.998), Vector2(-2.934, 6.843), Vector2(-2.853, 3.854), Vector2(-2.007, -0.1675), Vector2(-0.6237, -4.144), Vector2(0.9271, -7.01), Vector2(2.229, -7.998), Vector2(2.934, -6.843), Vector2(2.853, -3.854)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("Figure/Arm:rotation")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0, 0.5, 1, 1.5, 2, 2.5, 3, 3.5, 4, 4.5, 5, 5.5, 6),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.0097082, 0.0048808, -0.0012543, -0.0070534, -0.010963, -0.011934, -0.0097082, -0.0048808, 0.0012543, 0.0070534, 0.010963, 0.011934, 0.0097082]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("Figure/Head/Eyes:modulate")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0, 0.5, 1, 1.5, 2, 2.5, 3, 3.5, 4, 4.5, 5, 5.5, 6),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Color(1.05, 1.05, 1.05, 1), Color(1.16, 1.16, 1.16, 1), Color(1.241, 1.241, 1.241, 1), Color(1.27, 1.27, 1.27, 1), Color(1.241, 1.241, 1.241, 1), Color(1.16, 1.16, 1.16, 1), Color(1.05, 1.05, 1.05, 1), Color(0.94, 0.94, 0.94, 1), Color(0.8595, 0.8595, 0.8595, 1), Color(0.83, 0.83, 0.83, 1), Color(0.8595, 0.8595, 0.8595, 1), Color(0.94, 0.94, 0.94, 1), Color(1.05, 1.05, 1.05, 1)]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("Sun:modulate")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0, 0.5, 1, 1.5, 2, 2.5, 3, 3.5, 4, 4.5, 5, 5.5, 6),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0.2411), Color(1, 1, 1, 0.2073), Color(1, 1, 1, 0.1715), Color(1, 1, 1, 0.1434), Color(1, 1, 1, 0.1304), Color(1, 1, 1, 0.1361), Color(1, 1, 1, 0.1589), Color(1, 1, 1, 0.1927), Color(1, 1, 1, 0.2285), Color(1, 1, 1, 0.2566), Color(1, 1, 1, 0.2696), Color(1, 1, 1, 0.2639), Color(1, 1, 1, 0.2411)]
+}
+
+[sub_resource type="AnimationLibrary" id="lib"]
+_data = {
+&"Loop": SubResource("Loop")
+}
+
+[sub_resource type="CanvasItemMaterial" id="add"]
+blend_mode = 1
+
+[sub_resource type="Shader" id="cloth"]
+code = "shader_type canvas_item;
+uniform bool sideways = false;
+uniform float size = 100.0;
+uniform float bend = 0.0;
+uniform float ripple = 3.0;
+uniform float speed = 2.0;
+uniform float phase = 0.0;
+varying vec4 tint;
+void vertex() { tint = COLOR; }
+void fragment() {
+	vec2 uv = UV;
+	float k = sideways ? 1.0 - uv.x : uv.y;
+	float o = (bend * k * k + ripple * k * sin(TIME * speed - k * 4.5 + phase)) / size;
+	if (sideways) { uv.y -= o; } else { uv.x -= o; }
+	COLOR = (uv.x < 0.0 || uv.x > 1.0 || uv.y < 0.0 || uv.y > 1.0) ? vec4(0.0) : texture(TEXTURE, uv) * tint;
+}
+"
+
+[sub_resource type="ShaderMaterial" id="wind"]
+shader = SubResource("cloth")
+shader_parameter/sideways = true
+shader_parameter/size = 412.0
+shader_parameter/ripple = 34.0
+shader_parameter/speed = 1.7
+
+[sub_resource type="Gradient" id="fade"]
+offsets = PackedFloat32Array(0, 0.2, 1)
+colors = PackedColorArray(1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 0)
+
+[sub_resource type="Curve" id="grow"]
+_data = [Vector2(0, 0.25), 0.0, 1.0, 0, 0, Vector2(1, 1), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[node name="GunslingerBg" type="Control"]
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -960.0
+offset_top = -540.0
+offset_right = 960.0
+offset_bottom = 540.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Backdrop" type="Sprite2D" parent="."]
+position = Vector2(-340, -90)
+scale = Vector2(2, 2)
+texture = ExtResource("backdrop")
+centered = false
+
+[node name="Sun" type="Sprite2D" parent="."]
+position = Vector2(1330, 400)
+scale = Vector2(9, 9)
+material = SubResource("add")
+texture = ExtResource("glow")
+modulate = Color(1, 1, 1, 0.2)
+
+[node name="Dust" type="CPUParticles2D" parent="."]
+position = Vector2(900, 950)
+amount = 14
+lifetime = 14.0
+preprocess = 14.0
+texture = ExtResource("smoke")
+emission_shape = 3
+emission_rect_extents = Vector2(1100, 120)
+direction = Vector2(1, -0.6)
+spread = 25.0
+gravity = Vector2(0, -2)
+initial_velocity_min = 20.0
+initial_velocity_max = 60.0
+scale_amount_min = 2.0
+scale_amount_max = 5.0
+color = Color(0.85, 0.5, 0.25, 0.22)
+color_ramp = SubResource("fade")
+
+[node name="Figure" type="Node2D" parent="."]
+position = Vector2(1385, 448)
+scale = Vector2(-1.22, 1.22)
+
+[node name="Tail" type="Node2D" parent="Figure"]
+
+[node name="Sprite" type="Sprite2D" parent="Figure/Tail"]
+position = Vector2(-809.2, 100.3)
+scale = Vector2(0.81967, 0.81967)
+texture = ExtResource("tail")
+centered = false
+material = SubResource("wind")
+
+[node name="Body" type="Node2D" parent="Figure"]
+
+[node name="Sprite" type="Sprite2D" parent="Figure/Body"]
+position = Vector2(-614.1, 27.4)
+scale = Vector2(0.81967, 0.81967)
+texture = ExtResource("coat")
+centered = false
+
+[node name="Head" type="Node2D" parent="Figure"]
+
+[node name="Sprite" type="Sprite2D" parent="Figure/Head"]
+position = Vector2(-380.5, -359.5)
+scale = Vector2(0.81967, 0.81967)
+texture = ExtResource("head")
+centered = false
+
+[node name="Eyes" type="Node2D" parent="Figure/Head"]
+
+[node name="Sprite" type="Sprite2D" parent="Figure/Head/Eyes"]
+position = Vector2(-75.6, -30.8)
+scale = Vector2(0.81967, 0.81967)
+texture = ExtResource("eyes")
+centered = false
+
+[node name="Scarf" type="Node2D" parent="Figure"]
+
+[node name="Sprite" type="Sprite2D" parent="Figure/Scarf"]
+position = Vector2(-266.6, 93.8)
+scale = Vector2(0.81967, 0.81967)
+texture = ExtResource("scarf")
+centered = false
+
+[node name="Cigar" type="CPUParticles2D" parent="Figure/Head"]
+position = Vector2(262, 128)
+amount = 16
+lifetime = 4.5
+preprocess = 4.5
+texture = ExtResource("smoke")
+emission_shape = 3
+emission_rect_extents = Vector2(3, 3)
+direction = Vector2(1, -0.6)
+spread = 25.0
+gravity = Vector2(-6, -26)
+initial_velocity_min = 8.0
+initial_velocity_max = 22.0
+scale_amount_min = 0.5
+scale_amount_max = 1.1
+color = Color(1, 0.93, 0.85, 0.4)
+color_ramp = SubResource("fade")
+scale_amount_curve = SubResource("grow")
+
+[node name="Arm" type="Node2D" parent="Figure"]
+
+[node name="Sprite" type="Sprite2D" parent="Figure/Arm"]
+position = Vector2(257.2, -199.7)
+scale = Vector2(0.81967, 0.81967)
+texture = ExtResource("arm")
+centered = false
+
+[node name="Embers" type="CPUParticles2D" parent="."]
+position = Vector2(960, 760)
+amount = 34
+lifetime = 9.0
+preprocess = 9.0
+texture = ExtResource("glow")
+emission_shape = 3
+emission_rect_extents = Vector2(1100, 420)
+direction = Vector2(1, -0.6)
+spread = 25.0
+gravity = Vector2(6, -14)
+initial_velocity_min = 10.0
+initial_velocity_max = 46.0
+scale_amount_min = 0.05
+scale_amount_max = 0.2
+color = Color(1, 0.72, 0.35, 0.95)
+color_ramp = SubResource("fade")
+material = SubResource("add")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("lib")
+}
+autoplay = "Loop"

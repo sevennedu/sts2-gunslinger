@@ -1,0 +1,21 @@
+{
+  "STORY_GUNSLINGER": "ガンスリンガー",
+  "GUNSLINGER2_EPOCH.title": "ガンスリンガー",
+  "GUNSLINGER2_EPOCH.description": "賞金首を追って[gold]スパイア[/gold]に入ったが、標的はすでに死んでいた。\nスパイアは新たな標的を差し出した。",
+  "GUNSLINGER2_EPOCH.unlockInfo": "[red]ガンスリンガー[/red]で[gold]第[/gold][blue]1[/blue][gold]層[/gold]をクリアする{IsRevealed:|と、この断章が明らかになる}。",
+  "GUNSLINGER3_EPOCH.title": "消えた足跡",
+  "GUNSLINGER3_EPOCH.description": "荒野は彼の背後で燃えた。\n残したのは拍車と手配書、そしてもう口にしない名前だけ。",
+  "GUNSLINGER3_EPOCH.unlockInfo": "[red]ガンスリンガー[/red]で[gold]第[/gold][blue]2[/blue][gold]層[/gold]をクリアする{IsRevealed:|と、この断章が明らかになる}。",
+  "GUNSLINGER4_EPOCH.title": "ガマの油",
+  "GUNSLINGER4_EPOCH.description": "行商人が、死を遠ざける瓶を売りつけた。\n火薬の味がした。効き目はあった。",
+  "GUNSLINGER4_EPOCH.unlockInfo": "[red]ガンスリンガー[/red]で[gold]第[/gold][blue]3[/blue][gold]層[/gold]をクリアする{IsRevealed:|と、この断章が明らかになる}。",
+  "GUNSLINGER5_EPOCH.title": "火薬と灰",
+  "GUNSLINGER5_EPOCH.description": "弾丸は一つの戦いを終わらせる。\n炎はすべてを終わらせる。",
+  "GUNSLINGER5_EPOCH.unlockInfo": "[red]ガンスリンガー[/red]で[purple]エリート[/purple]を[blue]15[/blue]体{IsRevealed:倒した|倒す}{IsRevealed:|と、この断章が明らかになる}。",
+  "GUNSLINGER6_EPOCH.title": "黄金の弾丸",
+  "GUNSLINGER6_EPOCH.description": "最初の賞金を溶かし、一発の弾丸を鋳た。\n何度撃っても、夜明けにはシリンダーに戻っている。",
+  "GUNSLINGER6_EPOCH.unlockInfo": "[red]ガンスリンガー[/red]で[red]ボス[/red]を[blue]15[/blue]体{IsRevealed:倒した|倒す}{IsRevealed:|と、この断章が明らかになる}。",
+  "GUNSLINGER7_EPOCH.title": "最後の決闘",
+  "GUNSLINGER7_EPOCH.description": "正午、自分と同じ顔の男が待っていた。\n二人は同時に銃を抜いた。",
+  "GUNSLINGER7_EPOCH.unlockInfo": "[red]ガンスリンガー[/red]で[red]アセンション[/red][blue]1[/blue]をクリアする{IsRevealed:|と、この断章が明らかになる}。"
+}

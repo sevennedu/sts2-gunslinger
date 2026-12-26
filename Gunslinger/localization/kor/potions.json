@@ -1,4 +1,8 @@
 {
   "GUNSLINGER-GUNPOWDER_TONIC.title": "화약 강장제",
-  "GUNSLINGER-GUNPOWDER_TONIC.description": "[gold]탄약[/gold]을 최대로 채우고 [gold]관통탄[/gold] [blue]3[/blue]과 [gold]소이탄[/gold] [blue]3[/blue]을 얻습니다."
+  "GUNSLINGER-GUNPOWDER_TONIC.description": "[gold]탄약[/gold]을 최대로 채우고 [gold]관통탄[/gold] [blue]3[/blue]과 [gold]소이탄[/gold] [blue]3[/blue]을 얻습니다.",
+  "GUNSLINGER-SNAKE_OIL.title": "뱀 기름",
+  "GUNSLINGER-SNAKE_OIL.description": "[gold]탄약[/gold]을 [blue]3[/blue] 재장전합니다.\n카드를 [blue]2[/blue]장 뽑습니다.",
+  "GUNSLINGER-LIQUID_DYNAMITE.title": "액체 다이너마이트",
+  "GUNSLINGER-LIQUID_DYNAMITE.description": "적 전체에게 [gold]화약 작열[/gold]을 [blue]12[/blue] 부여합니다."
 }

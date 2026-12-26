@@ -1,4 +1,8 @@
 {
   "GUNSLINGER-GUNPOWDER_TONIC.title": "โทนิกดินปืน",
-  "GUNSLINGER-GUNPOWDER_TONIC.description": "รีโหลด [gold]กระสุน[/gold] จนเต็ม และได้รับ [gold]กระสุนเจาะเกราะ[/gold] [blue]3[/blue] กับ [gold]กระสุนเพลิง[/gold] [blue]3[/blue]"
+  "GUNSLINGER-GUNPOWDER_TONIC.description": "รีโหลด [gold]กระสุน[/gold] จนเต็ม และได้รับ [gold]กระสุนเจาะเกราะ[/gold] [blue]3[/blue] กับ [gold]กระสุนเพลิง[/gold] [blue]3[/blue]",
+  "GUNSLINGER-SNAKE_OIL.title": "น้ำมันงู",
+  "GUNSLINGER-SNAKE_OIL.description": "รีโหลด [blue]3[/blue] [gold]กระสุน[/gold]\nจั่วการ์ด [blue]2[/blue] ใบ",
+  "GUNSLINGER-LIQUID_DYNAMITE.title": "ไดนาไมต์เหลว",
+  "GUNSLINGER-LIQUID_DYNAMITE.description": "สร้าง [blue]12[/blue] [gold]เพลิงดินปืน[/gold] แก่ศัตรูทั้งหมด"
 }

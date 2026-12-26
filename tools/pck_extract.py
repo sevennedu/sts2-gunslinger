@@ -1,7 +1,7 @@
 import struct, sys, os, re
 
 pck = r"C:\Program Files (x86)\Steam\steamapps\common\Slay the Spire 2\SlayTheSpire2.pck"
-out = r"C:\Users\Eduardo\.gemini\antigravity\scratch\sts2-refs\pck"
+out = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "sts2-refs", "pck")
 pattern = re.compile(sys.argv[1] if len(sys.argv) > 1 else r"localization/(eng|ptb)/")
 list_only = len(sys.argv) > 2 and sys.argv[2] == "list"
 

@@ -1,0 +1,21 @@
+{
+  "STORY_GUNSLINGER": "Стрелок",
+  "GUNSLINGER2_EPOCH.title": "Стрелок",
+  "GUNSLINGER2_EPOCH.description": "Погоня за наградой привела его в [gold]Шпиль[/gold], но цель была уже мертва.\nШпиль предложил ему новую.",
+  "GUNSLINGER2_EPOCH.unlockInfo": "{IsRevealed:Вы прошли|Пройдите} [blue]1-й[/blue] [gold]акт[/gold] за [red]Стрелка[/red]{IsRevealed:|, чтобы открыть эту эпоху}.",
+  "GUNSLINGER3_EPOCH.title": "Остывший след",
+  "GUNSLINGER3_EPOCH.description": "Пустоши горели у него за спиной.\nОн сохранил шпору, плакат и имя, которое больше не произносит вслух.",
+  "GUNSLINGER3_EPOCH.unlockInfo": "{IsRevealed:Вы прошли|Пройдите} [blue]2-й[/blue] [gold]акт[/gold] за [red]Стрелка[/red]{IsRevealed:|, чтобы открыть эту эпоху}.",
+  "GUNSLINGER4_EPOCH.title": "Змеиное масло",
+  "GUNSLINGER4_EPOCH.description": "Торговец продал ему бутылку от смерти.\nНа вкус она была как порох. Она помогла.",
+  "GUNSLINGER4_EPOCH.unlockInfo": "{IsRevealed:Вы прошли|Пройдите} [blue]2-й[/blue] [gold]акт[/gold] за [red]Стрелка[/red]{IsRevealed:|, чтобы открыть эту эпоху}.",
+  "GUNSLINGER5_EPOCH.title": "Порох и пепел",
+  "GUNSLINGER5_EPOCH.description": "Пуля заканчивает один бой.\nОгонь заканчивает все.",
+  "GUNSLINGER5_EPOCH.unlockInfo": "{IsRevealed:Вы убили|Убейте} [blue]15[/blue] [purple]элитных врагов[/purple] за [red]Стрелка[/red]{IsRevealed:|, чтобы открыть эту эпоху}.",
+  "GUNSLINGER6_EPOCH.title": "Золотая пуля",
+  "GUNSLINGER6_EPOCH.description": "Из первой награды он отлил пулю.\nСколько бы раз он ею ни стрелял, к рассвету она снова в барабане.",
+  "GUNSLINGER6_EPOCH.unlockInfo": "{IsRevealed:Вы убили|Убейте} [blue]15[/blue] [red]боссов[/red] за [red]Стрелка[/red]{IsRevealed:|, чтобы открыть эту эпоху}.",
+  "GUNSLINGER7_EPOCH.title": "Последняя дуэль",
+  "GUNSLINGER7_EPOCH.description": "В полдень его ждал кто-то с его собственным лицом.\nОни выхватили оружие одновременно.",
+  "GUNSLINGER7_EPOCH.unlockInfo": "{IsRevealed:Вы прошли|Пройдите} [red]Возвышение[/red] [blue]1[/blue] за [red]Стрелка[/red]{IsRevealed:|, чтобы открыть эту эпоху}."
+}

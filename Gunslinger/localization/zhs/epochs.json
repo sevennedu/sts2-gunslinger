@@ -1,0 +1,21 @@
+{
+  "STORY_GUNSLINGER": "枪手",
+  "GUNSLINGER2_EPOCH.title": "枪手",
+  "GUNSLINGER2_EPOCH.description": "他追着一份悬赏走进[gold]高塔[/gold]，却发现目标早已死去。\n高塔给了他一个新的目标。",
+  "GUNSLINGER2_EPOCH.unlockInfo": "以[red]枪手[/red]通关[blue]第一[/blue][gold]阶段[/gold]{IsRevealed:|来揭示这个历史节点}。",
+  "GUNSLINGER3_EPOCH.title": "冷却的踪迹",
+  "GUNSLINGER3_EPOCH.description": "荒原在他身后燃烧。\n他只留下一枚马刺、一张通缉令，和一个不再说出口的名字。",
+  "GUNSLINGER3_EPOCH.unlockInfo": "以[red]枪手[/red]通关[blue]第二[/blue][gold]阶段[/gold]{IsRevealed:|来揭示这个历史节点}。",
+  "GUNSLINGER4_EPOCH.title": "蛇油",
+  "GUNSLINGER4_EPOCH.description": "小贩卖给他一瓶抵御死亡的药。\n味道像火药。它奏效了。",
+  "GUNSLINGER4_EPOCH.unlockInfo": "以[red]枪手[/red]通关[blue]第三[/blue][gold]阶段[/gold]{IsRevealed:|来揭示这个历史节点}。",
+  "GUNSLINGER5_EPOCH.title": "火药与灰烬",
+  "GUNSLINGER5_EPOCH.description": "子弹结束一场战斗。\n火焰结束所有战斗。",
+  "GUNSLINGER5_EPOCH.unlockInfo": "{IsRevealed:已经|}以[red]枪手[/red]击杀[blue]15[/blue]个[purple]精英[/purple]{IsRevealed:|来揭示这个历史节点}。",
+  "GUNSLINGER6_EPOCH.title": "黄金子弹",
+  "GUNSLINGER6_EPOCH.description": "他用第一笔赏金铸了一颗子弹。\n无论射出多少次，黎明时它总会回到弹巢。",
+  "GUNSLINGER6_EPOCH.unlockInfo": "{IsRevealed:已经|}以[red]枪手[/red]击杀[blue]15[/blue]个[red]Boss[/red]{IsRevealed:|来揭示这个历史节点}。",
+  "GUNSLINGER7_EPOCH.title": "最后的决斗",
+  "GUNSLINGER7_EPOCH.description": "正午时分，一个长着他面孔的人在等他。\n两人同时拔枪。",
+  "GUNSLINGER7_EPOCH.unlockInfo": "以[red]枪手[/red]通关[red]进阶[/red][blue]1[/blue]{IsRevealed:|来揭示这个历史节点}。"
+}

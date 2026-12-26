@@ -1,4 +1,8 @@
 {
   "GUNSLINGER-GUNPOWDER_TONIC.title": "Gunpowder Tonic",
-  "GUNSLINGER-GUNPOWDER_TONIC.description": "Fully reload your [gold]Ammo[/gold] and gain [blue]3[/blue] [gold]Piercing Rounds[/gold] and [blue]3[/blue] [gold]Incendiary Rounds[/gold]."
+  "GUNSLINGER-GUNPOWDER_TONIC.description": "Fully reload your [gold]Ammo[/gold] and gain [blue]3[/blue] [gold]Piercing Rounds[/gold] and [blue]3[/blue] [gold]Incendiary Rounds[/gold].",
+  "GUNSLINGER-SNAKE_OIL.title": "Snake Oil",
+  "GUNSLINGER-SNAKE_OIL.description": "Reload [blue]3[/blue] [gold]Ammo[/gold].\nDraw [blue]2[/blue] cards.",
+  "GUNSLINGER-LIQUID_DYNAMITE.title": "Liquid Dynamite",
+  "GUNSLINGER-LIQUID_DYNAMITE.description": "Apply [blue]12[/blue] [gold]Powder Burn[/gold] to ALL enemies."
 }

@@ -1,0 +1,21 @@
+{
+  "STORY_GUNSLINGER": "총잡이",
+  "GUNSLINGER2_EPOCH.title": "총잡이",
+  "GUNSLINGER2_EPOCH.description": "그는 현상금을 쫓아 [gold]첨탑[/gold]에 들어섰지만 목표는 이미 죽어 있었습니다.\n첨탑은 새로운 목표를 내밀었습니다.",
+  "GUNSLINGER2_EPOCH.unlockInfo": "[red]총잡이[/red]로 [blue]1[/blue][gold]막[/gold]을 {IsRevealed:클리어했습니다|클리어해 이 역사를 드러내세요}.",
+  "GUNSLINGER3_EPOCH.title": "식어 버린 흔적",
+  "GUNSLINGER3_EPOCH.description": "황무지가 그의 등 뒤에서 불탔습니다.\n그는 박차 하나와 전단 한 장, 더는 입에 담지 않는 이름만 간직했습니다.",
+  "GUNSLINGER3_EPOCH.unlockInfo": "[red]총잡이[/red]로 [blue]2[/blue][gold]막[/gold]을 {IsRevealed:클리어했습니다|클리어해 이 역사를 드러내세요}.",
+  "GUNSLINGER4_EPOCH.title": "뱀 기름",
+  "GUNSLINGER4_EPOCH.description": "행상인이 죽음을 막는 병을 팔았습니다.\n화약 맛이 났습니다. 효과는 있었습니다.",
+  "GUNSLINGER4_EPOCH.unlockInfo": "[red]총잡이[/red]로 [blue]3[/blue][gold]막[/gold]을 {IsRevealed:클리어했습니다|클리어해 이 역사를 드러내세요}.",
+  "GUNSLINGER5_EPOCH.title": "화약과 재",
+  "GUNSLINGER5_EPOCH.description": "탄환은 하나의 싸움을 끝냅니다.\n불은 모든 싸움을 끝냅니다.",
+  "GUNSLINGER5_EPOCH.unlockInfo": "[red]총잡이[/red]로 [purple]엘리트[/purple]를 [blue]15[/blue]마리 {IsRevealed:처치했습니다|처치해 이 역사를 드러내세요}.",
+  "GUNSLINGER6_EPOCH.title": "황금 탄환",
+  "GUNSLINGER6_EPOCH.description": "그는 첫 현상금을 녹여 탄환 하나를 만들었습니다.\n몇 번을 쏘아도 새벽이면 실린더에 돌아와 있습니다.",
+  "GUNSLINGER6_EPOCH.unlockInfo": "[red]총잡이[/red]로 [red]보스[/red]를 [blue]15[/blue]마리 {IsRevealed:처치했습니다|처치해 이 역사를 드러내세요}.",
+  "GUNSLINGER7_EPOCH.title": "마지막 결투",
+  "GUNSLINGER7_EPOCH.description": "정오에 그와 같은 얼굴을 한 자가 기다리고 있었습니다.\n둘은 동시에 총을 뽑았습니다.",
+  "GUNSLINGER7_EPOCH.unlockInfo": "[red]총잡이[/red]로 [red]승천[/red] [blue]1[/blue]을 {IsRevealed:클리어했습니다|클리어해 이 역사를 드러내세요}."
+}

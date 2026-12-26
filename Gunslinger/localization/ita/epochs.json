@@ -1,0 +1,21 @@
+{
+  "STORY_GUNSLINGER": "Il Pistolero",
+  "GUNSLINGER2_EPOCH.title": "Il Pistolero",
+  "GUNSLINGER2_EPOCH.description": "Seguì una taglia fin dentro la [gold]Guglia[/gold] e trovò il bersaglio già morto.\nLa Guglia gliene offrì un altro.",
+  "GUNSLINGER2_EPOCH.unlockInfo": "{IsRevealed:Hai completato|Completa} l'[gold]Atto[/gold] [blue]1[/blue] con il [red]Pistolero[/red]{IsRevealed:| per rivelare questa Epoca}.",
+  "GUNSLINGER3_EPOCH.title": "Pista Fredda",
+  "GUNSLINGER3_EPOCH.description": "Le terre aride bruciarono alle sue spalle.\nTenne uno sperone, un manifesto e un nome che non pronuncia più.",
+  "GUNSLINGER3_EPOCH.unlockInfo": "{IsRevealed:Hai completato|Completa} l'[gold]Atto[/gold] [blue]2[/blue] con il [red]Pistolero[/red]{IsRevealed:| per rivelare questa Epoca}.",
+  "GUNSLINGER4_EPOCH.title": "Olio di Serpente",
+  "GUNSLINGER4_EPOCH.description": "Un ambulante gli vendette una bottiglia contro la morte.\nSapeva di polvere da sparo. Funzionò.",
+  "GUNSLINGER4_EPOCH.unlockInfo": "{IsRevealed:Hai completato|Completa} l'[gold]Atto[/gold] [blue]3[/blue] con il [red]Pistolero[/red]{IsRevealed:| per rivelare questa Epoca}.",
+  "GUNSLINGER5_EPOCH.title": "Polvere e Cenere",
+  "GUNSLINGER5_EPOCH.description": "Una pallottola chiude uno scontro.\nIl fuoco li chiude tutti.",
+  "GUNSLINGER5_EPOCH.unlockInfo": "{IsRevealed:Hai ucciso|Uccidi} [blue]15[/blue] [purple]Élite[/purple] con il [red]Pistolero[/red]{IsRevealed:| per rivelare questa Epoca}.",
+  "GUNSLINGER6_EPOCH.title": "La Pallottola d'Oro",
+  "GUNSLINGER6_EPOCH.description": "Fuse una pallottola con la sua prima taglia.\nPer quante volte la spari, all'alba è di nuovo nel tamburo.",
+  "GUNSLINGER6_EPOCH.unlockInfo": "{IsRevealed:Hai ucciso|Uccidi} [blue]15[/blue] [red]boss[/red] con il [red]Pistolero[/red]{IsRevealed:| per rivelare questa Epoca}.",
+  "GUNSLINGER7_EPOCH.title": "L'Ultimo Duello",
+  "GUNSLINGER7_EPOCH.description": "A mezzogiorno lo aspettava qualcuno con il suo stesso volto.\nEstrassero nello stesso istante.",
+  "GUNSLINGER7_EPOCH.unlockInfo": "{IsRevealed:Hai completato|Completa} una partita in [red]Ascensione[/red] [blue]1[/blue] con il [red]Pistolero[/red]{IsRevealed:| per rivelare questa Epoca}."
+}

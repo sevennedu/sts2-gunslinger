@@ -1,4 +1,4 @@
-﻿using BaseLib.Abstracts;
+using BaseLib.Abstracts;
 using BaseLib.Utils.NodeFactories;
 using Gunslinger.GunslingerCode.Cards;
 using Gunslinger.GunslingerCode.Extensions;
@@ -48,34 +48,9 @@ public class Gunslinger : PlaceholderCharacterModel
     public override string CustomRestSiteAnimPath => "gunslinger_rest.tscn".ScenePath();
     public override string CustomMerchantAnimPath => "gunslinger_merchant.tscn".ScenePath();
 
-    public override NCreatureVisuals? CreateCustomVisuals()
-    {
-        if (!ResourceLoader.Exists(CustomVisualPath))
-        {
-            return null;
-        }
-
-        var visuals = NodeFactory<NCreatureVisuals>.CreateFromScene(CustomVisualPath);
-        var anim = visuals.GetNodeOrNull<AnimatedSprite2D>("Visuals/AnimatedSprite2D")
-                   ?? visuals.GetNodeOrNull<AnimatedSprite2D>("%Visuals/AnimatedSprite2D");
-
-        if (anim != null)
-        {
-            anim.Play("Idle");
-            anim.AnimationFinished += () =>
-            {
-                string current = anim.Animation.ToString();
-                if (!string.Equals(current, "Dead", StringComparison.OrdinalIgnoreCase) &&
-                    !string.Equals(current, "Die", StringComparison.OrdinalIgnoreCase) &&
-                    !string.Equals(current, "Idle", StringComparison.OrdinalIgnoreCase))
-                {
-                    anim.Play("Idle");
-                }
-            };
-        }
-
-        return visuals;
-    }
+    // The scene's AnimationPlayer starts in Idle and returns to it by itself after every other animation except Dead.
+    public override NCreatureVisuals? CreateCustomVisuals() =>
+        NodeFactory<NCreatureVisuals>.CreateFromScene(CustomVisualPath);
 
     public override Control CustomIcon
     {
@@ -91,5 +66,8 @@ public class Gunslinger : PlaceholderCharacterModel
     public override string CustomIconOutlineTexturePath => "character_icon_gunslinger_outline.png".CharacterUiPath();
     public override string CustomCharacterSelectIconPath => "char_select_gunslinger.png".CharacterUiPath();
     public override string CustomCharacterSelectLockedIconPath => "char_select_gunslinger_locked.png".CharacterUiPath();
+    public override string CustomCharacterSelectBg => "gunslinger_select_bg.tscn".ScenePath();
+    public override string CustomEnergyCounterPath => "gunslinger_energy_counter.tscn".ScenePath();
+    public override Color EnergyLabelOutlineColor => new("0C2F39");
     public override string CustomMapMarkerPath => "map_marker_gunslinger.png".CharacterUiPath();
 }

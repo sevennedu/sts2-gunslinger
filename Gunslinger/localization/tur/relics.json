@@ -7,5 +7,17 @@
   "GUNSLINGER-LUCKY_SPUR.flavor": "Aptalları yoldan çekmeye yetecek kadar çınlar.",
   "GUNSLINGER-OBSIDIAN_CYLINDER.title": "Obsidyen Top",
   "GUNSLINGER-OBSIDIAN_CYLINDER.description": "Maks. [gold]Mermi[/gold] kapasitesini [blue]2[/blue] artırır. Çatışmaya [blue]2[/blue] [gold]Delici Mermi[/gold] ile başla.",
-  "GUNSLINGER-OBSIDIAN_CYLINDER.flavor": "Kule'nin volkanik camından dövüldü."
+  "GUNSLINGER-OBSIDIAN_CYLINDER.flavor": "Kule'nin volkanik camından dövüldü.",
+  "GUNSLINGER-WANTED_POSTER.title": "Aranıyor İlanı",
+  "GUNSLINGER-WANTED_POSTER.description": "Her savaşın başında TÜM düşmanlara [blue]3[/blue] [gold]Av İşareti[/gold] uygula.",
+  "GUNSLINGER-WANTED_POSTER.flavor": "Yüz kazınmış. Ödül duruyor.",
+  "GUNSLINGER-TINDERBOX.title": "Kav Kutusu",
+  "GUNSLINGER-TINDERBOX.description": "Her savaşın başında [blue]2[/blue] [gold]Yakıcı Mermi[/gold] yükle.",
+  "GUNSLINGER-TINDERBOX.flavor": "Tek istediği bir kıvılcımdı.",
+  "GUNSLINGER-LEATHER_HOLSTER.title": "Deri Kılıf",
+  "GUNSLINGER-LEATHER_HOLSTER.description": "Her savaşın başında [gold]El[/gold]ine [blue]1[/blue] [gold]Hassas Tetik[/gold] ekle.",
+  "GUNSLINGER-LEATHER_HOLSTER.flavor": "Bin hızlı çekişle aşınıp pürüzsüzleşmiş.",
+  "GUNSLINGER-GOLDEN_BULLET.title": "Altın Kurşun",
+  "GUNSLINGER-GOLDEN_BULLET.description": "[gold]Son Mermi[/gold] her ateşlendiğinde TÜM düşmanlara [blue]{Damage}[/blue] hasar ver.",
+  "GUNSLINGER-GOLDEN_BULLET.flavor": "Ateşlenemeyecek kadar değerli. O yine de ateşliyor."
 }

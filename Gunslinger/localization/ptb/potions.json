@@ -1,4 +1,8 @@
 {
   "GUNSLINGER-GUNPOWDER_TONIC.title": "Tônico de Pólvora",
-  "GUNSLINGER-GUNPOWDER_TONIC.description": "Recarregue toda a sua [gold]Munição[/gold] e receba [blue]3[/blue] [gold]Balas Perfurantes[/gold] e [blue]3[/blue] [gold]Balas Incendiárias[/gold]."
+  "GUNSLINGER-GUNPOWDER_TONIC.description": "Recarregue toda a sua [gold]Munição[/gold] e receba [blue]3[/blue] [gold]Balas Perfurantes[/gold] e [blue]3[/blue] [gold]Balas Incendiárias[/gold].",
+  "GUNSLINGER-SNAKE_OIL.title": "Óleo de Cobra",
+  "GUNSLINGER-SNAKE_OIL.description": "Recarregue [blue]3[/blue] de [gold]Munição[/gold].\nCompre [blue]2[/blue] cartas.",
+  "GUNSLINGER-LIQUID_DYNAMITE.title": "Dinamite Líquida",
+  "GUNSLINGER-LIQUID_DYNAMITE.description": "Aplique [blue]12[/blue] de [gold]Pólvora Viva[/gold] a TODOS os inimigos."
 }

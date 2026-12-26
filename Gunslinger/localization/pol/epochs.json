@@ -1,0 +1,21 @@
+{
+  "STORY_GUNSLINGER": "Rewolwerowiec",
+  "GUNSLINGER2_EPOCH.title": "Rewolwerowiec",
+  "GUNSLINGER2_EPOCH.description": "Ścigając nagrodę, trafił do [gold]Iglicy[/gold] i zastał swój cel martwy.\nIglica zaproponowała mu nowy.",
+  "GUNSLINGER2_EPOCH.unlockInfo": "Ukończ [gold]Akt[/gold] [blue]1[/blue]. [red]Rewolwerowcem[/red]{IsRevealed:|, aby odkryć tę Epokę}.",
+  "GUNSLINGER3_EPOCH.title": "Zimny Trop",
+  "GUNSLINGER3_EPOCH.description": "Pustkowia płonęły za jego plecami.\nZachował ostrogę, list gończy i imię, którego nie wymawia już na głos.",
+  "GUNSLINGER3_EPOCH.unlockInfo": "Ukończ [gold]Akt[/gold] [blue]2[/blue]. [red]Rewolwerowcem[/red]{IsRevealed:|, aby odkryć tę Epokę}.",
+  "GUNSLINGER4_EPOCH.title": "Olej z Węża",
+  "GUNSLINGER4_EPOCH.description": "Domokrążca sprzedał mu butelkę przeciw śmierci.\nSmakowała prochem. Zadziałała.",
+  "GUNSLINGER4_EPOCH.unlockInfo": "Ukończ [gold]Akt[/gold] [blue]3[/blue]. [red]Rewolwerowcem[/red]{IsRevealed:|, aby odkryć tę Epokę}.",
+  "GUNSLINGER5_EPOCH.title": "Proch i Popiół",
+  "GUNSLINGER5_EPOCH.description": "Kula kończy jedną walkę.\nOgień kończy wszystkie.",
+  "GUNSLINGER5_EPOCH.unlockInfo": "{IsRevealed:Zabito|Zabij} [blue]15[/blue] [purple]Elitarnych przeciwników[/purple] [red]Rewolwerowcem[/red]{IsRevealed:|, aby odkryć tę Epokę}.",
+  "GUNSLINGER6_EPOCH.title": "Złota Kula",
+  "GUNSLINGER6_EPOCH.description": "Z pierwszej nagrody odlał jedną kulę.\nIle razy by jej nie wystrzelił, o świcie znów tkwi w bębenku.",
+  "GUNSLINGER6_EPOCH.unlockInfo": "{IsRevealed:Zabito|Zabij} [blue]15[/blue] [red]Bossów[/red] [red]Rewolwerowcem[/red]{IsRevealed:|, aby odkryć tę Epokę}.",
+  "GUNSLINGER7_EPOCH.title": "Ostatni Pojedynek",
+  "GUNSLINGER7_EPOCH.description": "W samo południe czekał na niego ktoś o jego twarzy.\nDobyli broni w tej samej chwili.",
+  "GUNSLINGER7_EPOCH.unlockInfo": "Ukończ [blue]1[/blue]. poziom [red]Wyniesienia[/red] [red]Rewolwerowcem[/red]{IsRevealed:|, aby odkryć tę Epokę}."
+}

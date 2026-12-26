@@ -1,4 +1,8 @@
 {
   "GUNSLINGER-GUNPOWDER_TONIC.title": "Tonico di Polvere",
-  "GUNSLINGER-GUNPOWDER_TONIC.description": "Ricarica tutte le [gold]Munizioni[/gold] e ottieni [blue]3[/blue] [gold]Proiettili Perforanti[/gold] e [blue]3[/blue] [gold]Proiettili Incendiari[/gold]."
+  "GUNSLINGER-GUNPOWDER_TONIC.description": "Ricarica tutte le [gold]Munizioni[/gold] e ottieni [blue]3[/blue] [gold]Proiettili Perforanti[/gold] e [blue]3[/blue] [gold]Proiettili Incendiari[/gold].",
+  "GUNSLINGER-SNAKE_OIL.title": "Olio di Serpente",
+  "GUNSLINGER-SNAKE_OIL.description": "Ricarica [blue]3[/blue] [gold]Munizioni[/gold].\nPeschi [blue]2[/blue] carte.",
+  "GUNSLINGER-LIQUID_DYNAMITE.title": "Dinamite Liquida",
+  "GUNSLINGER-LIQUID_DYNAMITE.description": "Applichi [blue]12[/blue] di [gold]Polvere Viva[/gold] a TUTTI i nemici."
 }

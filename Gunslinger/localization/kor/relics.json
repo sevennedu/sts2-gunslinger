@@ -7,5 +7,17 @@
   "GUNSLINGER-LUCKY_SPUR.flavor": "어리석은 자들에게 비키라고 경고하기에 딱 좋은 소리.",
   "GUNSLINGER-OBSIDIAN_CYLINDER.title": "흑요석 실린더",
   "GUNSLINGER-OBSIDIAN_CYLINDER.description": "최대 [gold]탄약[/gold]이 [blue]2[/blue] 증가합니다. 전투 시작 시 [gold]관통탄[/gold] [blue]2[/blue]를 얻습니다.",
-  "GUNSLINGER-OBSIDIAN_CYLINDER.flavor": "첨탑의 화산 유리로 단조되어 절대 뒤틀리지 않습니다."
+  "GUNSLINGER-OBSIDIAN_CYLINDER.flavor": "첨탑의 화산 유리로 단조되어 절대 뒤틀리지 않습니다.",
+  "GUNSLINGER-WANTED_POSTER.title": "현상수배 전단",
+  "GUNSLINGER-WANTED_POSTER.description": "전투 시작 시 적 전체에게 [gold]현상금 표식[/gold]을 [blue]3[/blue] 부여합니다.",
+  "GUNSLINGER-WANTED_POSTER.flavor": "얼굴은 긁혀 지워졌다. 현상금은 그대로다.",
+  "GUNSLINGER-TINDERBOX.title": "부싯깃 통",
+  "GUNSLINGER-TINDERBOX.description": "전투 시작 시 [gold]소이탄[/gold]을 [blue]2[/blue] 장전합니다.",
+  "GUNSLINGER-TINDERBOX.flavor": "바라는 것은 언제나 불꽃 하나뿐.",
+  "GUNSLINGER-LEATHER_HOLSTER.title": "가죽 권총집",
+  "GUNSLINGER-LEATHER_HOLSTER.description": "전투 시작 시 [gold]민감한 방아쇠[/gold] [blue]1[/blue]장을 [gold]손[/gold]에 추가합니다.",
+  "GUNSLINGER-LEATHER_HOLSTER.flavor": "천 번의 속사로 매끈하게 닳았다.",
+  "GUNSLINGER-GOLDEN_BULLET.title": "황금 탄환",
+  "GUNSLINGER-GOLDEN_BULLET.description": "[gold]마지막 탄환[/gold]을 발사할 때마다 적 전체에게 피해를 [blue]{Damage}[/blue] 줍니다.",
+  "GUNSLINGER-GOLDEN_BULLET.flavor": "쏘기에는 너무 귀하다. 그래도 그는 쏜다."
 }

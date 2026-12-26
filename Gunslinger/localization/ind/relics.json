@@ -7,5 +7,17 @@
   "GUNSLINGER-LUCKY_SPUR.flavor": "Bergemerincing cukup keras untuk memperingatkan orang bodoh.",
   "GUNSLINGER-OBSIDIAN_CYLINDER.title": "Silinder Obsidian",
   "GUNSLINGER-OBSIDIAN_CYLINDER.description": "Meningkatkan maks. [gold]Amunisi[/gold] sebesar [blue]2[/blue]. Mulai pertarungan dengan [blue]2[/blue] [gold]Peluru Penembus[/gold].",
-  "GUNSLINGER-OBSIDIAN_CYLINDER.flavor": "Ditempa dari kaca vulkanik Menara."
+  "GUNSLINGER-OBSIDIAN_CYLINDER.flavor": "Ditempa dari kaca vulkanik Menara.",
+  "GUNSLINGER-WANTED_POSTER.title": "Poster Buronan",
+  "GUNSLINGER-WANTED_POSTER.description": "Di awal setiap pertarungan, terapkan [blue]3[/blue] [gold]Tanda Buronan[/gold] ke SEMUA musuh.",
+  "GUNSLINGER-WANTED_POSTER.flavor": "Wajahnya sudah dicoret. Hadiahnya belum.",
+  "GUNSLINGER-TINDERBOX.title": "Kotak Pemantik",
+  "GUNSLINGER-TINDERBOX.description": "Di awal setiap pertarungan, muat [blue]2[/blue] [gold]Peluru Pembakar[/gold].",
+  "GUNSLINGER-TINDERBOX.flavor": "Hanya satu percikan yang pernah dimintanya.",
+  "GUNSLINGER-LEATHER_HOLSTER.title": "Sarung Pistol Kulit",
+  "GUNSLINGER-LEATHER_HOLSTER.description": "Di awal setiap pertarungan, tambahkan [blue]1[/blue] [gold]Picu Sensitif[/gold] ke [gold]Tangan[/gold].",
+  "GUNSLINGER-LEATHER_HOLSTER.flavor": "Halus karena seribu cabutan cepat.",
+  "GUNSLINGER-GOLDEN_BULLET.title": "Peluru Emas",
+  "GUNSLINGER-GOLDEN_BULLET.description": "Setiap kali kamu menembakkan [gold]Peluru Terakhir[/gold], lakukan [blue]{Damage}[/blue] kerusakan ke SEMUA musuh.",
+  "GUNSLINGER-GOLDEN_BULLET.flavor": "Terlalu berharga untuk ditembakkan. Ia tetap menembakkannya."
 }

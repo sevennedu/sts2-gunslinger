@@ -1,0 +1,21 @@
+{
+  "STORY_GUNSLINGER": "槍手",
+  "GUNSLINGER2_EPOCH.title": "槍手",
+  "GUNSLINGER2_EPOCH.description": "他追著一份懸賞走進[gold]尖塔[/gold]，卻發現目標早已死去。\n尖塔給了他一個新的目標。",
+  "GUNSLINGER2_EPOCH.unlockInfo": "{IsRevealed:已|}使用[red]槍手[/red]破完[gold]第[/gold] [blue]1[/blue] [gold]幕[/gold]{IsRevealed:|，即可揭示此紀元}。",
+  "GUNSLINGER3_EPOCH.title": "冷卻的蹤跡",
+  "GUNSLINGER3_EPOCH.description": "荒原在他身後燃燒。\n他只留下一枚馬刺、一張通緝令，和一個不再說出口的名字。",
+  "GUNSLINGER3_EPOCH.unlockInfo": "{IsRevealed:已|}使用[red]槍手[/red]破完[gold]第[/gold] [blue]2[/blue] [gold]幕[/gold]{IsRevealed:|，即可揭示此紀元}。",
+  "GUNSLINGER4_EPOCH.title": "蛇油",
+  "GUNSLINGER4_EPOCH.description": "小販賣給他一瓶抵禦死亡的藥。\n味道像火藥。它奏效了。",
+  "GUNSLINGER4_EPOCH.unlockInfo": "{IsRevealed:已|}使用[red]槍手[/red]破完[gold]第[/gold] [blue]3[/blue] [gold]幕[/gold]{IsRevealed:|，即可揭示此紀元}。",
+  "GUNSLINGER5_EPOCH.title": "火藥與灰燼",
+  "GUNSLINGER5_EPOCH.description": "子彈結束一場戰鬥。\n火焰結束所有戰鬥。",
+  "GUNSLINGER5_EPOCH.unlockInfo": "{IsRevealed:已|}使用[red]槍手[/red]擊殺 [blue]15[/blue] 名[purple]菁英[/purple]{IsRevealed:|，即可揭示此紀元}。",
+  "GUNSLINGER6_EPOCH.title": "黃金子彈",
+  "GUNSLINGER6_EPOCH.description": "他用第一筆賞金鑄了一顆子彈。\n無論射出多少次，黎明時它總會回到彈巢。",
+  "GUNSLINGER6_EPOCH.unlockInfo": "{IsRevealed:已|}使用[red]槍手[/red]擊殺 [blue]15[/blue] 名[red]頭目[/red]{IsRevealed:|，即可揭示此紀元}。",
+  "GUNSLINGER7_EPOCH.title": "最後的決鬥",
+  "GUNSLINGER7_EPOCH.description": "正午時分，一個長著他面孔的人在等他。\n兩人同時拔槍。",
+  "GUNSLINGER7_EPOCH.unlockInfo": "{IsRevealed:已|}使用[red]槍手[/red]破完[red]晉階[/red] [blue]1[/blue]{IsRevealed:|，即可揭示此紀元}。"
+}

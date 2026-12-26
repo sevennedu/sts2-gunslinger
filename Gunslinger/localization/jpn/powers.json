@@ -19,5 +19,11 @@
   "GUNSLINGER-IRON_GRIT_POWER.smartDescription": "装填または[gold]ラストバレット[/gold]時、[blue]{Amount}[/blue][gold]ブロック[/gold]を得る。",
   "GUNSLINGER-GUNSLINGER_FORM_POWER.title": "西部の伝説",
   "GUNSLINGER-GUNSLINGER_FORM_POWER.description": "ターン開始時、[gold]弾薬[/gold]を装填し、[gold]ヘアトリガー[/gold]と特殊弾を得る。",
-  "GUNSLINGER-GUNSLINGER_FORM_POWER.smartDescription": "ターン開始時：[gold]弾薬[/gold]+[blue]2[/blue]x[blue]{Amount}[/blue]、[gold]ヘアトリガー[/gold]+[blue]{Amount}[/blue]、特殊弾+[blue]{Amount}[/blue]。"
+  "GUNSLINGER-GUNSLINGER_FORM_POWER.smartDescription": "ターン開始時：[gold]弾薬[/gold]+[blue]2[/blue]x[blue]{Amount}[/blue]、[gold]ヘアトリガー[/gold]+[blue]{Amount}[/blue]、特殊弾+[blue]{Amount}[/blue]。",
+  "GUNSLINGER-POWDER_TRAIL_POWER.title": "火薬の導線",
+  "GUNSLINGER-POWDER_TRAIL_POWER.description": "[gold]ラストバレット[/gold]を撃つたび、敵全体に[gold]火薬燃焼[/gold]Xを付与する。",
+  "GUNSLINGER-POWDER_TRAIL_POWER.smartDescription": "[gold]ラストバレット[/gold]を撃つたび、敵全体に[gold]火薬燃焼[/gold][blue]{Amount}[/blue]を付与する。",
+  "GUNSLINGER-DESPERADO_POWER.title": "デスペラード",
+  "GUNSLINGER-DESPERADO_POWER.description": "[gold]ラストバレット[/gold]を撃つたび、[gold]筋力[/gold]Xを得る。",
+  "GUNSLINGER-DESPERADO_POWER.smartDescription": "[gold]ラストバレット[/gold]を撃つたび、[gold]筋力[/gold][blue]{Amount}[/blue]を得る。"
 }

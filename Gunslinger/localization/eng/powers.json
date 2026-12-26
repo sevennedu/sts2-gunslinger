@@ -19,5 +19,11 @@
   "GUNSLINGER-IRON_GRIT_POWER.smartDescription": "Whenever you reload [gold]Ammo[/gold] or fire your [gold]Last Chamber[/gold], gain [blue]{Amount}[/blue] [gold]Block[/gold].",
   "GUNSLINGER-GUNSLINGER_FORM_POWER.title": "Legend of the West",
   "GUNSLINGER-GUNSLINGER_FORM_POWER.description": "At the start of your turn, reload [gold]Ammo[/gold], add a [gold]Hair Trigger[/gold] to your Hand, and load [gold]Piercing[/gold] and [gold]Incendiary[/gold] rounds.",
-  "GUNSLINGER-GUNSLINGER_FORM_POWER.smartDescription": "At the start of your turn, reload [blue]2[/blue]x[blue]{Amount}[/blue] [gold]Ammo[/gold], add [blue]{Amount}[/blue] [gold]Hair Trigger[/gold] into your [gold]Hand[/gold], and gain [blue]{Amount}[/blue] [gold]Piercing[/gold] and [gold]Incendiary Rounds[/gold]."
+  "GUNSLINGER-GUNSLINGER_FORM_POWER.smartDescription": "At the start of your turn, reload [blue]2[/blue]x[blue]{Amount}[/blue] [gold]Ammo[/gold], add [blue]{Amount}[/blue] [gold]Hair Trigger[/gold] into your [gold]Hand[/gold], and gain [blue]{Amount}[/blue] [gold]Piercing[/gold] and [gold]Incendiary Rounds[/gold].",
+  "GUNSLINGER-POWDER_TRAIL_POWER.title": "Powder Trail",
+  "GUNSLINGER-POWDER_TRAIL_POWER.description": "Whenever you fire your [gold]Last Chamber[/gold], apply X [gold]Powder Burn[/gold] to ALL enemies.",
+  "GUNSLINGER-POWDER_TRAIL_POWER.smartDescription": "Whenever you fire your [gold]Last Chamber[/gold], apply [blue]{Amount}[/blue] [gold]Powder Burn[/gold] to ALL enemies.",
+  "GUNSLINGER-DESPERADO_POWER.title": "Desperado",
+  "GUNSLINGER-DESPERADO_POWER.description": "Whenever you fire your [gold]Last Chamber[/gold], gain X [gold]Strength[/gold].",
+  "GUNSLINGER-DESPERADO_POWER.smartDescription": "Whenever you fire your [gold]Last Chamber[/gold], gain [blue]{Amount}[/blue] [gold]Strength[/gold]."
 }

@@ -19,5 +19,11 @@
   "GUNSLINGER-IRON_GRIT_POWER.smartDescription": "Beim Nachladen oder [gold]Letzte Kugel[/gold]: Erhalte [blue]{Amount}[/blue] [gold]Block[/gold].",
   "GUNSLINGER-GUNSLINGER_FORM_POWER.title": "Legende des Westens",
   "GUNSLINGER-GUNSLINGER_FORM_POWER.description": "Zugbeginn: Lade [gold]Munition[/gold] nach, erhalte [gold]Feinabzug[/gold] und Spezialmunition.",
-  "GUNSLINGER-GUNSLINGER_FORM_POWER.smartDescription": "Zugbeginn: +[blue]2[/blue]x[blue]{Amount}[/blue] [gold]Munition[/gold], +[blue]{Amount}[/blue] [gold]Feinabzug[/gold], +[blue]{Amount}[/blue] Spezialmunition."
+  "GUNSLINGER-GUNSLINGER_FORM_POWER.smartDescription": "Zugbeginn: +[blue]2[/blue]x[blue]{Amount}[/blue] [gold]Munition[/gold], +[blue]{Amount}[/blue] [gold]Feinabzug[/gold], +[blue]{Amount}[/blue] Spezialmunition.",
+  "GUNSLINGER-POWDER_TRAIL_POWER.title": "Pulverspur",
+  "GUNSLINGER-POWDER_TRAIL_POWER.description": "Immer wenn du deine [gold]Letzte Kugel[/gold] abfeuerst: Wende X [gold]Pulverbrand[/gold] auf ALLE Gegner an.",
+  "GUNSLINGER-POWDER_TRAIL_POWER.smartDescription": "Immer wenn du deine [gold]Letzte Kugel[/gold] abfeuerst: Wende [blue]{Amount}[/blue] [gold]Pulverbrand[/gold] auf ALLE Gegner an.",
+  "GUNSLINGER-DESPERADO_POWER.title": "Desperado",
+  "GUNSLINGER-DESPERADO_POWER.description": "Immer wenn du deine [gold]Letzte Kugel[/gold] abfeuerst: Erhalte X [gold]Stärke[/gold].",
+  "GUNSLINGER-DESPERADO_POWER.smartDescription": "Immer wenn du deine [gold]Letzte Kugel[/gold] abfeuerst: Erhalte [blue]{Amount}[/blue] [gold]Stärke[/gold]."
 }

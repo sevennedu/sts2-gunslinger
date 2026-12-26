@@ -1,0 +1,21 @@
+{
+  "STORY_GUNSLINGER": "Le Pistolero",
+  "GUNSLINGER2_EPOCH.title": "Le Pistolero",
+  "GUNSLINGER2_EPOCH.description": "Il a suivi une prime jusque dans la [gold]Tour[/gold] et trouvé sa cible déjà morte.\nLa Tour lui en a offert une autre.",
+  "GUNSLINGER2_EPOCH.unlockInfo": "{IsRevealed:Ère débloquée en passant l'[gold]Acte[/gold] [blue]1[/blue] avec le [red]Pistolero[/red].|Passez l'[gold]Acte[/gold] [blue]1[/blue] avec le [red]Pistolero[/red] pour débloquer cette Ère.}",
+  "GUNSLINGER3_EPOCH.title": "Piste Froide",
+  "GUNSLINGER3_EPOCH.description": "Les terres arides ont brûlé derrière lui.\nIl a gardé un éperon, une affiche et un nom qu'il ne prononce plus.",
+  "GUNSLINGER3_EPOCH.unlockInfo": "{IsRevealed:Ère débloquée en passant l'[gold]Acte[/gold] [blue]2[/blue] avec le [red]Pistolero[/red].|Passez l'[gold]Acte[/gold] [blue]2[/blue] avec le [red]Pistolero[/red] pour débloquer cette Ère.}",
+  "GUNSLINGER4_EPOCH.title": "Huile de Serpent",
+  "GUNSLINGER4_EPOCH.description": "Un colporteur lui a vendu une bouteille contre la mort.\nElle avait un goût de poudre. Elle a marché.",
+  "GUNSLINGER4_EPOCH.unlockInfo": "{IsRevealed:Ère débloquée en passant l'[gold]Acte[/gold] [blue]3[/blue] avec le [red]Pistolero[/red].|Passez l'[gold]Acte[/gold] [blue]3[/blue] avec le [red]Pistolero[/red] pour débloquer cette Ère.}",
+  "GUNSLINGER5_EPOCH.title": "Poudre et Cendres",
+  "GUNSLINGER5_EPOCH.description": "Une balle met fin à un combat.\nLe feu met fin à tous.",
+  "GUNSLINGER5_EPOCH.unlockInfo": "{IsRevealed:Ère débloquée en tuant [blue]15[/blue] [purple]Élites[/purple] avec le [red]Pistolero[/red].|Tuez [blue]15[/blue] [purple]Élites[/purple] avec le [red]Pistolero[/red] pour débloquer cette Ère.}",
+  "GUNSLINGER6_EPOCH.title": "La Balle en Or",
+  "GUNSLINGER6_EPOCH.description": "Il a fondu une balle avec sa première prime.\nPeu importe combien de fois il la tire, elle est de retour dans le barillet à l'aube.",
+  "GUNSLINGER6_EPOCH.unlockInfo": "{IsRevealed:Ère débloquée en tuant [blue]15[/blue] [red]Boss[/red] avec le [red]Pistolero[/red].|Tuez [blue]15[/blue] [red]Boss[/red] avec le [red]Pistolero[/red] pour débloquer cette Ère.}",
+  "GUNSLINGER7_EPOCH.title": "Le Dernier Duel",
+  "GUNSLINGER7_EPOCH.description": "À midi, quelqu'un portant son visage l'attendait.\nIls ont dégainé en même temps.",
+  "GUNSLINGER7_EPOCH.unlockInfo": "{IsRevealed:Ère débloquée en gagnant une partie en [red]Ascension[/red] [blue]1[/blue] avec le [red]Pistolero[/red].|Gagnez une partie en [red]Ascension[/red] [blue]1[/blue] avec le [red]Pistolero[/red] pour débloquer cette Ère.}"
+}
