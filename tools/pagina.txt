@@ -4,6 +4,10 @@ A new character who lives and dies by his revolver. Bullets are a second resourc
 
 {total} cards, 7 relics, 3 potions, 6 Epochs to unlock, and his own animations.
 
+[h2]In combat[/h2]
+[img]https://raw.githubusercontent.com/sevennedu/sts2-gunslinger/main/preview/steam/combat_storm.gif[/img]
+[img]https://raw.githubusercontent.com/sevennedu/sts2-gunslinger/main/preview/steam/combat_cannon.gif[/img]
+
 [h2]How it works[/h2]
 [list]
 [*][b]Ammo:[/b] shots cost Energy and bullets, from 1 to 6, or all you have. The cylinder holds 6.
@@ -49,6 +53,10 @@ Text in all 17 game languages. Requires BaseLib. Made for Slay the Spire 2 v0.11
 Um personagem novo que vive do seu revólver. As balas são um segundo recurso: ficam no tambor entre os turnos, e o tambor acima da cabeça dele gira e se esvazia a cada disparo.
 
 {total} cartas, 7 relíquias, 3 poções, 6 Épocas para desbloquear e animações próprias.
+
+[h2]Em combate[/h2]
+[img]https://raw.githubusercontent.com/sevennedu/sts2-gunslinger/main/preview/steam/combat_storm.gif[/img]
+[img]https://raw.githubusercontent.com/sevennedu/sts2-gunslinger/main/preview/steam/combat_cannon.gif[/img]
 
 [h2]Como funciona[/h2]
 [list]
