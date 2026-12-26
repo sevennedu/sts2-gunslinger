@@ -130,5 +130,11 @@
   "GUNSLINGER-COLLECT_BOUNTY.title": "賞金回収",
   "GUNSLINGER-COLLECT_BOUNTY.description": "{Damage:diff()}ダメージを与える。\nこれで敵を倒したなら、{Gold:diff()}[gold]ゴールド[/gold]を得る。",
   "GUNSLINGER-OVERTURNED_TABLE.title": "倒したテーブル",
-  "GUNSLINGER-OVERTURNED_TABLE.description": "{Block:diff()}[gold]ブロック[/gold]を得る。\n次のターン、{BlockNextTurnPower:diff()}[gold]ブロック[/gold]を得る。"
+  "GUNSLINGER-OVERTURNED_TABLE.description": "{Block:diff()}[gold]ブロック[/gold]を得る。\n次のターン、{BlockNextTurnPower:diff()}[gold]ブロック[/gold]を得る。",
+  "GUNSLINGER-BLACK_COFFEE.title": "ブラックコーヒー",
+  "GUNSLINGER-BLACK_COFFEE.description": "[gold]弾薬[/gold]を{AmmoGain:diff()}装填する。\n次のターン、エナジーを{EnergyNextTurnPower:diff()}得る。",
+  "GUNSLINGER-BURN_POWDER.title": "火薬燃焼",
+  "GUNSLINGER-BURN_POWDER.description": "エナジーを{EnergyGain:diff()}得る。",
+  "GUNSLINGER-HOT_BARREL.title": "灼けた銃身",
+  "GUNSLINGER-HOT_BARREL.description": "各ターン、カードが初めて[gold]弾薬[/gold]を[blue]3[/blue]以上消費した時、エナジーを{HotBarrelPower:diff()}得る。"
 }

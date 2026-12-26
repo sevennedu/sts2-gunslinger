@@ -130,5 +130,11 @@
   "GUNSLINGER-COLLECT_BOUNTY.title": "Ödülü Topla",
   "GUNSLINGER-COLLECT_BOUNTY.description": "{Damage:diff()} hasar ver.\nBu, düşmanı öldürürse {Gold:diff()} [gold]Altın[/gold] kazan.",
   "GUNSLINGER-OVERTURNED_TABLE.title": "Devrilmiş Masa",
-  "GUNSLINGER-OVERTURNED_TABLE.description": "{Block:diff()} [gold]Blok[/gold] elde et.\nSonraki tur {BlockNextTurnPower:diff()} [gold]Blok[/gold] elde et."
+  "GUNSLINGER-OVERTURNED_TABLE.description": "{Block:diff()} [gold]Blok[/gold] elde et.\nSonraki tur {BlockNextTurnPower:diff()} [gold]Blok[/gold] elde et.",
+  "GUNSLINGER-BLACK_COFFEE.title": "Sade Kahve",
+  "GUNSLINGER-BLACK_COFFEE.description": "{AmmoGain:diff()} [gold]Mermi[/gold] doldur.\nSonraki tur {EnergyNextTurnPower:diff()} Enerji kazan.",
+  "GUNSLINGER-BURN_POWDER.title": "Barut Yak",
+  "GUNSLINGER-BURN_POWDER.description": "{EnergyGain:diff()} Enerji kazan.",
+  "GUNSLINGER-HOT_BARREL.title": "Kızgın Namlu",
+  "GUNSLINGER-HOT_BARREL.description": "Her tur bir kart ilk kez [blue]3[/blue] veya daha fazla [gold]Mermi[/gold] harcadığında {HotBarrelPower:diff()} Enerji kazan."
 }

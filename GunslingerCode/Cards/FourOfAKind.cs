@@ -7,11 +7,11 @@ using MegaCrit.Sts2.Core.ValueProps;
 
 namespace Gunslinger.GunslingerCode.Cards;
 
-public sealed class FourOfAKind() : GunslingerCard(1, CardType.Attack, CardRarity.Common, TargetType.AnyEnemy, ammoCost: 4)
+public sealed class FourOfAKind() : GunslingerCard(2, CardType.Attack, CardRarity.Common, TargetType.AnyEnemy, ammoCost: 4)
 {
     protected override IEnumerable<DynamicVar> CanonicalVars =>
     [
-        new DamageVar(6m, ValueProp.Move),
+        new DamageVar(7m, ValueProp.Move),
         new HitCountVar(4)
     ];
 
@@ -27,6 +27,6 @@ public sealed class FourOfAKind() : GunslingerCard(1, CardType.Attack, CardRarit
 
     protected override void OnUpgrade()
     {
-        DynamicVars.Damage.UpgradeValueBy(1m);
+        DynamicVars.Damage.UpgradeValueBy(2m);
     }
 }

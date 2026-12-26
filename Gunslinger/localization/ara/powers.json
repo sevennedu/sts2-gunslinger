@@ -49,5 +49,8 @@
   "GUNSLINGER-LEAD_FRENZY_POWER.smartDescription": "كلما استهلكت بطاقة [blue]3[/blue] [gold]ذخيرة[/gold] أو أكثر، اسحب [blue]{Amount}[/blue] بطاقة.",
   "GUNSLINGER-BOUNTY_HUNTER_POWER.title": "صائد الجوائز",
   "GUNSLINGER-BOUNTY_HUNTER_POWER.description": "بداية الدور: طبّق [blue]1[/blue] [gold]علامة الصيد[/gold] على جميع الأعداء.",
-  "GUNSLINGER-BOUNTY_HUNTER_POWER.smartDescription": "بداية الدور: طبّق [blue]{Amount}[/blue] [gold]علامة الصيد[/gold] على جميع الأعداء."
+  "GUNSLINGER-BOUNTY_HUNTER_POWER.smartDescription": "بداية الدور: طبّق [blue]{Amount}[/blue] [gold]علامة الصيد[/gold] على جميع الأعداء.",
+  "GUNSLINGER-HOT_BARREL_POWER.title": "ماسورة ساخنة",
+  "GUNSLINGER-HOT_BARREL_POWER.description": "أول مرة في كل دور تستهلك فيها بطاقة [blue]3[/blue] [gold]ذخيرة[/gold] أو أكثر، اكسب [blue]1[/blue] طاقة.",
+  "GUNSLINGER-HOT_BARREL_POWER.smartDescription": "أول مرة في كل دور تستهلك فيها بطاقة [blue]3[/blue] [gold]ذخيرة[/gold] أو أكثر، اكسب [blue]{Amount}[/blue] طاقة."
 }

@@ -49,5 +49,8 @@
   "GUNSLINGER-LEAD_FRENZY_POWER.smartDescription": "Ogni volta che una carta spende [blue]3[/blue] o più [gold]Munizioni[/gold], peschi [blue]{Amount}[/blue] carta.",
   "GUNSLINGER-BOUNTY_HUNTER_POWER.title": "Cacciatore di Taglie",
   "GUNSLINGER-BOUNTY_HUNTER_POWER.description": "Inizio turno: applichi [blue]1[/blue] di [gold]Marchio di Taglia[/gold] a TUTTI i nemici.",
-  "GUNSLINGER-BOUNTY_HUNTER_POWER.smartDescription": "Inizio turno: applichi [blue]{Amount}[/blue] di [gold]Marchio di Taglia[/gold] a TUTTI i nemici."
+  "GUNSLINGER-BOUNTY_HUNTER_POWER.smartDescription": "Inizio turno: applichi [blue]{Amount}[/blue] di [gold]Marchio di Taglia[/gold] a TUTTI i nemici.",
+  "GUNSLINGER-HOT_BARREL_POWER.title": "Canna Rovente",
+  "GUNSLINGER-HOT_BARREL_POWER.description": "La prima volta in ogni turno che una carta spende [blue]3[/blue] o più [gold]Munizioni[/gold], ottieni [blue]1[/blue] Energia.",
+  "GUNSLINGER-HOT_BARREL_POWER.smartDescription": "La prima volta in ogni turno che una carta spende [blue]3[/blue] o più [gold]Munizioni[/gold], ottieni [blue]{Amount}[/blue] Energia."
 }

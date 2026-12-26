@@ -130,5 +130,11 @@
   "GUNSLINGER-COLLECT_BOUNTY.title": "Riscuotere la Taglia",
   "GUNSLINGER-COLLECT_BOUNTY.description": "Infliggi {Damage:diff()} di danno.\nSe questo uccide il nemico, ottieni {Gold:diff()} [gold]Oro[/gold].",
   "GUNSLINGER-OVERTURNED_TABLE.title": "Tavolo Rovesciato",
-  "GUNSLINGER-OVERTURNED_TABLE.description": "Ottieni {Block:diff()} di [gold]Blocco[/gold].\nNel prossimo turno, ottieni {BlockNextTurnPower:diff()} di [gold]Blocco[/gold]."
+  "GUNSLINGER-OVERTURNED_TABLE.description": "Ottieni {Block:diff()} di [gold]Blocco[/gold].\nNel prossimo turno, ottieni {BlockNextTurnPower:diff()} di [gold]Blocco[/gold].",
+  "GUNSLINGER-BLACK_COFFEE.title": "Caffè Nero",
+  "GUNSLINGER-BLACK_COFFEE.description": "Ricarica {AmmoGain:diff()} [gold]Munizioni[/gold].\nNel prossimo turno, ottieni {EnergyNextTurnPower:diff()} Energia.",
+  "GUNSLINGER-BURN_POWDER.title": "Bruciare Polvere",
+  "GUNSLINGER-BURN_POWDER.description": "Ottieni {EnergyGain:diff()} Energia.",
+  "GUNSLINGER-HOT_BARREL.title": "Canna Rovente",
+  "GUNSLINGER-HOT_BARREL.description": "La prima volta in ogni turno che una carta spende [blue]3[/blue] o più [gold]Munizioni[/gold], ottieni {HotBarrelPower:diff()} Energia."
 }

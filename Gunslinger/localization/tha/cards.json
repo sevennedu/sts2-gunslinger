@@ -130,5 +130,11 @@
   "GUNSLINGER-COLLECT_BOUNTY.title": "รับเงินค่าหัว",
   "GUNSLINGER-COLLECT_BOUNTY.description": "สร้างความเสียหาย {Damage:diff()}\nหากสังหารศัตรู ได้รับ {Gold:diff()} [gold]ทอง[/gold]",
   "GUNSLINGER-OVERTURNED_TABLE.title": "โต๊ะคว่ำ",
-  "GUNSLINGER-OVERTURNED_TABLE.description": "ได้รับ {Block:diff()} [gold]บล็อก[/gold]\nเทิร์นถัดไป ได้รับ {BlockNextTurnPower:diff()} [gold]บล็อก[/gold]"
+  "GUNSLINGER-OVERTURNED_TABLE.description": "ได้รับ {Block:diff()} [gold]บล็อก[/gold]\nเทิร์นถัดไป ได้รับ {BlockNextTurnPower:diff()} [gold]บล็อก[/gold]",
+  "GUNSLINGER-BLACK_COFFEE.title": "กาแฟดำ",
+  "GUNSLINGER-BLACK_COFFEE.description": "รีโหลด {AmmoGain:diff()} [gold]กระสุน[/gold]\nเทิร์นถัดไป ได้รับพลังงาน {EnergyNextTurnPower:diff()}",
+  "GUNSLINGER-BURN_POWDER.title": "เผาดินปืน",
+  "GUNSLINGER-BURN_POWDER.description": "ได้รับพลังงาน {EnergyGain:diff()}",
+  "GUNSLINGER-HOT_BARREL.title": "ลำกล้องร้อน",
+  "GUNSLINGER-HOT_BARREL.description": "ครั้งแรกในแต่ละเทิร์นที่การ์ดใช้ [gold]กระสุน[/gold] [blue]3[/blue] ขึ้นไป ได้รับพลังงาน {HotBarrelPower:diff()}"
 }

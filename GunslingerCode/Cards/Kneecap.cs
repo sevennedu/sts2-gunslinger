@@ -9,7 +9,7 @@ using MegaCrit.Sts2.Core.ValueProps;
 
 namespace Gunslinger.GunslingerCode.Cards;
 
-public sealed class Kneecap() : GunslingerCard(1, CardType.Attack, CardRarity.Uncommon, TargetType.AnyEnemy, ammoCost: 3)
+public sealed class Kneecap() : GunslingerCard(2, CardType.Attack, CardRarity.Uncommon, TargetType.AnyEnemy, ammoCost: 3)
 {
     protected override IEnumerable<DynamicVar> CanonicalVars =>
     [

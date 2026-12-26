@@ -128,6 +128,7 @@ POWERS = {
     "storm_ammo_power": lambda: g(P.bullet(w=8, **SHOCK), -60, 10, -90, 1.6) + bolt(80, -190, .92, 6),
     "concentrated_fire_power": lambda: shape(star(0, 0, 150, 84, 12, R(4), .1), "#ff7a1e", w=9) + g(P.crosshair(150, "#fff6b0", 20), 0, 0),
     "hail_of_bullets_power": lambda: "".join(trail(x - 20, y - 40, 64, 170, 26, ("#ff7a1e", "#ffd23e", "#fffbe0")) + g(P.slug(w=9), x, y, 64, 1.0) for x, y in ((-110, 40), (30, -10), (150, 90))),
+    "hot_barrel_power": lambda: g(P.flame(330, 230), 0, 150) + shape("M-30,-150 L30,-150 L36,150 L-36,150Z", "#ff7a3a", [("M4,-160 L50,-160 L50,160 L8,160Z", "#a82a1e")], w=9),
     "gatling_power": lambda: g(barrels(), 30, 0, -8, .75),
     "lead_frenzy_power": lambda: "".join(g(P.slug(w=8), math.cos(a) * 120, math.sin(a) * 120, math.degrees(a), 1.1) for a in (-2.36, -.78, .78, 2.36)) + shape(star(0, 0, 100, 52, 9, R(2), .2), "#ff5a7a", w=8),
     "bounty_hunter_power": lambda: g(P.poster(g(P.crosshair(62, "#d8261e", 15), 6, 10), holes=()), -40, 0, -10) + g(P.badge(w=8), 100, 90, 10, .62),

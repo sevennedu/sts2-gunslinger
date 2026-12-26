@@ -130,5 +130,11 @@
   "GUNSLINGER-COLLECT_BOUNTY.title": "Cobrar la Recompensa",
   "GUNSLINGER-COLLECT_BOUNTY.description": "Infliges {Damage:diff()} de daño.\nSi esto mata al enemigo, obtienes {Gold:diff()} de [gold]oro[/gold].",
   "GUNSLINGER-OVERTURNED_TABLE.title": "Mesa Volcada",
-  "GUNSLINGER-OVERTURNED_TABLE.description": "Obtienes {Block:diff()} de [gold]bloqueo[/gold].\nEl próximo turno, obtienes {BlockNextTurnPower:diff()} de [gold]bloqueo[/gold]."
+  "GUNSLINGER-OVERTURNED_TABLE.description": "Obtienes {Block:diff()} de [gold]bloqueo[/gold].\nEl próximo turno, obtienes {BlockNextTurnPower:diff()} de [gold]bloqueo[/gold].",
+  "GUNSLINGER-BLACK_COFFEE.title": "Café Solo",
+  "GUNSLINGER-BLACK_COFFEE.description": "Recarga {AmmoGain:diff()} de [gold]Munición[/gold].\nEl próximo turno, ganas {EnergyNextTurnPower:diff()} de Energía.",
+  "GUNSLINGER-BURN_POWDER.title": "Quemar Pólvora",
+  "GUNSLINGER-BURN_POWDER.description": "Gana {EnergyGain:diff()} de Energía.",
+  "GUNSLINGER-HOT_BARREL.title": "Cañón Caliente",
+  "GUNSLINGER-HOT_BARREL.description": "La primera vez en cada turno que una carta gaste [blue]3[/blue] o más de [gold]Munición[/gold], ganas {HotBarrelPower:diff()} de Energía."
 }

@@ -130,5 +130,11 @@
   "GUNSLINGER-COLLECT_BOUNTY.title": "Получить награду",
   "GUNSLINGER-COLLECT_BOUNTY.description": "Наносит {Damage:diff()} урона.\nЕсли это убивает врага, дает {Gold:diff()} [gold]золота[/gold].",
   "GUNSLINGER-OVERTURNED_TABLE.title": "Опрокинутый стол",
-  "GUNSLINGER-OVERTURNED_TABLE.description": "Дает {Block:diff()} [gold]защиты[/gold].\nНа следующем ходу дает {BlockNextTurnPower:diff()} [gold]защиты[/gold]."
+  "GUNSLINGER-OVERTURNED_TABLE.description": "Дает {Block:diff()} [gold]защиты[/gold].\nНа следующем ходу дает {BlockNextTurnPower:diff()} [gold]защиты[/gold].",
+  "GUNSLINGER-BLACK_COFFEE.title": "Чёрный кофе",
+  "GUNSLINGER-BLACK_COFFEE.description": "Перезаряжает {AmmoGain:diff()} [gold]Патронов[/gold].\nНа следующем ходу дает {EnergyNextTurnPower:diff()} энергии.",
+  "GUNSLINGER-BURN_POWDER.title": "Сжечь порох",
+  "GUNSLINGER-BURN_POWDER.description": "Дает {EnergyGain:diff()} энергии.",
+  "GUNSLINGER-HOT_BARREL.title": "Горячий ствол",
+  "GUNSLINGER-HOT_BARREL.description": "Когда карта впервые за ход тратит [blue]3[/blue] или больше [gold]Патронов[/gold], дает {HotBarrelPower:diff()} энергии."
 }

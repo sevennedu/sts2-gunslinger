@@ -130,5 +130,11 @@
   "GUNSLINGER-COLLECT_BOUNTY.title": "领取赏金",
   "GUNSLINGER-COLLECT_BOUNTY.description": "造成{Damage:diff()}点伤害。\n若此牌击杀敌人，获得{Gold:diff()}[gold]金币[/gold]。",
   "GUNSLINGER-OVERTURNED_TABLE.title": "掀翻的桌子",
-  "GUNSLINGER-OVERTURNED_TABLE.description": "获得{Block:diff()}点[gold]格挡[/gold]。\n下个回合获得{BlockNextTurnPower:diff()}点[gold]格挡[/gold]。"
+  "GUNSLINGER-OVERTURNED_TABLE.description": "获得{Block:diff()}点[gold]格挡[/gold]。\n下个回合获得{BlockNextTurnPower:diff()}点[gold]格挡[/gold]。",
+  "GUNSLINGER-BLACK_COFFEE.title": "黑咖啡",
+  "GUNSLINGER-BLACK_COFFEE.description": "装填{AmmoGain:diff()}发[gold]弹药[/gold]。\n下个回合获得{EnergyNextTurnPower:diff()}点能量。",
+  "GUNSLINGER-BURN_POWDER.title": "燃烧火药",
+  "GUNSLINGER-BURN_POWDER.description": "获得{EnergyGain:diff()}点能量。",
+  "GUNSLINGER-HOT_BARREL.title": "灼热枪管",
+  "GUNSLINGER-HOT_BARREL.description": "每回合首次有牌消耗[blue]3[/blue]发或更多[gold]弹药[/gold]时，获得{HotBarrelPower:diff()}点能量。"
 }

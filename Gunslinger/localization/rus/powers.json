@@ -49,5 +49,8 @@
   "GUNSLINGER-LEAD_FRENZY_POWER.smartDescription": "Когда карта тратит [blue]3[/blue] или больше [gold]Патронов[/gold], вы берете [blue]{Amount}[/blue] карту.",
   "GUNSLINGER-BOUNTY_HUNTER_POWER.title": "Охотник за головами",
   "GUNSLINGER-BOUNTY_HUNTER_POWER.description": "В начале хода: накладывает [blue]1[/blue] [gold]Метки охотника[/gold] на ВСЕХ врагов.",
-  "GUNSLINGER-BOUNTY_HUNTER_POWER.smartDescription": "В начале хода: накладывает [blue]{Amount}[/blue] [gold]Метки охотника[/gold] на ВСЕХ врагов."
+  "GUNSLINGER-BOUNTY_HUNTER_POWER.smartDescription": "В начале хода: накладывает [blue]{Amount}[/blue] [gold]Метки охотника[/gold] на ВСЕХ врагов.",
+  "GUNSLINGER-HOT_BARREL_POWER.title": "Горячий ствол",
+  "GUNSLINGER-HOT_BARREL_POWER.description": "Когда карта впервые за ход тратит [blue]3[/blue] или больше [gold]Патронов[/gold], дает [blue]1[/blue] энергии.",
+  "GUNSLINGER-HOT_BARREL_POWER.smartDescription": "Когда карта впервые за ход тратит [blue]3[/blue] или больше [gold]Патронов[/gold], дает [blue]{Amount}[/blue] энергии."
 }

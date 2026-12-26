@@ -49,5 +49,8 @@
   "GUNSLINGER-LEAD_FRENZY_POWER.smartDescription": "Cada vez que una carta gaste [blue]3[/blue] o más de [gold]Munición[/gold], roba [blue]{Amount}[/blue] carta.",
   "GUNSLINGER-BOUNTY_HUNTER_POWER.title": "Cazarrecompensas",
   "GUNSLINGER-BOUNTY_HUNTER_POWER.description": "Inicio del turno: aplica [blue]1[/blue] de [gold]Marca de Caza[/gold] a TODOS los enemigos.",
-  "GUNSLINGER-BOUNTY_HUNTER_POWER.smartDescription": "Inicio del turno: aplica [blue]{Amount}[/blue] de [gold]Marca de Caza[/gold] a TODOS los enemigos."
+  "GUNSLINGER-BOUNTY_HUNTER_POWER.smartDescription": "Inicio del turno: aplica [blue]{Amount}[/blue] de [gold]Marca de Caza[/gold] a TODOS los enemigos.",
+  "GUNSLINGER-HOT_BARREL_POWER.title": "Cañón Caliente",
+  "GUNSLINGER-HOT_BARREL_POWER.description": "La primera vez en cada turno que una carta gaste [blue]3[/blue] o más de [gold]Munición[/gold], gana [blue]1[/blue] de Energía.",
+  "GUNSLINGER-HOT_BARREL_POWER.smartDescription": "La primera vez en cada turno que una carta gaste [blue]3[/blue] o más de [gold]Munición[/gold], gana [blue]{Amount}[/blue] de Energía."
 }

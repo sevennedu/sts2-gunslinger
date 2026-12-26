@@ -130,5 +130,11 @@
   "GUNSLINGER-COLLECT_BOUNTY.title": "Cobrar a Recompensa",
   "GUNSLINGER-COLLECT_BOUNTY.description": "Cause {Damage:diff()} de dano.\nSe isto matar o inimigo, receba {Gold:diff()} de [gold]Ouro[/gold].",
   "GUNSLINGER-OVERTURNED_TABLE.title": "Mesa Virada",
-  "GUNSLINGER-OVERTURNED_TABLE.description": "Receba {Block:diff()} de [gold]Proteção[/gold].\nNo próximo turno, receba {BlockNextTurnPower:diff()} de [gold]Proteção[/gold]."
+  "GUNSLINGER-OVERTURNED_TABLE.description": "Receba {Block:diff()} de [gold]Proteção[/gold].\nNo próximo turno, receba {BlockNextTurnPower:diff()} de [gold]Proteção[/gold].",
+  "GUNSLINGER-BLACK_COFFEE.title": "Café Forte",
+  "GUNSLINGER-BLACK_COFFEE.description": "Recarregue {AmmoGain:diff()} de [gold]Munição[/gold].\nNo próximo turno, receba {EnergyNextTurnPower:diff()} de Energia.",
+  "GUNSLINGER-BURN_POWDER.title": "Queimar Pólvora",
+  "GUNSLINGER-BURN_POWDER.description": "Receba {EnergyGain:diff()} de Energia.",
+  "GUNSLINGER-HOT_BARREL.title": "Cano Quente",
+  "GUNSLINGER-HOT_BARREL.description": "Na primeira vez por turno que uma carta gastar [blue]3[/blue] ou mais de [gold]Munição[/gold], receba {HotBarrelPower:diff()} de Energia."
 }

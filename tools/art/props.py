@@ -133,6 +133,13 @@ def playing_card(rank, suit, red=False, w=5):
     return s + g(line(glyph, c, 6), -52, -82) + g(f'<path d="{pip}" fill="{c}"/>', 0, 6, 0, 1.1) + g(line(glyph, c, 6), 52, 84, 180)
 
 
+def mug(w=7):
+    """Enamel camp mug, about 200 wide."""
+    s = f'<path d="M70,-50 C150,-60 150,60 66,50" fill="none" stroke="{OL}" stroke-width="{30 + w}"/><path d="M70,-50 C150,-60 150,60 66,50" fill="none" stroke="#2a6a78" stroke-width="{30 - w}"/>'
+    s += shape("M-84,-90 L84,-90 L76,96 C40,112 -40,112 -76,96Z", "#2e7a88", [("M20,-100 L100,-100 L100,120 L6,120Z", "#1c4c5c"), ("M-90,-100 L-52,-100 L-46,120 L-90,120Z", "#5ab0b8")], w=w)
+    return s + f'<ellipse cx="0" cy="-90" rx="84" ry="24" fill="#f0e8d8" stroke="{OL}" stroke-width="{w}"/><ellipse cx="0" cy="-88" rx="64" ry="15" fill="#3a1c10"/>'
+
+
 def glove_open(w=5):
     """Gloved hand reaching down-left, about 220 across, wrist at the upper right."""
     s = shape("M150,-120 L60,-60 C20,-40 -10,-10 -20,20 L20,70 C60,60 100,40 130,0 L190,-60Z", GLOVE, [("M20,80 L10,30 L170,-90 L200,-60 L130,10Z", GLOVE_D), ("M150,-120 L60,-60 L20,-30 L40,-26 L160,-104Z", GLOVE_L)], w=w)

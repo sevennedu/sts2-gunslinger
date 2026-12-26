@@ -11,7 +11,7 @@ public sealed class SweepingFire() : GunslingerCard(1, CardType.Attack, CardRari
 {
     protected override IEnumerable<DynamicVar> CanonicalVars =>
     [
-        new DamageVar(5m, ValueProp.Move),
+        new DamageVar(4m, ValueProp.Move),
         new HitCountVar(3)
     ];
 

@@ -130,5 +130,11 @@
   "GUNSLINGER-COLLECT_BOUNTY.title": "Kopfgeld Kassieren",
   "GUNSLINGER-COLLECT_BOUNTY.description": "Füge {Damage:diff()} Schaden zu.\nWenn dies den Gegner tötet, erhalte {Gold:diff()} [gold]Gold[/gold].",
   "GUNSLINGER-OVERTURNED_TABLE.title": "Umgestürzter Tisch",
-  "GUNSLINGER-OVERTURNED_TABLE.description": "Erhalte {Block:diff()} [gold]Block[/gold].\nErhalte im nächsten Zug {BlockNextTurnPower:diff()} [gold]Block[/gold]."
+  "GUNSLINGER-OVERTURNED_TABLE.description": "Erhalte {Block:diff()} [gold]Block[/gold].\nErhalte im nächsten Zug {BlockNextTurnPower:diff()} [gold]Block[/gold].",
+  "GUNSLINGER-BLACK_COFFEE.title": "Schwarzer Kaffee",
+  "GUNSLINGER-BLACK_COFFEE.description": "Lade {AmmoGain:diff()} [gold]Munition[/gold] nach.\nErhalte im nächsten Zug {EnergyNextTurnPower:diff()} Energie.",
+  "GUNSLINGER-BURN_POWDER.title": "Pulver verbrennen",
+  "GUNSLINGER-BURN_POWDER.description": "Erhalte {EnergyGain:diff()} Energie.",
+  "GUNSLINGER-HOT_BARREL.title": "Heißer Lauf",
+  "GUNSLINGER-HOT_BARREL.description": "Wenn in einem Zug zum ersten Mal eine Karte [blue]3[/blue] oder mehr [gold]Munition[/gold] verbraucht, erhalte {HotBarrelPower:diff()} Energie."
 }

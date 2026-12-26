@@ -26,7 +26,7 @@ A new character who lives and dies by his revolver. Bullets are a second resourc
 [img]{4_cards_en}[/img]
 [list]
 [*][b]Down to the last bullet:[/b] empty the cylinder every turn and live off Last Chamber.
-[*][b]Big cylinder:[/b] carry far more than 6 bullets and spend them on Hand Cannon, Lead Storm and Fan the Hammer.
+[*][b]Big cylinder:[/b] carry far more than 6 bullets and spend them on Hand Cannon, Lead Storm and Fan the Hammer. Black Coffee, Burn Powder and Hot Barrel give the Energy to pay for them.
 [*][b]Fire and powder:[/b] pile up Powder Burn and blow everything up at once.
 [*][b]Bounty hunter:[/b] mark a target, hit it many times, and collect the reward.
 [/list]
@@ -72,7 +72,7 @@ Um personagem novo que vive do seu revólver. As balas são um segundo recurso: 
 [img]{4_cards_pt}[/img]
 [list]
 [*][b]Até a última bala:[/b] esvazie o tambor todo turno e viva da Última Bala.
-[*][b]Tambor grande:[/b] carregue bem mais de 6 balas e gaste com Canhão de Mão, Tempestade de Chumbo e Descarregar o Tambor.
+[*][b]Tambor grande:[/b] carregue bem mais de 6 balas e gaste com Canhão de Mão, Tempestade de Chumbo e Descarregar o Tambor. Café Forte, Queimar Pólvora e Cano Quente dão a Energia para pagar por eles.
 [*][b]Fogo e pólvora:[/b] acumule Pólvora Viva e exploda tudo de uma vez.
 [*][b]Caçador de recompensas:[/b] marque o alvo, acerte várias vezes e receba o prêmio.
 [/list]

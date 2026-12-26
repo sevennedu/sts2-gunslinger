@@ -7,11 +7,11 @@ using MegaCrit.Sts2.Core.ValueProps;
 
 namespace Gunslinger.GunslingerCode.Cards;
 
-public sealed class LeadStorm() : GunslingerCard(2, CardType.Attack, CardRarity.Rare, TargetType.AllEnemies, ammoCost: 6)
+public sealed class LeadStorm() : GunslingerCard(3, CardType.Attack, CardRarity.Rare, TargetType.AllEnemies, ammoCost: 6)
 {
     protected override IEnumerable<DynamicVar> CanonicalVars =>
     [
-        new DamageVar(8m, ValueProp.Move),
+        new DamageVar(7m, ValueProp.Move),
         new HitCountVar(4)
     ];
 

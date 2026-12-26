@@ -130,5 +130,11 @@
   "GUNSLINGER-COLLECT_BOUNTY.title": "Collect the Bounty",
   "GUNSLINGER-COLLECT_BOUNTY.description": "Deal {Damage:diff()} damage.\nIf this kills the enemy, gain {Gold:diff()} [gold]Gold[/gold].",
   "GUNSLINGER-OVERTURNED_TABLE.title": "Overturned Table",
-  "GUNSLINGER-OVERTURNED_TABLE.description": "Gain {Block:diff()} [gold]Block[/gold].\nNext turn, gain {BlockNextTurnPower:diff()} [gold]Block[/gold]."
+  "GUNSLINGER-OVERTURNED_TABLE.description": "Gain {Block:diff()} [gold]Block[/gold].\nNext turn, gain {BlockNextTurnPower:diff()} [gold]Block[/gold].",
+  "GUNSLINGER-BLACK_COFFEE.title": "Black Coffee",
+  "GUNSLINGER-BLACK_COFFEE.description": "Reload {AmmoGain:diff()} [gold]Ammo[/gold].\nNext turn, gain {EnergyNextTurnPower:diff()} Energy.",
+  "GUNSLINGER-BURN_POWDER.title": "Burn Powder",
+  "GUNSLINGER-BURN_POWDER.description": "Gain {EnergyGain:diff()} Energy.",
+  "GUNSLINGER-HOT_BARREL.title": "Hot Barrel",
+  "GUNSLINGER-HOT_BARREL.description": "The first time each turn a card spends [blue]3[/blue] or more [gold]Ammo[/gold], gain {HotBarrelPower:diff()} Energy."
 }

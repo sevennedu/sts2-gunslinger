@@ -23,6 +23,7 @@ public sealed class AmmoResource() : BasicCustomResource(ResourceId, -1)
     public bool LastSpendEmptiedCylinder { get; set; }
     public bool EmptiedCylinderThisTurn { get; set; }
     public bool BrassPeacemakerTriggeredThisTurn { get; set; }
+    public bool HotBarrelTriggeredThisTurn { get; set; }
     public bool ReloadedThisTurn { get; set; }
     public int ReloadCountThisTurn { get; set; }
 
@@ -44,6 +45,7 @@ public sealed class AmmoResource() : BasicCustomResource(ResourceId, -1)
         LastSpendEmptiedCylinder = false;
         EmptiedCylinderThisTurn = false;
         BrassPeacemakerTriggeredThisTurn = false;
+        HotBarrelTriggeredThisTurn = false;
         ReloadedThisTurn = false;
         ReloadCountThisTurn = 0;
     }
@@ -56,6 +58,7 @@ public sealed class AmmoResource() : BasicCustomResource(ResourceId, -1)
         LastSpendEmptiedCylinder = false;
         EmptiedCylinderThisTurn = false;
         BrassPeacemakerTriggeredThisTurn = false;
+        HotBarrelTriggeredThisTurn = false;
         ReloadedThisTurn = false;
         ReloadCountThisTurn = 0;
     }

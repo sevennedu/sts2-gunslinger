@@ -130,5 +130,11 @@
   "GUNSLINGER-COLLECT_BOUNTY.title": "Toucher la Prime",
   "GUNSLINGER-COLLECT_BOUNTY.description": "Infligez {Damage:diff()} dégâts.\nSi l'ennemi meurt, gagnez {Gold:diff()} [gold]Or[/gold].",
   "GUNSLINGER-OVERTURNED_TABLE.title": "Table Renversée",
-  "GUNSLINGER-OVERTURNED_TABLE.description": "Gagnez {Block:diff()} d'[gold]Armure[/gold].\nAu prochain tour, gagnez {BlockNextTurnPower:diff()} d'[gold]Armure[/gold]."
+  "GUNSLINGER-OVERTURNED_TABLE.description": "Gagnez {Block:diff()} d'[gold]Armure[/gold].\nAu prochain tour, gagnez {BlockNextTurnPower:diff()} d'[gold]Armure[/gold].",
+  "GUNSLINGER-BLACK_COFFEE.title": "Café Noir",
+  "GUNSLINGER-BLACK_COFFEE.description": "Rechargez {AmmoGain:diff()} [gold]Munitions[/gold].\nAu prochain tour, gagnez {EnergyNextTurnPower:diff()} d'Énergie.",
+  "GUNSLINGER-BURN_POWDER.title": "Brûler la Poudre",
+  "GUNSLINGER-BURN_POWDER.description": "Gagnez {EnergyGain:diff()} d'Énergie.",
+  "GUNSLINGER-HOT_BARREL.title": "Canon Brûlant",
+  "GUNSLINGER-HOT_BARREL.description": "La première fois à chaque tour qu'une carte dépense [blue]3[/blue] [gold]Munitions[/gold] ou plus, gagnez {HotBarrelPower:diff()} d'Énergie."
 }

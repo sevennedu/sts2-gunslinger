@@ -49,5 +49,8 @@
   "GUNSLINGER-LEAD_FRENZY_POWER.smartDescription": "Bir kart [blue]3[/blue] veya daha fazla [gold]Mermi[/gold] harcadığında [blue]{Amount}[/blue] kart çek.",
   "GUNSLINGER-BOUNTY_HUNTER_POWER.title": "Ödül Avcısı",
   "GUNSLINGER-BOUNTY_HUNTER_POWER.description": "Tur başı: TÜM düşmanlara [blue]1[/blue] [gold]Av İşareti[/gold] uygula.",
-  "GUNSLINGER-BOUNTY_HUNTER_POWER.smartDescription": "Tur başı: TÜM düşmanlara [blue]{Amount}[/blue] [gold]Av İşareti[/gold] uygula."
+  "GUNSLINGER-BOUNTY_HUNTER_POWER.smartDescription": "Tur başı: TÜM düşmanlara [blue]{Amount}[/blue] [gold]Av İşareti[/gold] uygula.",
+  "GUNSLINGER-HOT_BARREL_POWER.title": "Kızgın Namlu",
+  "GUNSLINGER-HOT_BARREL_POWER.description": "Her tur bir kart ilk kez [blue]3[/blue] veya daha fazla [gold]Mermi[/gold] harcadığında [blue]1[/blue] Enerji kazan.",
+  "GUNSLINGER-HOT_BARREL_POWER.smartDescription": "Her tur bir kart ilk kez [blue]3[/blue] veya daha fazla [gold]Mermi[/gold] harcadığında [blue]{Amount}[/blue] Enerji kazan."
 }

@@ -11,7 +11,7 @@ public sealed class HeavyCaliber() : GunslingerCard(1, CardType.Attack, CardRari
 {
     protected override IEnumerable<DynamicVar> CanonicalVars =>
     [
-        new DamageVar(21m, ValueProp.Move)
+        new DamageVar(17m, ValueProp.Move)
     ];
 
     protected override IEnumerable<IHoverTip> ExtraHoverTips =>
@@ -26,6 +26,6 @@ public sealed class HeavyCaliber() : GunslingerCard(1, CardType.Attack, CardRari
 
     protected override void OnUpgrade()
     {
-        DynamicVars.Damage.UpgradeValueBy(6m);
+        DynamicVars.Damage.UpgradeValueBy(5m);
     }
 }

@@ -7,11 +7,11 @@ using MegaCrit.Sts2.Core.ValueProps;
 
 namespace Gunslinger.GunslingerCode.Cards;
 
-public sealed class HandCannon() : GunslingerCard(2, CardType.Attack, CardRarity.Rare, TargetType.AnyEnemy, ammoCost: 5)
+public sealed class HandCannon() : GunslingerCard(3, CardType.Attack, CardRarity.Rare, TargetType.AnyEnemy, ammoCost: 5)
 {
     protected override IEnumerable<DynamicVar> CanonicalVars =>
     [
-        new DamageVar(42m, ValueProp.Move)
+        new DamageVar(40m, ValueProp.Move)
     ];
 
     protected override IEnumerable<IHoverTip> ExtraHoverTips =>
@@ -26,6 +26,6 @@ public sealed class HandCannon() : GunslingerCard(2, CardType.Attack, CardRarity
 
     protected override void OnUpgrade()
     {
-        DynamicVars.Damage.UpgradeValueBy(12m);
+        DynamicVars.Damage.UpgradeValueBy(10m);
     }
 }

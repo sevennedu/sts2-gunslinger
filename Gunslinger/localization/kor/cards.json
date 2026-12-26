@@ -130,5 +130,11 @@
   "GUNSLINGER-COLLECT_BOUNTY.title": "현상금 수령",
   "GUNSLINGER-COLLECT_BOUNTY.description": "피해를 {Damage:diff()} 줍니다.\n이 카드로 적을 처치하면 [gold]골드[/gold]를 {Gold:diff()} 얻습니다.",
   "GUNSLINGER-OVERTURNED_TABLE.title": "뒤집힌 탁자",
-  "GUNSLINGER-OVERTURNED_TABLE.description": "[gold]방어도[/gold]를 {Block:diff()} 얻습니다.\n다음 턴에 [gold]방어도[/gold]를 {BlockNextTurnPower:diff()} 얻습니다."
+  "GUNSLINGER-OVERTURNED_TABLE.description": "[gold]방어도[/gold]를 {Block:diff()} 얻습니다.\n다음 턴에 [gold]방어도[/gold]를 {BlockNextTurnPower:diff()} 얻습니다.",
+  "GUNSLINGER-BLACK_COFFEE.title": "블랙커피",
+  "GUNSLINGER-BLACK_COFFEE.description": "[gold]탄약[/gold]을 {AmmoGain:diff()} 재장전합니다.\n다음 턴에 에너지를 {EnergyNextTurnPower:diff()} 얻습니다.",
+  "GUNSLINGER-BURN_POWDER.title": "화약 태우기",
+  "GUNSLINGER-BURN_POWDER.description": "에너지를 {EnergyGain:diff()} 얻습니다.",
+  "GUNSLINGER-HOT_BARREL.title": "달궈진 총열",
+  "GUNSLINGER-HOT_BARREL.description": "매 턴 처음으로 카드가 [gold]탄약[/gold]을 [blue]3[/blue] 이상 소모하면 에너지를 {HotBarrelPower:diff()} 얻습니다."
 }

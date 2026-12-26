@@ -130,5 +130,11 @@
   "GUNSLINGER-COLLECT_BOUNTY.title": "تحصيل الجائزة",
   "GUNSLINGER-COLLECT_BOUNTY.description": "ألحق {Damage:diff()} ضررًا.\nإذا قتل هذا العدو، اكسب {Gold:diff()} [gold]ذهبًا[/gold].",
   "GUNSLINGER-OVERTURNED_TABLE.title": "طاولة مقلوبة",
-  "GUNSLINGER-OVERTURNED_TABLE.description": "اكسب {Block:diff()} درعًا.\nفي الدور التالي، اكسب {BlockNextTurnPower:diff()} درعًا."
+  "GUNSLINGER-OVERTURNED_TABLE.description": "اكسب {Block:diff()} درعًا.\nفي الدور التالي، اكسب {BlockNextTurnPower:diff()} درعًا.",
+  "GUNSLINGER-BLACK_COFFEE.title": "قهوة سوداء",
+  "GUNSLINGER-BLACK_COFFEE.description": "أعد تعبئة {AmmoGain:diff()} [gold]ذخيرة[/gold].\nفي الدور التالي، اكسب {EnergyNextTurnPower:diff()} طاقة.",
+  "GUNSLINGER-BURN_POWDER.title": "حرق البارود",
+  "GUNSLINGER-BURN_POWDER.description": "اكسب {EnergyGain:diff()} طاقة.",
+  "GUNSLINGER-HOT_BARREL.title": "ماسورة ساخنة",
+  "GUNSLINGER-HOT_BARREL.description": "أول مرة في كل دور تستهلك فيها بطاقة [blue]3[/blue] [gold]ذخيرة[/gold] أو أكثر، اكسب {HotBarrelPower:diff()} طاقة."
 }

@@ -13,7 +13,7 @@ public sealed class WallOfLead() : GunslingerCard(1, CardType.Skill, CardRarity.
 {
     protected override IEnumerable<DynamicVar> CanonicalVars =>
     [
-        new BlockVar(16m, ValueProp.Move),
+        new BlockVar(14m, ValueProp.Move),
         new PowerVar<WeakPower>(1m)
     ];
 

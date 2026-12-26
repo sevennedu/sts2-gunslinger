@@ -49,5 +49,8 @@
   "GUNSLINGER-LEAD_FRENZY_POWER.smartDescription": "每當一張牌消耗 [blue]3[/blue] 發或更多[gold]彈藥[/gold]時，抽 [blue]{Amount}[/blue] 張牌。",
   "GUNSLINGER-BOUNTY_HUNTER_POWER.title": "賞金獵人",
   "GUNSLINGER-BOUNTY_HUNTER_POWER.description": "回合開始時：對所有敵人施加 [blue]1[/blue] 層[gold]懸賞印記[/gold]。",
-  "GUNSLINGER-BOUNTY_HUNTER_POWER.smartDescription": "回合開始時：對所有敵人施加 [blue]{Amount}[/blue] 層[gold]懸賞印記[/gold]。"
+  "GUNSLINGER-BOUNTY_HUNTER_POWER.smartDescription": "回合開始時：對所有敵人施加 [blue]{Amount}[/blue] 層[gold]懸賞印記[/gold]。",
+  "GUNSLINGER-HOT_BARREL_POWER.title": "灼熱槍管",
+  "GUNSLINGER-HOT_BARREL_POWER.description": "每回合首次有牌消耗 [blue]3[/blue] 發或更多[gold]彈藥[/gold]時，獲得 [blue]1[/blue] 點能量。",
+  "GUNSLINGER-HOT_BARREL_POWER.smartDescription": "每回合首次有牌消耗 [blue]3[/blue] 發或更多[gold]彈藥[/gold]時，獲得 [blue]{Amount}[/blue] 點能量。"
 }

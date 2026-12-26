@@ -130,5 +130,11 @@
   "GUNSLINGER-COLLECT_BOUNTY.title": "Ambil Hadiah Buronan",
   "GUNSLINGER-COLLECT_BOUNTY.description": "Lakukan {Damage:diff()} kerusakan.\nJika ini membunuh musuh, dapatkan {Gold:diff()} [gold]Emas[/gold].",
   "GUNSLINGER-OVERTURNED_TABLE.title": "Meja Terbalik",
-  "GUNSLINGER-OVERTURNED_TABLE.description": "Dapatkan {Block:diff()} [gold]Blok[/gold].\nGiliran berikutnya, dapatkan {BlockNextTurnPower:diff()} [gold]Blok[/gold]."
+  "GUNSLINGER-OVERTURNED_TABLE.description": "Dapatkan {Block:diff()} [gold]Blok[/gold].\nGiliran berikutnya, dapatkan {BlockNextTurnPower:diff()} [gold]Blok[/gold].",
+  "GUNSLINGER-BLACK_COFFEE.title": "Kopi Hitam",
+  "GUNSLINGER-BLACK_COFFEE.description": "Isi ulang {AmmoGain:diff()} [gold]Amunisi[/gold].\nGiliran berikutnya, dapatkan {EnergyNextTurnPower:diff()} Energi.",
+  "GUNSLINGER-BURN_POWDER.title": "Bakar Mesiu",
+  "GUNSLINGER-BURN_POWDER.description": "Dapatkan {EnergyGain:diff()} Energi.",
+  "GUNSLINGER-HOT_BARREL.title": "Laras Panas",
+  "GUNSLINGER-HOT_BARREL.description": "Pertama kali tiap giliran sebuah kartu memakai [blue]3[/blue] [gold]Amunisi[/gold] atau lebih, dapatkan {HotBarrelPower:diff()} Energi."
 }

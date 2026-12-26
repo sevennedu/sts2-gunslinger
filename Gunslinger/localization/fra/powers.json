@@ -49,5 +49,8 @@
   "GUNSLINGER-LEAD_FRENZY_POWER.smartDescription": "Chaque fois qu'une carte dépense [blue]3[/blue] [gold]Munitions[/gold] ou plus, piochez [blue]{Amount}[/blue] carte.",
   "GUNSLINGER-BOUNTY_HUNTER_POWER.title": "Chasseur de Primes",
   "GUNSLINGER-BOUNTY_HUNTER_POWER.description": "Début du tour : appliquez [blue]1[/blue] [gold]Marque de Prime[/gold] à TOUS les ennemis.",
-  "GUNSLINGER-BOUNTY_HUNTER_POWER.smartDescription": "Début du tour : appliquez [blue]{Amount}[/blue] [gold]Marque de Prime[/gold] à TOUS les ennemis."
+  "GUNSLINGER-BOUNTY_HUNTER_POWER.smartDescription": "Début du tour : appliquez [blue]{Amount}[/blue] [gold]Marque de Prime[/gold] à TOUS les ennemis.",
+  "GUNSLINGER-HOT_BARREL_POWER.title": "Canon Brûlant",
+  "GUNSLINGER-HOT_BARREL_POWER.description": "La première fois à chaque tour qu'une carte dépense [blue]3[/blue] [gold]Munitions[/gold] ou plus, gagnez [blue]1[/blue] d'Énergie.",
+  "GUNSLINGER-HOT_BARREL_POWER.smartDescription": "La première fois à chaque tour qu'une carte dépense [blue]3[/blue] [gold]Munitions[/gold] ou plus, gagnez [blue]{Amount}[/blue] d'Énergie."
 }
