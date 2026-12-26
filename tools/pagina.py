@@ -1,17 +1,16 @@
 """Builds the Steam gallery (workshop/previews, English and Portuguese) and the page text from the mod's own art and texts.
 
-pagina.py            -> pictures, and the text without them (first upload: Steam gives the addresses only after it)
-pagina.py <item id>  -> only the text, with the addresses of the item's gallery
-Always writes preview/steam.html, the page as it will look.
+The text shows the copies in preview/steam, so push them to GitHub before the upload.
+Also writes preview/steam.html, the page as it will look.
 """
 import glob
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
 import tempfile
-import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
 from PIL import Image
@@ -114,17 +113,12 @@ def shoot(job):
     Image.open(png).convert("RGB").crop((0, 0, 1280, 720)).save(f"{SHOTS}/{name}.jpg", quality=90)
 
 
-def text(item):
+def text():
     """description.txt from the model below, where {name} stands for a gallery picture."""
     model = open("tools/pagina.txt", encoding="utf-8").read().replace("{total}", str(ALL))
     names = sorted(f[:-4] for f in os.listdir(SHOTS) if f.endswith(".jpg"))
-    if item:
-        page = urllib.request.urlopen(f"https://steamcommunity.com/sharedfiles/filedetails/?id={item}", timeout=30).read().decode()
-        urls = list(dict.fromkeys(re.findall(r"https://images\.steamusercontent\.com/ugc/\d+/[0-9A-F]+/", page)))[-len(names):]
-        assert len(urls) == len(names), urls  # the gallery keeps the order of the files
-        out = re.sub(r"\{(\w+)\}", lambda m: urls[names.index(m[1])], model)
-    else:
-        out = re.sub(r"\[img\].*?\[/img\]\n", "", model)
+    # hosted on GitHub: Steam's own gallery addresses only exist after each upload is approved
+    out = re.sub(r"\{(\w+)\}", r"https://raw.githubusercontent.com/sevennedu/sts2-gunslinger/main/preview/steam/\1.jpg", model)
     assert len(out) < 8000, len(out)
     open("workshop/description.txt", "w", encoding="utf-8", newline="\n").write(out)
 
@@ -142,12 +136,11 @@ def text(item):
 
 
 if __name__ == "__main__":
-    item = sys.argv[1] if len(sys.argv) > 1 else None
-    if not item:
-        os.makedirs(OUT, exist_ok=True)
-        os.makedirs(SHOTS, exist_ok=True)
-        pictures()
-        cover = "<section class=shot><img class=cover src='cover.png'><div class=name><h2>The Gunslinger</h2><h2>O Pistoleiro</h2></div></section>"
-        with ThreadPoolExecutor(3) as pool:
-            list(pool.map(shoot, [("1_cover", cover), *panels("en"), *panels("pt")]))
-    text(item)
+    os.makedirs(OUT, exist_ok=True)
+    os.makedirs(SHOTS, exist_ok=True)
+    pictures()
+    cover = "<section class=shot><img class=cover src='cover.png'><div class=name><h2>The Gunslinger</h2><h2>O Pistoleiro</h2></div></section>"
+    with ThreadPoolExecutor(3) as pool:
+        list(pool.map(shoot, [("1_cover", cover), *panels("en"), *panels("pt")]))
+    shutil.copytree(SHOTS, "preview/steam", dirs_exist_ok=True)
+    text()
