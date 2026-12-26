@@ -11,6 +11,8 @@ public sealed class QuickReload() : GunslingerCard(1, CardType.Skill, CardRarity
 {
     protected override bool GlowOnEmptyCylinder => true;
 
+    public override IEnumerable<CardKeyword> CanonicalKeywords => [CardKeyword.Retain];
+
     protected override IEnumerable<DynamicVar> CanonicalVars =>
     [
         new DynamicVar("AmmoGain", 4m),
