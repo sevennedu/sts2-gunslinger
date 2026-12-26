@@ -38,7 +38,7 @@
   "GUNSLINGER-QUICK_DRAW.title": "Молниеносный выхват",
   "GUNSLINGER-QUICK_DRAW.description": "Вы берете {Cards:diff()} карт(ы).\nДобавляет {Triggers:diff()} «[gold]Чуткий курок[/gold]» в [gold]руку[/gold].",
   "GUNSLINGER-BANDOLIER_CARD.title": "Двойной патронташ",
-  "GUNSLINGER-BANDOLIER_CARD.description": "[gold]Патроны[/gold] +{BandolierPower:diff()}, Перезаряжает {BandolierPower:diff()} [gold]Патронов[/gold].\n+[blue]1[/blue] [gold]Патроны[/gold] / turn.",
+  "GUNSLINGER-BANDOLIER_CARD.description": "Макс. [gold]Патронов[/gold] +{BandolierPower:diff()}. Перезаряжает {BandolierPower:diff()} [gold]Патронов[/gold].\nВ начале хода: перезаряжает [blue]1[/blue] [gold]Патрон[/gold]. Если их [blue]7[/blue] или больше, дает [blue]5[/blue] [gold]защиты[/gold].",
   "GUNSLINGER-IRON_GRIT_CARD.title": "Хладнокровие",
   "GUNSLINGER-IRON_GRIT_CARD.description": "При перезарядке или [gold]Последнем патроне[/gold]: +{IronGritPower:diff()} [gold]защиты[/gold].",
   "GUNSLINGER-TRICK_SHOT.title": "Трюковой выстрел",

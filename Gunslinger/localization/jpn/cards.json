@@ -38,7 +38,7 @@
   "GUNSLINGER-QUICK_DRAW.title": "電光石火の早撃ち",
   "GUNSLINGER-QUICK_DRAW.description": "カードを{Cards:diff()}枚引く。\n[gold]ヘアトリガー[/gold]{Triggers:diff()}枚を[gold]手札[/gold]に加える。",
   "GUNSLINGER-BANDOLIER_CARD.title": "二連弾帯",
-  "GUNSLINGER-BANDOLIER_CARD.description": "[gold]弾薬[/gold] +{BandolierPower:diff()}, [gold]弾薬[/gold]を{BandolierPower:diff()}装填する。\n+[blue]1[/blue] [gold]弾薬[/gold] / turn.",
+  "GUNSLINGER-BANDOLIER_CARD.description": "最大[gold]弾薬[/gold]+{BandolierPower:diff()}。[gold]弾薬[/gold]を{BandolierPower:diff()}装填する。\nターン開始時：[gold]弾薬[/gold]を[blue]1[/blue]装填する。[blue]7[/blue]以上なら[blue]5[/blue][gold]ブロック[/gold]を得る。",
   "GUNSLINGER-IRON_GRIT_CARD.title": "不屈の胆力",
   "GUNSLINGER-IRON_GRIT_CARD.description": "装填または[gold]ラストバレット[/gold]時、{IronGritPower:diff()}[gold]ブロック[/gold]を得る。",
   "GUNSLINGER-TRICK_SHOT.title": "トリックショット",

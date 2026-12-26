@@ -38,7 +38,7 @@
   "GUNSLINGER-QUICK_DRAW.title": "Dégainage Éclair",
   "GUNSLINGER-QUICK_DRAW.description": "Piochez {Cards:diff()} carte(s).\nAjoutez {Triggers:diff()} [gold]Détente Sensible[/gold] dans votre [gold]Main[/gold].",
   "GUNSLINGER-BANDOLIER_CARD.title": "Double Cartouchière",
-  "GUNSLINGER-BANDOLIER_CARD.description": "[gold]Munitions[/gold] +{BandolierPower:diff()}, Rechargez {BandolierPower:diff()} [gold]Munitions[/gold].\n+[blue]1[/blue] [gold]Munitions[/gold] / turn.",
+  "GUNSLINGER-BANDOLIER_CARD.description": "[gold]Munitions[/gold] max. +{BandolierPower:diff()}. Rechargez {BandolierPower:diff()} [gold]Munitions[/gold].\nDébut du tour : rechargez [blue]1[/blue] [gold]Munitions[/gold]. Avec [blue]7[/blue] ou plus, gagnez [blue]5[/blue] d'[gold]Armure[/gold].",
   "GUNSLINGER-IRON_GRIT_CARD.title": "Sang-Froid",
   "GUNSLINGER-IRON_GRIT_CARD.description": "En rechargeant ou en tirant la [gold]Dernière Balle[/gold], gagnez {IronGritPower:diff()} d'[gold]Armure[/gold].",
   "GUNSLINGER-TRICK_SHOT.title": "Tir Acrobatique",

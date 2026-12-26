@@ -38,7 +38,7 @@
   "GUNSLINGER-QUICK_DRAW.title": "Şimşek Çekiş",
   "GUNSLINGER-QUICK_DRAW.description": "{Cards:diff()} kart çek.\n[gold]El[/gold]ine {Triggers:diff()} [gold]Hassas Tetik[/gold] ekle.",
   "GUNSLINGER-BANDOLIER_CARD.title": "Çift Fişeklik",
-  "GUNSLINGER-BANDOLIER_CARD.description": "[gold]Mermi[/gold] +{BandolierPower:diff()}, {BandolierPower:diff()} [gold]Mermi[/gold] doldur.\n+[blue]1[/blue] [gold]Mermi[/gold] / turn.",
+  "GUNSLINGER-BANDOLIER_CARD.description": "Maks. [gold]Mermi[/gold] +{BandolierPower:diff()}. {BandolierPower:diff()} [gold]Mermi[/gold] doldur.\nTur başı: [blue]1[/blue] [gold]Mermi[/gold] doldur. [blue]7[/blue] veya daha fazlaysa [blue]5[/blue] [gold]Blok[/gold] elde et.",
   "GUNSLINGER-IRON_GRIT_CARD.title": "Soğukkanlılık",
   "GUNSLINGER-IRON_GRIT_CARD.description": "Dolum veya [gold]Son Mermi[/gold]: {IronGritPower:diff()} [gold]Blok[/gold] elde et.",
   "GUNSLINGER-TRICK_SHOT.title": "Hünerli Atış",

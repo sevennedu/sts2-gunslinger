@@ -1,4 +1,5 @@
 using Gunslinger.GunslingerCode.Mechanics;
+using MegaCrit.Sts2.Core.Combat;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Entities.Creatures;
@@ -27,6 +28,12 @@ public sealed class BountyMarkPower : GunslingerPower
         if (target != Owner || Amount <= 0) return 0m;
         if (!props.IsPoweredAttack()) return 0m;
         return Amount;
+    }
+
+    // fades like Vulnerable, so marks from several turns do not pile up
+    public override async Task AfterSideTurnEnd(PlayerChoiceContext choiceContext, CombatSide side, IEnumerable<Creature> participants)
+    {
+        if (side == CombatSide.Enemy) await PowerCmd.TickDownDuration(this);
     }
 
     public override async Task AfterDamageReceived(

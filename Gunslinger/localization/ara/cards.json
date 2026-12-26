@@ -38,7 +38,7 @@
   "GUNSLINGER-QUICK_DRAW.title": "سحب البرق",
   "GUNSLINGER-QUICK_DRAW.description": "اسحب {Cards:diff()} بطاقة.\nأضف {Triggers:diff()} [gold]زناد حساس[/gold] إلى [gold]اليد[/gold].",
   "GUNSLINGER-BANDOLIER_CARD.title": "حزام ذخيرة مزدوج",
-  "GUNSLINGER-BANDOLIER_CARD.description": "[gold]ذخيرة[/gold] +{BandolierPower:diff()}, أعد تعبئة {BandolierPower:diff()} [gold]ذخيرة[/gold].\n+[blue]1[/blue] [gold]ذخيرة[/gold] / turn.",
+  "GUNSLINGER-BANDOLIER_CARD.description": "أقصى [gold]ذخيرة[/gold] +{BandolierPower:diff()}. أعد تعبئة {BandolierPower:diff()} [gold]ذخيرة[/gold].\nبداية الدور: أعد تعبئة [blue]1[/blue] [gold]ذخيرة[/gold]. مع [blue]7[/blue] أو أكثر، اكسب [blue]5[/blue] درعًا.",
   "GUNSLINGER-IRON_GRIT_CARD.title": "رباطة جأش",
   "GUNSLINGER-IRON_GRIT_CARD.description": "عند التعبئة أو [gold]الطلقة الأخيرة[/gold]: اكسب {IronGritPower:diff()} درعًا.",
   "GUNSLINGER-TRICK_SHOT.title": "طلقة بارعة",

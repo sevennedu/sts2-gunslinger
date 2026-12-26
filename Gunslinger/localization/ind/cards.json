@@ -38,7 +38,7 @@
   "GUNSLINGER-QUICK_DRAW.title": "Cabut Kilat",
   "GUNSLINGER-QUICK_DRAW.description": "Ambil {Cards:diff()} kartu.\nTambahkan {Triggers:diff()} [gold]Picu Sensitif[/gold] ke [gold]Tangan[/gold].",
   "GUNSLINGER-BANDOLIER_CARD.title": "Sabuk Peluru Ganda",
-  "GUNSLINGER-BANDOLIER_CARD.description": "[gold]Amunisi[/gold] +{BandolierPower:diff()}, Isi ulang {BandolierPower:diff()} [gold]Amunisi[/gold].\n+[blue]1[/blue] [gold]Amunisi[/gold] / turn.",
+  "GUNSLINGER-BANDOLIER_CARD.description": "Maks. [gold]Amunisi[/gold] +{BandolierPower:diff()}. Isi ulang {BandolierPower:diff()} [gold]Amunisi[/gold].\nAwal giliran: isi ulang [blue]1[/blue] [gold]Amunisi[/gold]. Jika [blue]7[/blue] atau lebih, dapatkan [blue]5[/blue] [gold]Blok[/gold].",
   "GUNSLINGER-IRON_GRIT_CARD.title": "Darah Dingin",
   "GUNSLINGER-IRON_GRIT_CARD.description": "Saat isi ulang atau [gold]Peluru Terakhir[/gold]: dapatkan {IronGritPower:diff()} [gold]Blok[/gold].",
   "GUNSLINGER-TRICK_SHOT.title": "Tembakan Trik",

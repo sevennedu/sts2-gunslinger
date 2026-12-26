@@ -38,7 +38,7 @@
   "GUNSLINGER-QUICK_DRAW.title": "閃電拔槍",
   "GUNSLINGER-QUICK_DRAW.description": "抽 {Cards:diff()} 張牌。\n將 {Triggers:diff()} 張[gold]一觸即發[/gold]加入你的[gold]手牌[/gold]。",
   "GUNSLINGER-BANDOLIER_CARD.title": "雙排子彈帶",
-  "GUNSLINGER-BANDOLIER_CARD.description": "[gold]彈藥[/gold] +{BandolierPower:diff()}, 裝填 {BandolierPower:diff()} 發[gold]彈藥[/gold]。\n+[blue]1[/blue] [gold]彈藥[/gold] / turn.",
+  "GUNSLINGER-BANDOLIER_CARD.description": "[gold]彈藥[/gold]上限 +{BandolierPower:diff()}。裝填 {BandolierPower:diff()} 發[gold]彈藥[/gold]。\n回合開始時：裝填 [blue]1[/blue] 發[gold]彈藥[/gold]。若有 [blue]7[/blue] 發或更多，獲得 [blue]5[/blue] 點[gold]格擋[/gold]。",
   "GUNSLINGER-IRON_GRIT_CARD.title": "冷血堅毅",
   "GUNSLINGER-IRON_GRIT_CARD.description": "裝填或觸發[gold]最後一發[/gold]時，獲得 {IronGritPower:diff()} 點[gold]格擋[/gold]。",
   "GUNSLINGER-TRICK_SHOT.title": "花式射擊",

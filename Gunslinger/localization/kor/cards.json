@@ -38,7 +38,7 @@
   "GUNSLINGER-QUICK_DRAW.title": "번개 뽑기",
   "GUNSLINGER-QUICK_DRAW.description": "카드를 {Cards:diff()}장 뽑습니다.\n[gold]민감한 방아쇠[/gold] {Triggers:diff()}장을 [gold]손[/gold]에 추가합니다.",
   "GUNSLINGER-BANDOLIER_CARD.title": "이중 탄띠",
-  "GUNSLINGER-BANDOLIER_CARD.description": "[gold]탄약[/gold] +{BandolierPower:diff()}, [gold]탄약[/gold]을 {BandolierPower:diff()} 재장전합니다.\n+[blue]1[/blue] [gold]탄약[/gold] / turn.",
+  "GUNSLINGER-BANDOLIER_CARD.description": "최대 [gold]탄약[/gold] +{BandolierPower:diff()}. [gold]탄약[/gold]을 {BandolierPower:diff()} 재장전합니다.\n턴 시작 시: [gold]탄약[/gold]을 [blue]1[/blue] 재장전합니다. [blue]7[/blue] 이상이면 [gold]방어도[/gold]를 [blue]5[/blue] 얻습니다.",
   "GUNSLINGER-IRON_GRIT_CARD.title": "냉혈",
   "GUNSLINGER-IRON_GRIT_CARD.description": "재장전 또는 [gold]마지막 탄환[/gold] 발사 시 [gold]방어도[/gold] {IronGritPower:diff()} 획득.",
   "GUNSLINGER-TRICK_SHOT.title": "묘기 사격",

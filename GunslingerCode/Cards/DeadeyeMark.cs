@@ -12,7 +12,7 @@ public sealed class DeadeyeMark() : GunslingerCard(1, CardType.Skill, CardRarity
 {
     protected override IEnumerable<DynamicVar> CanonicalVars =>
     [
-        new PowerVar<BountyMarkPower>(3m),
+        new PowerVar<BountyMarkPower>(2m),
         new PowerVar<VulnerablePower>(1m),
         new CardsVar(1)
     ];
@@ -34,7 +34,7 @@ public sealed class DeadeyeMark() : GunslingerCard(1, CardType.Skill, CardRarity
 
     protected override void OnUpgrade()
     {
-        DynamicVars["BountyMarkPower"].UpgradeValueBy(2m);
+        DynamicVars["BountyMarkPower"].UpgradeValueBy(1m);
         DynamicVars.Vulnerable.UpgradeValueBy(1m);
     }
 }

@@ -38,7 +38,7 @@
   "GUNSLINGER-QUICK_DRAW.title": "ชักปืนสายฟ้า",
   "GUNSLINGER-QUICK_DRAW.description": "จั่วการ์ด {Cards:diff()} ใบ\nเพิ่ม [gold]ไกลั่นไว[/gold] {Triggers:diff()} ใบใน [gold]มือ[/gold]",
   "GUNSLINGER-BANDOLIER_CARD.title": "สายกระสุนคู่",
-  "GUNSLINGER-BANDOLIER_CARD.description": "[gold]กระสุน[/gold] +{BandolierPower:diff()}, รีโหลด {BandolierPower:diff()} [gold]กระสุน[/gold]\n+[blue]1[/blue] [gold]กระสุน[/gold] / turn.",
+  "GUNSLINGER-BANDOLIER_CARD.description": "[gold]กระสุน[/gold] สูงสุด +{BandolierPower:diff()} รีโหลด {BandolierPower:diff()} [gold]กระสุน[/gold]\nเริ่มเทิร์น: รีโหลด [blue]1[/blue] [gold]กระสุน[/gold] หากมี [blue]7[/blue] ขึ้นไป ได้รับ [blue]5[/blue] [gold]บล็อก[/gold]",
   "GUNSLINGER-IRON_GRIT_CARD.title": "เลือดเย็น",
   "GUNSLINGER-IRON_GRIT_CARD.description": "เมื่อรีโหลดหรือยิง [gold]กระสุนนัดสุดท้าย[/gold]: ได้รับ {IronGritPower:diff()} [gold]บล็อก[/gold]",
   "GUNSLINGER-TRICK_SHOT.title": "ยิงพลิกแพลง",

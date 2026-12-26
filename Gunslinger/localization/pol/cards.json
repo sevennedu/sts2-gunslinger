@@ -38,7 +38,7 @@
   "GUNSLINGER-QUICK_DRAW.title": "Błyskawiczne Dobycie",
   "GUNSLINGER-QUICK_DRAW.description": "Dobierz {Cards:diff()} kart(y).\nDodaj {Triggers:diff()} [gold]Czuły Spust[/gold] na [gold]Rękę[/gold].",
   "GUNSLINGER-BANDOLIER_CARD.title": "Podwójny Bandolier",
-  "GUNSLINGER-BANDOLIER_CARD.description": "[gold]Amunicja[/gold] +{BandolierPower:diff()}, Przeładuj {BandolierPower:diff()} [gold]Amunicji[/gold].\n+[blue]1[/blue] [gold]Amunicja[/gold] / turn.",
+  "GUNSLINGER-BANDOLIER_CARD.description": "Maks. [gold]Amunicji[/gold] +{BandolierPower:diff()}. Przeładuj {BandolierPower:diff()} [gold]Amunicji[/gold].\nPoczątek tury: przeładuj [blue]1[/blue] [gold]Amunicji[/gold]. Przy [blue]7[/blue] lub więcej zyskaj [blue]5[/blue] pkt. [gold]Bloku[/gold].",
   "GUNSLINGER-IRON_GRIT_CARD.title": "Zimna Krew",
   "GUNSLINGER-IRON_GRIT_CARD.description": "Przeładowanie lub [gold]Ostatni Nabój[/gold]: +{IronGritPower:diff()} pkt. [gold]Bloku[/gold].",
   "GUNSLINGER-TRICK_SHOT.title": "Strzał Trikowy",

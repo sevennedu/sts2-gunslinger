@@ -38,7 +38,7 @@
   "GUNSLINGER-QUICK_DRAW.title": "Desenfunde Relámpago",
   "GUNSLINGER-QUICK_DRAW.description": "Roba {Cards:diff()} carta(s).\nAgrega {Triggers:diff()} [gold]Gatillo Sensible[/gold] a tu [gold]Mano[/gold].",
   "GUNSLINGER-BANDOLIER_CARD.title": "Bandolera Doble",
-  "GUNSLINGER-BANDOLIER_CARD.description": "[gold]Munición[/gold] +{BandolierPower:diff()}, Recarga {BandolierPower:diff()} de [gold]Munición[/gold].\n+[blue]1[/blue] [gold]Munición[/gold] / turn.",
+  "GUNSLINGER-BANDOLIER_CARD.description": "[gold]Munición[/gold] máx. +{BandolierPower:diff()}. Recarga {BandolierPower:diff()} de [gold]Munición[/gold].\nInicio del turno: recarga [blue]1[/blue] de [gold]Munición[/gold]. Con [blue]7[/blue] o más, gana [blue]5[/blue] de [gold]Bloqueo[/gold].",
   "GUNSLINGER-IRON_GRIT_CARD.title": "Sangre Fría",
   "GUNSLINGER-IRON_GRIT_CARD.description": "Al recargar [gold]Munición[/gold] o disparar [gold]Última Bala[/gold], gana {IronGritPower:diff()} de [gold]Bloqueo[/gold].",
   "GUNSLINGER-TRICK_SHOT.title": "Tiro Acrobático",

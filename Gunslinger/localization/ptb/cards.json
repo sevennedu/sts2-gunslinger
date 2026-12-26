@@ -38,7 +38,7 @@
   "GUNSLINGER-QUICK_DRAW.title": "Saque Relâmpago",
   "GUNSLINGER-QUICK_DRAW.description": "Compre {Cards:diff()} cartas.\nAdicione {Triggers:diff()} [gold]Gatilho Leve[/gold] na sua [gold]Mão[/gold].",
   "GUNSLINGER-BANDOLIER_CARD.title": "Bandoleira Dupla",
-  "GUNSLINGER-BANDOLIER_CARD.description": "Aumente a [gold]Munição[/gold] máx. em {BandolierPower:diff()} e recarregue {BandolierPower:diff()}.\nInício do turno: recarregue [blue]1[/blue] de [gold]Munição[/gold].",
+  "GUNSLINGER-BANDOLIER_CARD.description": "Aumente a [gold]Munição[/gold] máx. em {BandolierPower:diff()} e recarregue {BandolierPower:diff()}.\nInício do turno: recarregue [blue]1[/blue] de [gold]Munição[/gold]. Com [blue]7[/blue] ou mais, receba [blue]5[/blue] de [gold]Proteção[/gold].",
   "GUNSLINGER-IRON_GRIT_CARD.title": "Sangue-Frio",
   "GUNSLINGER-IRON_GRIT_CARD.description": "Sempre que recarregar [gold]Munição[/gold] ou disparar sua [gold]Última Bala[/gold], receba {IronGritPower:diff()} de [gold]Proteção[/gold].",
   "GUNSLINGER-TRICK_SHOT.title": "Tiro Acrobático",

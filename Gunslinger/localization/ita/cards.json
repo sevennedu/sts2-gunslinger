@@ -38,7 +38,7 @@
   "GUNSLINGER-QUICK_DRAW.title": "Estrazione Lampo",
   "GUNSLINGER-QUICK_DRAW.description": "Peschi {Cards:diff()} carta/e.\nAggiungi {Triggers:diff()} [gold]Grilletto Sensibile[/gold] alla tua [gold]Mano[/gold].",
   "GUNSLINGER-BANDOLIER_CARD.title": "Doppia Bandoliera",
-  "GUNSLINGER-BANDOLIER_CARD.description": "[gold]Munizioni[/gold] +{BandolierPower:diff()}, Ricarica {BandolierPower:diff()} [gold]Munizioni[/gold].\n+[blue]1[/blue] [gold]Munizioni[/gold] / turn.",
+  "GUNSLINGER-BANDOLIER_CARD.description": "[gold]Munizioni[/gold] max +{BandolierPower:diff()}. Ricarica {BandolierPower:diff()} [gold]Munizioni[/gold].\nInizio turno: ricarica [blue]1[/blue] [gold]Munizioni[/gold]. Con [blue]7[/blue] o più, ottieni [blue]5[/blue] di [gold]Blocco[/gold].",
   "GUNSLINGER-IRON_GRIT_CARD.title": "Sangue Freddo",
   "GUNSLINGER-IRON_GRIT_CARD.description": "Quando ricarichi o spari l'[gold]Ultima Pallottola[/gold], ottieni {IronGritPower:diff()} di [gold]Blocco[/gold].",
   "GUNSLINGER-TRICK_SHOT.title": "Colpo Acrobatico",

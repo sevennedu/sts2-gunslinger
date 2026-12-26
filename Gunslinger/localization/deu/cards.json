@@ -38,7 +38,7 @@
   "GUNSLINGER-QUICK_DRAW.title": "Blitzziehen",
   "GUNSLINGER-QUICK_DRAW.description": "Ziehe {Cards:diff()} Karte(n).\nNimm {Triggers:diff()} [gold]Feinabzug[/gold] auf deine [gold]Hand[/gold].",
   "GUNSLINGER-BANDOLIER_CARD.title": "Doppelpatronengurt",
-  "GUNSLINGER-BANDOLIER_CARD.description": "[gold]Munition[/gold] +{BandolierPower:diff()}, Lade {BandolierPower:diff()} [gold]Munition[/gold] nach.\n+[blue]1[/blue] [gold]Munition[/gold] / turn.",
+  "GUNSLINGER-BANDOLIER_CARD.description": "Max. [gold]Munition[/gold] +{BandolierPower:diff()}. Lade {BandolierPower:diff()} [gold]Munition[/gold] nach.\nZugbeginn: Lade [blue]1[/blue] [gold]Munition[/gold] nach. Bei [blue]7[/blue] oder mehr: Erhalte [blue]5[/blue] [gold]Block[/gold].",
   "GUNSLINGER-IRON_GRIT_CARD.title": "Eiserner Mut",
   "GUNSLINGER-IRON_GRIT_CARD.description": "Beim Nachladen oder [gold]Letzte Kugel[/gold]: Erhalte {IronGritPower:diff()} [gold]Block[/gold].",
   "GUNSLINGER-TRICK_SHOT.title": "Trickschuss",

@@ -38,7 +38,7 @@
   "GUNSLINGER-QUICK_DRAW.title": "Lightning Draw",
   "GUNSLINGER-QUICK_DRAW.description": "Draw {Cards:diff()} cards.\nAdd {Triggers:diff()} [gold]Hair Trigger[/gold] into your [gold]Hand[/gold].",
   "GUNSLINGER-BANDOLIER_CARD.title": "Twin Bandolier",
-  "GUNSLINGER-BANDOLIER_CARD.description": "Increase max [gold]Ammo[/gold] by {BandolierPower:diff()} and reload {BandolierPower:diff()} [gold]Ammo[/gold].\nStart of turn: reload [blue]1[/blue] [gold]Ammo[/gold].",
+  "GUNSLINGER-BANDOLIER_CARD.description": "Increase max [gold]Ammo[/gold] by {BandolierPower:diff()} and reload {BandolierPower:diff()} [gold]Ammo[/gold].\nStart of turn: reload [blue]1[/blue] [gold]Ammo[/gold]. With [blue]7[/blue] or more, gain [blue]5[/blue] [gold]Block[/gold].",
   "GUNSLINGER-IRON_GRIT_CARD.title": "True Grit",
   "GUNSLINGER-IRON_GRIT_CARD.description": "Whenever you reload [gold]Ammo[/gold] or fire your [gold]Last Chamber[/gold], gain {IronGritPower:diff()} [gold]Block[/gold].",
   "GUNSLINGER-TRICK_SHOT.title": "Trick Shot",
