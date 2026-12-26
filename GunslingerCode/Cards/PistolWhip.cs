@@ -12,7 +12,7 @@ public sealed class PistolWhip() : GunslingerCard(1, CardType.Attack, CardRarity
 {
     protected override IEnumerable<DynamicVar> CanonicalVars =>
     [
-        new DamageVar(8m, ValueProp.Move),
+        new DamageVar(5m, ValueProp.Move),
         new DynamicVar("AmmoGain", 2m)
     ];
 
@@ -33,7 +33,7 @@ public sealed class PistolWhip() : GunslingerCard(1, CardType.Attack, CardRarity
 
     protected override void OnUpgrade()
     {
-        DynamicVars.Damage.UpgradeValueBy(3m);
+        DynamicVars.Damage.UpgradeValueBy(2m);
         DynamicVars["AmmoGain"].UpgradeValueBy(1m);
     }
 }

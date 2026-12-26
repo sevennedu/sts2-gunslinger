@@ -1,4 +1,4 @@
-# O Pistoleiro: todas as cartas, relíquias, poções e poderes (v1.2.1)
+# O Pistoleiro: todas as cartas, relíquias, poções e poderes (v1.2.2)
 
 72 de vida, 99 de Ouro, tambor com 6 balas. Textos tirados do jogo.
 
@@ -12,7 +12,7 @@
 | **Bala Traçante** (Época 2) | Comum | 1 | 1 | Cause 6 de dano.<br>Aplique 2 de Marca de Caça. | Cause 8 de dano.<br>Aplique 3 de Marca de Caça. |
 | **Calibre Pesado** | Comum | 1 | 3 | Cause 17 de dano. | Cause 22 de dano. |
 | **Cartucho de Chumbo** | Comum | 1 | 2 | Cause 8 de dano a TODOS os inimigos. | Cause 11 de dano a TODOS os inimigos. |
-| **Coronhada** | Comum | 1 | 0 | Custa 0 de Munição.<br>Cause 8 de dano e recarregue 2 de Munição. | Custa 0 de Munição.<br>Cause 11 de dano e recarregue 3 de Munição. |
+| **Coronhada** | Comum | 1 | 0 | Custa 0 de Munição.<br>Cause 5 de dano e recarregue 2 de Munição. | Custa 0 de Munição.<br>Cause 7 de dano e recarregue 3 de Munição. |
 | **Rajada Tripla** (Época 7) | Comum | 1 | 3 | Cause 5 de dano 3 vezes. | Cause 7 de dano 3 vezes. |
 | **Tiro Duplo** | Comum | 1 | 2 | Cause 6 de dano 2 vezes. | Cause 8 de dano 2 vezes. |
 | **Tiro Ricochete** | Comum | 1 | 2 | Cause 4 de dano a inimigos aleatórios 3 vezes. | Cause 5 de dano a inimigos aleatórios 4 vezes. |
