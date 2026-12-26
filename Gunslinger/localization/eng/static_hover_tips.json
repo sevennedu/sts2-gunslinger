@@ -1,6 +1,6 @@
 {
   "GUNSLINGER-AMMO.title": "Ammo (Cylinder)",
-  "GUNSLINGER-AMMO.description": "Bullets loaded in your revolver (default max [blue]6[/blue]). Shot attacks spend [gold]Ammo[/gold] shown next to their Energy cost. Your cylinder persists between turns.",
+  "GUNSLINGER-AMMO.description": "Bullets loaded in your revolver (default max [blue]6[/blue]). Shot attacks spend [gold]Ammo[/gold] shown next to their Energy cost. Your cylinder persists between turns. If it is empty at the start of your turn, load [blue]2[/blue].",
   "GUNSLINGER-LAST_CHAMBER.title": "Last Chamber",
   "GUNSLINGER-LAST_CHAMBER.description": "Triggers when a card spends the final bullet in your cylinder, bringing your [gold]Ammo[/gold] to [blue]0[/blue].",
   "GUNSLINGER-EMPTY_CYLINDER.title": "Empty Cylinder",

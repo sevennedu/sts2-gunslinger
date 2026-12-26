@@ -62,13 +62,19 @@ internal static class TimelineSlotsPatch
     private static void Postfix(ref EpochModel[] __result) => __result = EpochRegistry.AppendTo(__result);
 }
 
+/// <summary>One method per getter: Harmony merges two targets on the same method and patches only one.</summary>
 [HarmonyPatch(typeof(EpochModel))]
 internal static class EpochPortraitPatch
 {
     [HarmonyPostfix]
     [HarmonyPatch("PackedPortraitPath", MethodType.Getter)]
+    private static void Packed(EpochModel __instance, ref string __result) => UseOwnPortrait(__instance, ref __result);
+
+    [HarmonyPostfix]
     [HarmonyPatch("RealPortraitPath", MethodType.Getter)]
-    private static void Postfix(EpochModel __instance, ref string __result)
+    private static void Real(EpochModel __instance, ref string __result) => UseOwnPortrait(__instance, ref __result);
+
+    private static void UseOwnPortrait(EpochModel __instance, ref string __result)
     {
         if (__instance is GunslingerEpoch) __result = $"timeline/{__instance.Id.ToLowerInvariant()}.png".ImagePath();
     }

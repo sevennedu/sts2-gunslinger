@@ -1,6 +1,6 @@
 {
   "GUNSLINGER-AMMO.title": "กระสุน (ลูกโม่)",
-  "GUNSLINGER-AMMO.description": "กระสุนในปืนลูกโม่ (สูงสุดพื้นฐาน [blue]6[/blue]) การยิงจะใช้ [gold]กระสุน[/gold] จำนวนกระสุนคงอยู่ข้ามเทิร์น",
+  "GUNSLINGER-AMMO.description": "กระสุนในปืนลูกโม่ (สูงสุดพื้นฐาน [blue]6[/blue]) การยิงจะใช้ [gold]กระสุน[/gold] จำนวนกระสุนคงอยู่ข้ามเทิร์น หากว่างเปล่าเมื่อเริ่มเทิร์นของคุณ ให้บรรจุ [blue]2[/blue] นัด",
   "GUNSLINGER-LAST_CHAMBER.title": "กระสุนนัดสุดท้าย",
   "GUNSLINGER-LAST_CHAMBER.description": "ทำงานเมื่อการ์ดใช้กระสุนนัดสุดท้ายจน [gold]กระสุน[/gold] เหลือ [blue]0[/blue]",
   "GUNSLINGER-EMPTY_CYLINDER.title": "ลูกโม่ว่าง",

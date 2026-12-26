@@ -1,6 +1,6 @@
 {
   "GUNSLINGER-AMMO.title": "الذخيرة (الأسطوانة)",
-  "GUNSLINGER-AMMO.description": "الرصاص المحمل في مسدسك (الحد الأقصى الأساسي [blue]6[/blue]). هجمات الإطلاق تستهلك [gold]ذخيرة[/gold]. تبقى الأسطوانة بين الأدوار.",
+  "GUNSLINGER-AMMO.description": "الرصاص المحمل في مسدسك (الحد الأقصى الأساسي [blue]6[/blue]). هجمات الإطلاق تستهلك [gold]ذخيرة[/gold]. تبقى الأسطوانة بين الأدوار. إذا كانت فارغة في بداية دورك، تُلقَّم [blue]2[/blue].",
   "GUNSLINGER-LAST_CHAMBER.title": "الطلقة الأخيرة",
   "GUNSLINGER-LAST_CHAMBER.description": "تتفعّل عندما تستهلك البطاقة آخر رصاصة وتصل [gold]ذخيرة[/gold] مسدسك إلى [blue]0[/blue].",
   "GUNSLINGER-EMPTY_CYLINDER.title": "أسطوانة فارغة",

@@ -1,6 +1,6 @@
 {
   "GUNSLINGER-AMMO.title": "彈藥（左輪彈巢）",
-  "GUNSLINGER-AMMO.description": "左輪手槍中裝填的子彈（預設上限 [blue]6[/blue]）。射擊攻擊會消耗[gold]彈藥[/gold]。彈巢在回合之間保留。",
+  "GUNSLINGER-AMMO.description": "左輪手槍中裝填的子彈（預設上限 [blue]6[/blue]）。射擊攻擊會消耗[gold]彈藥[/gold]。彈巢在回合之間保留。若你的回合開始時彈巢為空，則裝填[blue]2[/blue]發。",
   "GUNSLINGER-LAST_CHAMBER.title": "最後一發",
   "GUNSLINGER-LAST_CHAMBER.description": "當一張牌消耗掉彈巢中最後一顆子彈、使[gold]彈藥[/gold]變為 [blue]0[/blue] 時觸發。",
   "GUNSLINGER-EMPTY_CYLINDER.title": "空彈巢",

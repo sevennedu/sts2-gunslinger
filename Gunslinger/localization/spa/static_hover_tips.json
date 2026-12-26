@@ -1,6 +1,6 @@
 {
   "GUNSLINGER-AMMO.title": "Munición (Tambor)",
-  "GUNSLINGER-AMMO.description": "Balas cargadas en tu revólver (máx. base [blue]6[/blue]). Los disparos gastan [gold]Munición[/gold] junto al costo de Energía. El tambor se conserva entre turnos.",
+  "GUNSLINGER-AMMO.description": "Balas cargadas en tu revólver (máx. base [blue]6[/blue]). Los disparos gastan [gold]Munición[/gold] junto al costo de Energía. El tambor se conserva entre turnos. Si está vacío al inicio de tu turno, carga [blue]2[/blue].",
   "GUNSLINGER-LAST_CHAMBER.title": "Última Bala",
   "GUNSLINGER-LAST_CHAMBER.description": "Se activa cuando una carta gasta la última bala del tambor, dejando tu [gold]Munición[/gold] en [blue]0[/blue].",
   "GUNSLINGER-EMPTY_CYLINDER.title": "Tambor Vacío",

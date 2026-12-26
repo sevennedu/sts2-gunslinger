@@ -1,7 +1,9 @@
 using BaseLib.Abstracts;
+using BaseLib.Patches.Content;
 using Gunslinger.GunslingerCode.Extensions;
 using Godot;
 using MegaCrit.Sts2.Core.Combat;
+using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Entities.Players;
 using MegaCrit.Sts2.Core.Models;
 
@@ -15,6 +17,7 @@ public sealed class AmmoResource() : BasicCustomResource(ResourceId, -1)
 {
     public const string ResourceId = "GUNSLINGER-AMMO";
     public const int DefaultCylinderCapacity = 6;
+    public const int EmptyTurnStartRounds = 2;
 
     public int ExtraCapacity { get; set; }
     public bool LastSpendEmptiedCylinder { get; set; }
@@ -22,6 +25,10 @@ public sealed class AmmoResource() : BasicCustomResource(ResourceId, -1)
     public bool BrassPeacemakerTriggeredThisTurn { get; set; }
     public bool ReloadedThisTurn { get; set; }
     public int ReloadCountThisTurn { get; set; }
+
+    /// <summary>Without its own reason, BaseLib reports missing Ammo as missing Energy.</summary>
+    [CustomEnum] public static UnplayableReason NotEnoughAmmo;
+    public override UnplayableReason UnplayableReason => NotEnoughAmmo;
 
     public override string TexturePath => "charui/ammo_icon.png".ImagePath();
     public override string? IconPath => "charui/text_ammo.png".ImagePath();
@@ -43,7 +50,9 @@ public sealed class AmmoResource() : BasicCustomResource(ResourceId, -1)
 
     public override void StartOfTurnReset(PlayerCombatState playerCombatState, ICombatState combatState)
     {
-        // Cylinder persists across turns; only per-turn combo flags reset.
+        // The cylinder persists across turns, but an empty one gets a few rounds so a hand of shots is never dead.
+        if (Amount == 0 && Owner?.Character is Character.Gunslinger) Amount = EmptyTurnStartRounds;
+
         LastSpendEmptiedCylinder = false;
         EmptiedCylinderThisTurn = false;
         BrassPeacemakerTriggeredThisTurn = false;
