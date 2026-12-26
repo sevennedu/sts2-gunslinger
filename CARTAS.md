@@ -1,4 +1,4 @@
-# O Pistoleiro: todas as cartas, relíquias, poções e poderes (v1.3.0)
+# O Pistoleiro: todas as cartas, relíquias, poções e poderes (v1.3.1)
 
 72 de vida, 99 de Ouro, tambor com 6 balas. Textos tirados do jogo.
 
@@ -29,10 +29,10 @@
 | **Tiro no Joelho** | Incomum | 2 | 3 | Cause 13 de dano.<br>Aplique 2 de Fraqueza e 2 de Vulnerável. | Cause 16 de dano.<br>Aplique 3 de Fraqueza e 3 de Vulnerável. |
 | **Acerto de Contas** | Rara | 3 | 2 | Cause 16 de dano a TODOS os inimigos.<br>Última Bala: Cause +8 de dano e aplique 2 de Vulnerável. | Cause 22 de dano a TODOS os inimigos.<br>Última Bala: Cause +12 de dano e aplique 2 de Vulnerável. |
 | **Fogo do Inferno** (Época 5) | Rara | 3 | 3 | Cause 10 de dano a TODOS os inimigos.<br>Aplique 8 de Pólvora Viva a TODOS os inimigos. | Cause 13 de dano a TODOS os inimigos.<br>Aplique 11 de Pólvora Viva a TODOS os inimigos. |
-| **Canhão de Mão** | Rara | 4 | 5 | Cause 44 de dano. | Cause 54 de dano. |
-| **Descarregar o Tambor** | Rara | 4 | todas | Gasta TODA a Munição restante (X).<br>Cause 7 de dano a inimigos aleatórios X vezes. | Custa 3 de Energia. |
-| **Tempestade de Chumbo** | Rara | 4 | 6 | Cause 8 de dano a TODOS os inimigos 4 vezes. | Cause 10 de dano a TODOS os inimigos 4 vezes. |
-| **Veredito Final** | Rara | 4 | 2 | Cause 24 de dano.<br>Última Bala: Acerta 2 vezes. | Cause 30 de dano.<br>Última Bala: Acerta 2 vezes. |
+| **Canhão de Mão** | Rara | 4 | 5 | Cause 50 de dano. | Cause 62 de dano. |
+| **Descarregar o Tambor** | Rara | 4 | todas | Gasta TODA a Munição restante (X).<br>Cause 8 de dano a inimigos aleatórios X vezes. | Custa 3 de Energia. |
+| **Veredito Final** | Rara | 4 | 2 | Cause 28 de dano.<br>Última Bala: Acerta 2 vezes. | Cause 36 de dano.<br>Última Bala: Acerta 2 vezes. |
+| **Tempestade de Chumbo** | Rara | 5 | 6 | Cause 12 de dano a TODOS os inimigos 4 vezes. | Cause 15 de dano a TODOS os inimigos 4 vezes. |
 | **Gatilho Leve** | Gerada | 0 | 0 | Etérea.<br>Cause 5 de dano.<br>Última Bala: Compre 1 carta.<br>Exaurir. | Etérea.<br>Cause 8 de dano.<br>Última Bala: Compre 1 carta.<br>Exaurir. |
 
 ## Técnicas (32)
@@ -76,15 +76,15 @@
 
 | Carta | Raridade | Energia | Balas | Efeito | Melhorada |
 |---|---|---|---|---|---|
+| **Cano Quente** | Incomum | 1 | 0 | Na primeira vez por turno que uma carta gastar 3 ou mais de Munição, receba 1 de Energia. | Custa 0 de Energia. |
 | **Caçador de Recompensas** | Incomum | 1 | 0 | Início do turno: aplique 1 de Marca de Caça a TODOS os inimigos. | Início do turno: aplique 2 de Marca de Caça a TODOS os inimigos. |
 | **Frenesi de Chumbo** | Incomum | 1 | 0 | Sempre que uma carta gastar 3 ou mais de Munição, compre 1 carta. | Custa 0 de Energia. |
 | **Rastro de Pólvora** (Época 7) | Incomum | 1 | 0 | Sempre que você disparar sua Última Bala, aplique 5 de Pólvora Viva a TODOS os inimigos. | Sempre que você disparar sua Última Bala, aplique 7 de Pólvora Viva a TODOS os inimigos. |
 | **Sangue-Frio** | Incomum | 1 | 0 | Sempre que recarregar Munição ou disparar sua Última Bala, receba 3 de Proteção. | Sempre que recarregar Munição ou disparar sua Última Bala, receba 5 de Proteção. |
 | **Bandoleira Dupla** | Incomum | 2 | 0 | Aumente a Munição máx. em 2 e recarregue 2.<br>Início do turno: recarregue 1 de Munição. Com 7 ou mais, receba 5 de Proteção. | Aumente a Munição máx. em 3 e recarregue 3.<br>Início do turno: recarregue 1 de Munição. Com 7 ou mais, receba 5 de Proteção. |
-| **Cano Quente** | Incomum | 2 | 0 | Na primeira vez por turno que uma carta gastar 3 ou mais de Munição, receba 1 de Energia. | Custa 1 de Energia. |
 | **Metralhadora** | Incomum | 3 | 0 | Fim do turno: cause dano igual à sua Munição a TODOS os inimigos. | Custa 2 de Energia. |
 | **Fogo Concentrado** | Rara | 1 | 0 | Cartas que gastam Munição gastam 1 a mais, e seus Ataques causam 2 de dano adicional. | Cartas que gastam Munição gastam 1 a mais, e seus Ataques causam 3 de dano adicional. |
-| **Corrida do Ouro** | Rara | 3 | 0 | Início do turno: receba 1 de Energia. | Custa 2 de Energia. |
+| **Corrida do Ouro** | Rara | 2 | 0 | Início do turno: receba 1 de Energia. | Custa 1 de Energia. |
 | **Desperado** (Época 7) | Rara | 3 | 0 | Sempre que você disparar sua Última Bala, receba 2 de Força. | Sempre que você disparar sua Última Bala, receba 3 de Força. |
 | **Lenda do Oeste** | Rara | 4 | 0 | Início do turno: recarregue 2 de Munição, adicione 1 Gatilho Leve na Mão e carregue 1 Bala Perfurante e 1 Incendiária. | Custa 3 de Energia. |
 

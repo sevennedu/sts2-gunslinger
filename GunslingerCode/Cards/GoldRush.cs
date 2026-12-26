@@ -6,7 +6,7 @@ using MegaCrit.Sts2.Core.Localization.DynamicVars;
 
 namespace Gunslinger.GunslingerCode.Cards;
 
-public sealed class GoldRush() : GunslingerCard(3, CardType.Power, CardRarity.Rare, TargetType.Self)
+public sealed class GoldRush() : GunslingerCard(2, CardType.Power, CardRarity.Rare, TargetType.Self)
 {
     protected override IEnumerable<DynamicVar> CanonicalVars =>
     [

@@ -8,7 +8,7 @@ using MegaCrit.Sts2.Core.Localization.DynamicVars;
 
 namespace Gunslinger.GunslingerCode.Cards;
 
-public sealed class HotBarrel() : GunslingerCard(2, CardType.Power, CardRarity.Uncommon, TargetType.Self)
+public sealed class HotBarrel() : GunslingerCard(1, CardType.Power, CardRarity.Uncommon, TargetType.Self)
 {
     protected override IEnumerable<DynamicVar> CanonicalVars =>
     [
