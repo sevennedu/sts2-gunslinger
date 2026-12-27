@@ -1,9 +1,9 @@
 {
   "GUNSLINGER-GOLDEN_PEACEMAKER.title": "Pacificatore d'Oro",
-  "GUNSLINGER-GOLDEN_PEACEMAKER.description": "Inizi ogni combattimento col tamburo pieno di [gold]Munizioni[/gold]. La prima volta a ogni turno che spari l'[gold]Ultima Pallottola[/gold], ottieni [blue]2[/blue] Energia e peschi [blue]2[/blue] carte.",
+  "GUNSLINGER-GOLDEN_PEACEMAKER.description": "Inizi il combattimento con [gold]Munizioni[/gold] al massimo. La prima [gold]Ultima Pallottola[/gold] del turno dà [blue]2[/blue] Energia e pesca [blue]2[/blue] carte.",
   "GUNSLINGER-GOLDEN_PEACEMAKER.flavor": "Sei tacche incise sulla canna, e spazio per molte altre.",
   "GUNSLINGER-BRASS_PEACEMAKER.title": "Pacificatore d'Ottone",
-  "GUNSLINGER-BRASS_PEACEMAKER.description": "Inizi ogni combattimento col tamburo pieno di [gold]Munizioni[/gold]. La prima volta a ogni turno che spari l'[gold]Ultima Pallottola[/gold], ottieni [blue]1[/blue] Energia e peschi [blue]1[/blue] carta.",
+  "GUNSLINGER-BRASS_PEACEMAKER.description": "Inizi il combattimento con [gold]Munizioni[/gold] al massimo. La prima [gold]Ultima Pallottola[/gold] del turno dà [blue]1[/blue] Energia e pesca [blue]1[/blue] carta.",
   "GUNSLINGER-BRASS_PEACEMAKER.flavor": "Sei tacche incise sulla canna, e spazio per molte altre.",
   "GUNSLINGER-LUCKY_SPUR.title": "Sperone Fortunato",
   "GUNSLINGER-LUCKY_SPUR.description": "All'inizio del turno, se hai [blue]3[/blue] o meno [gold]Munizioni[/gold], ricarichi [blue]2[/blue] [gold]Munizioni[/gold] e ottieni [blue]{Block}[/blue] di [gold]Blocco[/gold].",

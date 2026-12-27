@@ -1,9 +1,9 @@
 {
   "GUNSLINGER-GOLDEN_PEACEMAKER.title": "Peacemaker Emas",
-  "GUNSLINGER-GOLDEN_PEACEMAKER.description": "Mulai pertarungan dengan [gold]Amunisi[/gold] penuh. Pertama kali tiap giliran kamu menembakkan [gold]Peluru Terakhir[/gold], dapatkan [blue]2[/blue] Energi dan ambil [blue]2[/blue] kartu.",
+  "GUNSLINGER-GOLDEN_PEACEMAKER.description": "Mulai pertarungan dengan [gold]Amunisi[/gold] penuh. [gold]Peluru Terakhir[/gold] pertama tiap giliran memberi [blue]2[/blue] Energi dan mengambil [blue]2[/blue] kartu.",
   "GUNSLINGER-GOLDEN_PEACEMAKER.flavor": "Enam torehan di larasnya—dan masih banyak ruang tersisa.",
   "GUNSLINGER-BRASS_PEACEMAKER.title": "Peacemaker Kuningan",
-  "GUNSLINGER-BRASS_PEACEMAKER.description": "Mulai pertarungan dengan [gold]Amunisi[/gold] penuh. Pertama kali tiap giliran kamu menembakkan [gold]Peluru Terakhir[/gold], dapatkan [blue]1[/blue] Energi dan ambil [blue]1[/blue] kartu.",
+  "GUNSLINGER-BRASS_PEACEMAKER.description": "Mulai pertarungan dengan [gold]Amunisi[/gold] penuh. [gold]Peluru Terakhir[/gold] pertama tiap giliran memberi [blue]1[/blue] Energi dan mengambil [blue]1[/blue] kartu.",
   "GUNSLINGER-BRASS_PEACEMAKER.flavor": "Enam torehan di larasnya—dan masih banyak ruang tersisa.",
   "GUNSLINGER-LUCKY_SPUR.title": "Taji Keberuntungan",
   "GUNSLINGER-LUCKY_SPUR.description": "Awal giliran, jika memiliki [blue]3[/blue] atau kurang [gold]Amunisi[/gold], isi ulang [blue]2[/blue] dan dapatkan [blue]{Block}[/blue] [gold]Blok[/gold].",

@@ -36,7 +36,7 @@ public static class LookButton
             Text = new LocString("settings_ui", "GUNSLINGER-CLASSIC_LOOK.title").GetFormattedText(),
             Icon = ResourceLoader.Load<Texture2D>("classic/character_icon_gunslinger.png".CharacterUiPath()),
             ExpandIcon = true,
-            Size = new Vector2(330, 72)
+            Size = new Vector2(390, 72)
         };
         button.AddThemeFontOverride("font", ____name.GetThemeFont("font"));
         button.AddThemeFontSizeOverride("font_size", 26);

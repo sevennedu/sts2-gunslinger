@@ -1,4 +1,4 @@
-# O Pistoleiro: todas as cartas, relíquias, poções e poderes (v1.6.0)
+# O Pistoleiro: todas as cartas, relíquias, poções e poderes (v1.6.1)
 
 72 de vida, 99 de Ouro, tambor com 6 balas. Textos tirados do jogo.
 
@@ -94,9 +94,9 @@
 
 | Nome | Efeito |
 |---|---|
-| **Pacificador de Latão** | Inicie cada combate com o Tambor cheio de Munição. Na primeira vez a cada turno que você disparar sua Última Bala, receba 1 de Energia e compre 1 carta. |
+| **Pacificador de Latão** | Comece o combate com Munição cheia. A 1ª Última Bala do turno dá 1 de Energia e compra 1 carta. |
 | **Bala de Ouro** | Sempre que você disparar sua Última Bala, cause 5 de dano a TODOS os inimigos. |
-| **Pacificador de Ouro** | Inicie cada combate com o Tambor cheio de Munição. Na primeira vez a cada turno que você disparar sua Última Bala, receba 2 de Energia e compre 2 cartas. |
+| **Pacificador de Ouro** | Comece o combate com Munição cheia. A 1ª Última Bala do turno dá 2 de Energia e compra 2 cartas. |
 | **Coldre de Couro** | No início de cada combate, adicione 1 Gatilho Leve na sua Mão. |
 | **Espora da Sorte** | No início do seu turno, se tiver 3 ou menos de Munição, recarregue 2 de Munição e receba 4 de Proteção. |
 | **Tambor de Obsidiana** | Aumenta a capacidade máxima de Munição em 2. Inicie cada combate com 2 Balas Perfurantes. |

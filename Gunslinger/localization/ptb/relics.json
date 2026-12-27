@@ -1,9 +1,9 @@
 {
   "GUNSLINGER-GOLDEN_PEACEMAKER.title": "Pacificador de Ouro",
-  "GUNSLINGER-GOLDEN_PEACEMAKER.description": "Inicie cada combate com o Tambor cheio de [gold]Munição[/gold]. Na primeira vez a cada turno que você disparar sua [gold]Última Bala[/gold], receba [blue]2[/blue] de Energia e compre [blue]2[/blue] cartas.",
+  "GUNSLINGER-GOLDEN_PEACEMAKER.description": "Comece o combate com [gold]Munição[/gold] cheia. A 1ª [gold]Última Bala[/gold] do turno dá [blue]2[/blue] de Energia e compra [blue]2[/blue] cartas.",
   "GUNSLINGER-GOLDEN_PEACEMAKER.flavor": "Seis marcas entalhadas no cano — e espaço de sobra para muitas mais.",
   "GUNSLINGER-BRASS_PEACEMAKER.title": "Pacificador de Latão",
-  "GUNSLINGER-BRASS_PEACEMAKER.description": "Inicie cada combate com o Tambor cheio de [gold]Munição[/gold]. Na primeira vez a cada turno que você disparar sua [gold]Última Bala[/gold], receba [blue]1[/blue] de Energia e compre [blue]1[/blue] carta.",
+  "GUNSLINGER-BRASS_PEACEMAKER.description": "Comece o combate com [gold]Munição[/gold] cheia. A 1ª [gold]Última Bala[/gold] do turno dá [blue]1[/blue] de Energia e compra [blue]1[/blue] carta.",
   "GUNSLINGER-BRASS_PEACEMAKER.flavor": "Seis marcas entalhadas no cano — e espaço de sobra para muitas mais.",
   "GUNSLINGER-LUCKY_SPUR.title": "Espora da Sorte",
   "GUNSLINGER-LUCKY_SPUR.description": "No início do seu turno, se tiver [blue]3[/blue] ou menos de [gold]Munição[/gold], recarregue [blue]2[/blue] de [gold]Munição[/gold] e receba [blue]{Block}[/blue] de [gold]Proteção[/gold].",

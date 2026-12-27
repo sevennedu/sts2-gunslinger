@@ -1,9 +1,9 @@
 {
   "GUNSLINGER-GOLDEN_PEACEMAKER.title": "Pacificateur en Or",
-  "GUNSLINGER-GOLDEN_PEACEMAKER.description": "Commencez chaque combat avec le barillet plein de [gold]Munitions[/gold]. La première fois par tour où vous tirez votre [gold]Dernière Balle[/gold], gagnez [blue]2[/blue] d'Énergie et piochez [blue]2[/blue] cartes.",
+  "GUNSLINGER-GOLDEN_PEACEMAKER.description": "Commencez le combat avec vos [gold]Munitions[/gold] au maximum. La 1re [gold]Dernière Balle[/gold] du tour donne [blue]2[/blue] Énergie et pioche [blue]2[/blue] cartes.",
   "GUNSLINGER-GOLDEN_PEACEMAKER.flavor": "Six encoches gravées sur le canon, et de la place pour bien d'autres.",
   "GUNSLINGER-BRASS_PEACEMAKER.title": "Pacificateur en Laiton",
-  "GUNSLINGER-BRASS_PEACEMAKER.description": "Commencez chaque combat avec le barillet plein de [gold]Munitions[/gold]. La première fois par tour où vous tirez votre [gold]Dernière Balle[/gold], gagnez [blue]1[/blue] d'Énergie et piochez [blue]1[/blue] carte.",
+  "GUNSLINGER-BRASS_PEACEMAKER.description": "Commencez le combat avec vos [gold]Munitions[/gold] au maximum. La 1re [gold]Dernière Balle[/gold] du tour donne [blue]1[/blue] Énergie et pioche [blue]1[/blue] carte.",
   "GUNSLINGER-BRASS_PEACEMAKER.flavor": "Six encoches gravées sur le canon, et de la place pour bien d'autres.",
   "GUNSLINGER-LUCKY_SPUR.title": "Éperon Porte-Bonheur",
   "GUNSLINGER-LUCKY_SPUR.description": "Au début de votre tour, si vous avez [blue]3[/blue] [gold]Munitions[/gold] ou moins, rechargez [blue]2[/blue] [gold]Munitions[/gold] et gagnez [blue]{Block}[/blue] d'[gold]Armure[/gold].",

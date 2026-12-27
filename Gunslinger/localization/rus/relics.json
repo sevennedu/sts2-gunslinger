@@ -1,9 +1,9 @@
 {
   "GUNSLINGER-GOLDEN_PEACEMAKER.title": "Золотой Миротворец",
-  "GUNSLINGER-GOLDEN_PEACEMAKER.description": "В начале боя барабан полон [gold]Патронов[/gold]. В первый раз за ход, когда срабатывает [gold]Последний патрон[/gold], вы получаете [blue]2[/blue] энергии и берете [blue]2[/blue] карты.",
+  "GUNSLINGER-GOLDEN_PEACEMAKER.description": "В начале боя барабан полон [gold]Патронов[/gold]. Первый [gold]Последний патрон[/gold] за ход даёт [blue]2[/blue] энергии и [blue]2[/blue] карты.",
   "GUNSLINGER-GOLDEN_PEACEMAKER.flavor": "Шесть зарубок на стволе — и место еще для десятка.",
   "GUNSLINGER-BRASS_PEACEMAKER.title": "Латунный Миротворец",
-  "GUNSLINGER-BRASS_PEACEMAKER.description": "В начале боя барабан полон [gold]Патронов[/gold]. В первый раз за ход, когда срабатывает [gold]Последний патрон[/gold], вы получаете [blue]1[/blue] энергии и берете [blue]1[/blue] карту.",
+  "GUNSLINGER-BRASS_PEACEMAKER.description": "В начале боя барабан полон [gold]Патронов[/gold]. Первый [gold]Последний патрон[/gold] за ход даёт [blue]1[/blue] энергии и [blue]1[/blue] карту.",
   "GUNSLINGER-BRASS_PEACEMAKER.flavor": "Шесть зарубок на стволе — и место еще для десятка.",
   "GUNSLINGER-LUCKY_SPUR.title": "Счастливая шпора",
   "GUNSLINGER-LUCKY_SPUR.description": "В начале хода, если у вас [blue]3[/blue] или меньше [gold]Патронов[/gold], перезаряжает [blue]2[/blue] [gold]Патрона[/gold] и дает [blue]{Block}[/blue] [gold]защиты[/gold].",
