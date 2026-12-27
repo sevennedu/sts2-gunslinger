@@ -3,7 +3,7 @@
   "name": "O Pistoleiro (The Gunslinger)",
   "author": "Eduardo",
   "description": "Adiciona O Pistoleiro ao Slay the Spire 2 — um caçador implacável com mecânica de Tambor de 6 Câmaras (Munição), Última Bala, Recarga Rápida, Munições Especiais (Perfurante, Incendiária, Venenosa, de Gelo e de Raio), Pólvora Viva e Marca de Caça. Inclui 72 cartas, 20 poderes, 8 relíquias, 3 poções, trilha de Épocas com desbloqueios, animações próprias e tradução em 17 idiomas.",
-  "version": "v1.6.1",
+  "version": "v1.6.2",
   "min_game_version": "0.115.0",
   "has_pck": true,
   "has_dll": true,
