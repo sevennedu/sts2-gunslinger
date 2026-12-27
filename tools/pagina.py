@@ -18,6 +18,7 @@ from PIL import Image
 ROOT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 os.chdir(ROOT)
 sys.path.insert(0, "tools/art")
+import charselect
 import props as P
 import svg
 from cards import AIM, MUZZLE, READY, R, burst, desert, g, ground, hero, sparks
@@ -76,7 +77,7 @@ def pictures():
     }
     for name, im in zip(jobs, svg.render(list(jobs.values()))):
         im.save(f"{OUT}/{name}.png")
-    Image.open("Gunslinger/images/charselect/backdrop.jpg").crop((250, 70, 2250, 1195)).resize((1280, 720), Image.Resampling.LANCZOS).save(f"{OUT}/cover.png")
+    charselect.background().crop((250, 70, 2250, 1195)).resize((1280, 720), Image.Resampling.LANCZOS).save(f"{OUT}/cover.png")
 
 
 def panels(lang):

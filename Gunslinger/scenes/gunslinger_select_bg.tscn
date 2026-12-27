@@ -1,26 +1,73 @@
-[gd_scene load_steps=7 format=3]
+[gd_scene load_steps=15 format=3]
 
-[ext_resource type="Texture2D" path="res://Gunslinger/images/charselect/backdrop.jpg" id="1_art"]
+[ext_resource type="Texture2D" path="res://Gunslinger/images/charselect/backdrop.jpg" id="backdrop"]
+[ext_resource type="Texture2D" path="res://Gunslinger/images/charselect/scarf.png" id="scarf"]
+[ext_resource type="Texture2D" path="res://Gunslinger/images/charselect/cape.png" id="cape"]
+[ext_resource type="Texture2D" path="res://Gunslinger/images/charselect/arm.png" id="arm"]
+[ext_resource type="Texture2D" path="res://Gunslinger/images/charselect/body.png" id="body"]
+[ext_resource type="Texture2D" path="res://Gunslinger/images/charselect/hat.png" id="hat"]
 [ext_resource type="Texture2D" path="res://Gunslinger/images/classic/charselect/glow.png" id="2_glow"]
 
-[sub_resource type="Shader" id="sway"]
+[sub_resource type="Shader" id="living"]
 code = "shader_type canvas_item;
-vec2 move(vec2 p, vec2 at, vec2 size, vec2 by, float speed, float wave) {
-	vec2 d = (p - at) / size;
-	return by * sin(TIME * speed + at.x + wave * d.x * 4.0) * (1.0 - smoothstep(0.35, 1.0, length(d)));
+// every piece breathes with the body; on top of it the hat and the arm turn around a pivot and the cloth waves from its root
+uniform vec2 at; // left and top of the piece in the painting
+uniform vec2 pivot;
+uniform float turn = 0.0;
+uniform float speed = 1.0;
+uniform float phase = 0.0;
+uniform float root = 0.0; // x in the painting where the cloth starts to move
+uniform float ripple = 0.0;
+uniform float wind = 1.0;
+void vertex() {
+	vec2 p = VERTEX + at - pivot;
+	float a = turn * (sin(TIME * speed + phase) + 0.35 * sin(TIME * speed * 2.3));
+	p = mat2(vec2(cos(a), sin(a)), vec2(-sin(a), cos(a))) * p + pivot;
+	float high = (1250.0 - p.y) / 850.0;
+	p += high * vec2(5.0 * sin(TIME * 0.7), 6.0 * sin(TIME * 1.4));
+	VERTEX = p - at;
 }
 void fragment() {
-	vec2 p = UV / TEXTURE_PIXEL_SIZE + vec2(-340.0, -90.0);
-	vec2 uv = vec2(0.0);
-	uv += move(p, vec2(1330.0, 640.0), vec2(620.0, 640.0), vec2(0.0, 5.0), 1.2566, 0.0);
-	uv += move(p, vec2(1330.0, 250.0), vec2(420.0, 270.0), vec2(3.0, 2.0), 1.2566, 0.0);
-	uv += move(p, vec2(560.0, 420.0), vec2(460.0, 210.0), vec2(5.0, 13.0), 1.8480, 1.0);
-	uv += move(p, vec2(480.0, 860.0), vec2(420.0, 190.0), vec2(4.0, 10.0), 1.5325, 1.0);
-	COLOR = texture(TEXTURE, UV + uv * TEXTURE_PIXEL_SIZE);
+	vec2 uv = UV;
+	float k = max(0.0, (root - at.x) * TEXTURE_PIXEL_SIZE.x - uv.x) / max((root - at.x) * TEXTURE_PIXEL_SIZE.x, 0.001);
+	float wave = sin(TIME * wind + k * 4.5) + 0.35 * sin(TIME * wind * 1.9 + k * 9.0);
+	uv.y -= k * k * ripple * wave * TEXTURE_PIXEL_SIZE.y;
+	COLOR = texture(TEXTURE, uv);
 }"
 
-[sub_resource type="ShaderMaterial" id="living"]
-shader = SubResource("sway")
+[sub_resource type="ShaderMaterial" id="m_scarf"]
+shader = SubResource("living")
+shader_parameter/at = Vector2(571, 316)
+shader_parameter/root = 1300.0
+shader_parameter/ripple = 34.0
+shader_parameter/wind = 2.1
+
+[sub_resource type="ShaderMaterial" id="m_cape"]
+shader = SubResource("living")
+shader_parameter/at = Vector2(523, 716)
+shader_parameter/root = 1000.0
+shader_parameter/ripple = 26.0
+shader_parameter/wind = 1.6
+
+[sub_resource type="ShaderMaterial" id="m_arm"]
+shader = SubResource("living")
+shader_parameter/at = Vector2(1776, 116)
+shader_parameter/pivot = Vector2(1840, 1030)
+shader_parameter/turn = 0.02
+shader_parameter/speed = 0.9
+shader_parameter/phase = 1.0
+
+[sub_resource type="ShaderMaterial" id="m_body"]
+shader = SubResource("living")
+shader_parameter/at = Vector2(893, 298)
+
+[sub_resource type="ShaderMaterial" id="m_hat"]
+shader = SubResource("living")
+shader_parameter/at = Vector2(1307, 134)
+shader_parameter/pivot = Vector2(1640, 400)
+shader_parameter/turn = 0.026
+shader_parameter/speed = 1.25
+shader_parameter/phase = 0.4
 
 [sub_resource type="CanvasItemMaterial" id="add"]
 blend_mode = 1
@@ -45,11 +92,39 @@ grow_vertical = 2
 mouse_filter = 2
 
 [node name="Painting" type="Sprite2D" parent="."]
-material = SubResource("living")
 position = Vector2(-340, -90)
-texture = ExtResource("1_art")
+texture = ExtResource("backdrop")
 centered = false
 
+[node name="Scarf" type="Sprite2D" parent="Painting"]
+material = SubResource("m_scarf")
+position = Vector2(571, 316)
+texture = ExtResource("scarf")
+centered = false
+
+[node name="Cape" type="Sprite2D" parent="Painting"]
+material = SubResource("m_cape")
+position = Vector2(523, 716)
+texture = ExtResource("cape")
+centered = false
+
+[node name="Arm" type="Sprite2D" parent="Painting"]
+material = SubResource("m_arm")
+position = Vector2(1776, 116)
+texture = ExtResource("arm")
+centered = false
+
+[node name="Body" type="Sprite2D" parent="Painting"]
+material = SubResource("m_body")
+position = Vector2(893, 298)
+texture = ExtResource("body")
+centered = false
+
+[node name="Hat" type="Sprite2D" parent="Painting"]
+material = SubResource("m_hat")
+position = Vector2(1307, 134)
+texture = ExtResource("hat")
+centered = false
 [node name="Embers" type="CPUParticles2D" parent="."]
 position = Vector2(900, 620)
 material = SubResource("add")
