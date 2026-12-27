@@ -1,9 +1,12 @@
 {
+  "GUNSLINGER-GOLDEN_PEACEMAKER.title": "Goldener Peacemaker",
+  "GUNSLINGER-GOLDEN_PEACEMAKER.description": "Beginne jeden Kampf mit voller [gold]Munition[/gold]. Wenn du zum ersten Mal pro Zug deine [gold]Letzte Kugel[/gold] abfeuerst, erhalte [blue]2[/blue] Energie und ziehe [blue]2[/blue] Karten.",
+  "GUNSLINGER-GOLDEN_PEACEMAKER.flavor": "Sechs Kerben im Lauf – und Platz für viele mehr.",
   "GUNSLINGER-BRASS_PEACEMAKER.title": "Messing-Peacemaker",
   "GUNSLINGER-BRASS_PEACEMAKER.description": "Beginne jeden Kampf mit voller [gold]Munition[/gold]. Wenn du zum ersten Mal pro Zug deine [gold]Letzte Kugel[/gold] abfeuerst, erhalte [blue]1[/blue] Energie und ziehe [blue]1[/blue] Karte.",
   "GUNSLINGER-BRASS_PEACEMAKER.flavor": "Sechs Kerben im Lauf – und Platz für viele mehr.",
   "GUNSLINGER-LUCKY_SPUR.title": "Glückssporn",
-  "GUNSLINGER-LUCKY_SPUR.description": "Zu Beginn deines Zuges, falls du [blue]2[/blue] oder weniger [gold]Munition[/gold] hast: Lade [blue]2[/blue] [gold]Munition[/gold] nach und erhalte [blue]{Block}[/blue] [gold]Block[/gold].",
+  "GUNSLINGER-LUCKY_SPUR.description": "Zu Beginn deines Zuges, falls du [blue]3[/blue] oder weniger [gold]Munition[/gold] hast: Lade [blue]2[/blue] [gold]Munition[/gold] nach und erhalte [blue]{Block}[/blue] [gold]Block[/gold].",
   "GUNSLINGER-LUCKY_SPUR.flavor": "Klingelt laut genug, um Narren von der Straße zu warnen.",
   "GUNSLINGER-OBSIDIAN_CYLINDER.title": "Obsidiantrommel",
   "GUNSLINGER-OBSIDIAN_CYLINDER.description": "Erhöht die maximale [gold]Munition[/gold] um [blue]2[/blue]. Beginne jeden Kampf mit [blue]2[/blue] [gold]Panzerbrechender Munition[/gold].",

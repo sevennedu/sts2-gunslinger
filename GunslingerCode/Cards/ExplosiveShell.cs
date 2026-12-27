@@ -14,7 +14,7 @@ public sealed class ExplosiveShell() : GunslingerCard(2, CardType.Attack, CardRa
     protected override IEnumerable<DynamicVar> CanonicalVars =>
     [
         new DamageVar(12m, ValueProp.Move),
-        new PowerVar<PowderBurnPower>(4m)
+        new PowerVar<PowderBurnPower>(7m)
     ];
 
     protected override IEnumerable<IHoverTip> ExtraHoverTips =>

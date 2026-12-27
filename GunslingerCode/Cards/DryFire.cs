@@ -8,13 +8,13 @@ using MegaCrit.Sts2.Core.ValueProps;
 
 namespace Gunslinger.GunslingerCode.Cards;
 
-public sealed class DryFire() : GunslingerCard(0, CardType.Skill, CardRarity.Common, TargetType.Self)
+public sealed class DryFire() : GunslingerCard(1, CardType.Skill, CardRarity.Common, TargetType.Self)
 {
     protected override bool GlowOnEmptyCylinder => true;
 
     protected override IEnumerable<DynamicVar> CanonicalVars =>
     [
-        new BlockVar(4m, ValueProp.Move),
+        new BlockVar(8m, ValueProp.Move),
         new CardsVar(2)
     ];
 

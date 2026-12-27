@@ -11,7 +11,7 @@ public sealed class PowderKeg() : GunslingerCard(1, CardType.Skill, CardRarity.C
 {
     protected override IEnumerable<DynamicVar> CanonicalVars =>
     [
-        new PowerVar<PowderBurnPower>(5m)
+        new PowerVar<PowderBurnPower>(8m)
     ];
 
     protected override IEnumerable<IHoverTip> ExtraHoverTips =>

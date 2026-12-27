@@ -46,6 +46,17 @@ public abstract class GunslingerCard : CustomCardModel
     /// </summary>
     protected virtual bool GlowOnEmptyCylinder => false;
 
+    // The mark stays on the card from its last play; a free play or a Replay spends no round, so it must not count again.
+    public override Task BeforeCardPlayed(CardPlay cardPlay)
+    {
+        if (cardPlay.Card == this && (cardPlay.IsAutoPlay || cardPlay.PlayIndex > 0 || !ChamberManager.CostsAmmo(this)))
+        {
+            ChamberManager.SetCardFiredLastChamber(this, false);
+            ChamberManager.SetAmmoSpentOn(this, 0);
+        }
+        return Task.CompletedTask;
+    }
+
     protected bool WasLastChamber => ChamberManager.DidCardFireLastChamber(this);
 
     protected bool IsCylinderEmpty => Owner != null && ChamberManager.IsEmpty(Owner);

@@ -284,5 +284,14 @@ CARDS = {
 }
 
 
+# Ancient cards show a tall picture whose lower half sits behind the text.
+ANCIENT = {
+    "legendary_draw": lambda: burst("#4a1004", "#c8501a", "#ffd84a", 500, 260, 26, seed=71) + fly(612, 92, -52, .95, length=210) + gun(395, 440, -52, 1.45, fire=False, light="#fffbe0", metal=(*P.GOLD, "#5a3210")) + sparks(71, 540, 230, 300, 30, (YEL, "#fffbe0", "#ff9a2e")),
+    "seventh_bullet": lambda: burst("#140a2e", "#3a1a6a", "#8a4ae0", 500, 230, 24, seed=77) + "".join(obj(P.bullet(w=5, body=P.GOLD, tip=P.GOLD), 500 + math.sin(math.radians(a)) * 205, 300 - math.cos(math.radians(a)) * 215, a, .62, light="#fffbe0", shade=6) for a in (-100, -62, -28, 28, 62, 100)) + g(P.flash(R(77), ("#8a2ae0", "#e07aff", "#fff0ff")), 500, 245, s=1.15) + obj(P.bullet(w=5, body=("#d8b0ff", "#7a3ac8", "#fff6ff"), tip=("#ff5a8a", "#a01a4a", "#ffd0e0")), 500, 245, 0, 1.75, light="#ffffff", shade=10) + sparks(77, 500, 250, 330, 30, (PINK, "#ffffff", "#c08aff")),
+}
+
+
 def card(name):
+    if name in ANCIENT:
+        return 606, 852, "230 0 540 760", ANCIENT[name]()
     return W, H, f"0 0 {W} {H}", CARDS[name]()

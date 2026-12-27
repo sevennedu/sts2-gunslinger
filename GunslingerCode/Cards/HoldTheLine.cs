@@ -16,7 +16,7 @@ public sealed class HoldTheLine() : GunslingerCard(1, CardType.Skill, CardRarity
 
     protected override IEnumerable<DynamicVar> CanonicalVars =>
     [
-        new BlockVar(8m, ValueProp.Move),
+        new BlockVar(10m, ValueProp.Move),
         new CardsVar(1)
     ];
 

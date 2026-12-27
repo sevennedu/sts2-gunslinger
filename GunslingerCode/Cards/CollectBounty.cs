@@ -16,7 +16,7 @@ public sealed class CollectBounty() : GunslingerCard(1, CardType.Attack, CardRar
 
     protected override IEnumerable<DynamicVar> CanonicalVars =>
     [
-        new DamageVar(13m, ValueProp.Move),
+        new DamageVar(16m, ValueProp.Move),
         new DynamicVar("Gold", 12m)
     ];
 

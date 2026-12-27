@@ -1,9 +1,12 @@
 {
+  "GUNSLINGER-GOLDEN_PEACEMAKER.title": "พีซเมคเกอร์ทองคำ",
+  "GUNSLINGER-GOLDEN_PEACEMAKER.description": "เริ่มการต่อสู้ด้วย [gold]กระสุน[/gold] เต็มลูกโม่ ครั้งแรกในแต่ละเทิร์นที่ยิง [gold]กระสุนนัดสุดท้าย[/gold] ได้รับพลังงาน [blue]2[/blue] และจั่วการ์ด [blue]2[/blue] ใบ",
+  "GUNSLINGER-GOLDEN_PEACEMAKER.flavor": "รอยบากหกรอยบนลำกล้อง และยังเหลือที่อีกมาก",
   "GUNSLINGER-BRASS_PEACEMAKER.title": "พีซเมคเกอร์ทองเหลือง",
   "GUNSLINGER-BRASS_PEACEMAKER.description": "เริ่มการต่อสู้ด้วย [gold]กระสุน[/gold] เต็มลูกโม่ ครั้งแรกในแต่ละเทิร์นที่ยิง [gold]กระสุนนัดสุดท้าย[/gold] ได้รับพลังงาน [blue]1[/blue] และจั่วการ์ด [blue]1[/blue] ใบ",
   "GUNSLINGER-BRASS_PEACEMAKER.flavor": "รอยบากหกรอยบนลำกล้อง และยังเหลือที่อีกมาก",
   "GUNSLINGER-LUCKY_SPUR.title": "เดือยรองเท้านำโชค",
-  "GUNSLINGER-LUCKY_SPUR.description": "เริ่มเทิร์น หากมี [gold]กระสุน[/gold] ไม่เกิน [blue]2[/blue] รีโหลด [blue]2[/blue] นัดและได้รับ [blue]{Block}[/blue] [gold]บล็อก[/gold]",
+  "GUNSLINGER-LUCKY_SPUR.description": "เริ่มเทิร์น หากมี [gold]กระสุน[/gold] ไม่เกิน [blue]3[/blue] รีโหลด [blue]2[/blue] นัดและได้รับ [blue]{Block}[/blue] [gold]บล็อก[/gold]",
   "GUNSLINGER-LUCKY_SPUR.flavor": "เสียงกรุ๊งกริ๊งดังพอจะเตือนคนโง่ให้หลีกทาง",
   "GUNSLINGER-OBSIDIAN_CYLINDER.title": "ลูกโม่ออบซิเดียน",
   "GUNSLINGER-OBSIDIAN_CYLINDER.description": "เพิ่มความจุ [gold]กระสุน[/gold] สูงสุด [blue]2[/blue] เริ่มการต่อสู้ด้วย [gold]กระสุนเจาะเกราะ[/gold] [blue]2[/blue]",

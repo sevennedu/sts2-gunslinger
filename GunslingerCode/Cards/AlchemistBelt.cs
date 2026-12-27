@@ -1,6 +1,5 @@
 using Gunslinger.GunslingerCode.Mechanics;
 using Gunslinger.GunslingerCode.Powers;
-using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.HoverTips;
@@ -31,12 +30,7 @@ public sealed class AlchemistBelt() : GunslingerCard(1, CardType.Skill, CardRari
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
         await ChamberManager.ReloadAsync(choiceContext, Owner, DynamicVars["AmmoGain"].IntValue, cardPlay);
-        decimal rounds = DynamicVars["Rounds"].BaseValue;
-        await PowerCmd.Apply<PiercingAmmoPower>(choiceContext, Owner.Creature, rounds, Owner.Creature, this);
-        await PowerCmd.Apply<IncendiaryAmmoPower>(choiceContext, Owner.Creature, rounds, Owner.Creature, this);
-        await PowerCmd.Apply<VenomAmmoPower>(choiceContext, Owner.Creature, rounds, Owner.Creature, this);
-        await PowerCmd.Apply<CryoAmmoPower>(choiceContext, Owner.Creature, rounds, Owner.Creature, this);
-        await PowerCmd.Apply<StormAmmoPower>(choiceContext, Owner.Creature, rounds, Owner.Creature, this);
+        await ChamberManager.LoadEachSpecialRoundAsync(choiceContext, Owner, DynamicVars["Rounds"].BaseValue, this);
     }
 
     protected override void OnUpgrade()

@@ -1,3 +1,5 @@
+using BaseLib.Abstracts;
+using MegaCrit.Sts2.Core.Models;
 using Gunslinger.GunslingerCode.Mechanics;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
@@ -9,8 +11,10 @@ using MegaCrit.Sts2.Core.ValueProps;
 
 namespace Gunslinger.GunslingerCode.Cards;
 
-public sealed class FanShot() : GunslingerCard(0, CardType.Attack, CardRarity.Basic, TargetType.AnyEnemy, ammoCost: 1)
+public sealed class FanShot() : GunslingerCard(0, CardType.Attack, CardRarity.Basic, TargetType.AnyEnemy, ammoCost: 1), ITranscendenceCard
 {
+    public CardModel GetTranscendenceTransformedCard() => ModelDb.Card<LegendaryDraw>();
+
     protected override bool GlowOnLastChamber => true;
 
     protected override IEnumerable<DynamicVar> CanonicalVars =>

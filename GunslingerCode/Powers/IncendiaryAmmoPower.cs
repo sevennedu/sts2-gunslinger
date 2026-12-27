@@ -4,7 +4,7 @@ namespace Gunslinger.GunslingerCode.Powers;
 
 public sealed class IncendiaryAmmoPower : GunslingerPower
 {
-    public const decimal PowderBurnPerShot = 4m;
+    public const decimal PowderBurnPerShot = 6m;
 
     public override PowerType Type => PowerType.Buff;
     public override PowerStackType StackType => PowerStackType.Counter;

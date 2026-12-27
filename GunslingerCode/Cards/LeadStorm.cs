@@ -11,7 +11,7 @@ public sealed class LeadStorm() : GunslingerCard(5, CardType.Attack, CardRarity.
 {
     protected override IEnumerable<DynamicVar> CanonicalVars =>
     [
-        new DamageVar(12m, ValueProp.Move),
+        new DamageVar(15m, ValueProp.Move),
         new HitCountVar(4)
     ];
 
@@ -27,6 +27,6 @@ public sealed class LeadStorm() : GunslingerCard(5, CardType.Attack, CardRarity.
 
     protected override void OnUpgrade()
     {
-        DynamicVars.Damage.UpgradeValueBy(3m);
+        DynamicVars.Damage.UpgradeValueBy(4m);
     }
 }

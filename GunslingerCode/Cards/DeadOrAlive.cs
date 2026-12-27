@@ -11,8 +11,8 @@ public sealed class DeadOrAlive() : GunslingerCard(1, CardType.Skill, CardRarity
 {
     protected override IEnumerable<DynamicVar> CanonicalVars =>
     [
-        new PowerVar<BountyMarkPower>(4m),
-        new PowerVar<PowderBurnPower>(5m)
+        new PowerVar<BountyMarkPower>(5m),
+        new PowerVar<PowderBurnPower>(9m)
     ];
 
     protected override IEnumerable<IHoverTip> ExtraHoverTips =>

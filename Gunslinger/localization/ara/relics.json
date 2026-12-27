@@ -1,9 +1,12 @@
 {
+  "GUNSLINGER-GOLDEN_PEACEMAKER.title": "صانع السلام الذهبي",
+  "GUNSLINGER-GOLDEN_PEACEMAKER.description": "ابدأ كل قتال بأسطوانة ممتلئة من [gold]ذخيرة[/gold]. في أول مرة كل دور تطلق فيها [gold]الطلقة الأخيرة[/gold]، اكسب [blue]2[/blue] طاقة واسحب [blue]2[/blue] بطاقة.",
+  "GUNSLINGER-GOLDEN_PEACEMAKER.flavor": "ست علامات محفورة على السبطانة، ومتسع للمزيد.",
   "GUNSLINGER-BRASS_PEACEMAKER.title": "صانع السلام النحاسي",
   "GUNSLINGER-BRASS_PEACEMAKER.description": "ابدأ كل قتال بأسطوانة ممتلئة من [gold]ذخيرة[/gold]. في أول مرة كل دور تطلق فيها [gold]الطلقة الأخيرة[/gold]، اكسب [blue]1[/blue] طاقة واسحب بطاقة [blue]1[/blue].",
   "GUNSLINGER-BRASS_PEACEMAKER.flavor": "ست علامات محفورة على السبطانة، ومتسع للمزيد.",
   "GUNSLINGER-LUCKY_SPUR.title": "مهماز الحظ",
-  "GUNSLINGER-LUCKY_SPUR.description": "في بداية دورك، إذا كان لديك [blue]2[/blue] أو أقل من [gold]ذخيرة[/gold]، أعد تعبئة [blue]2[/blue] واكسب [blue]{Block}[/blue] درعًا.",
+  "GUNSLINGER-LUCKY_SPUR.description": "في بداية دورك، إذا كان لديك [blue]3[/blue] أو أقل من [gold]ذخيرة[/gold]، أعد تعبئة [blue]2[/blue] واكسب [blue]{Block}[/blue] درعًا.",
   "GUNSLINGER-LUCKY_SPUR.flavor": "يرن بصوت يكفي لتحذير الحمقى.",
   "GUNSLINGER-OBSIDIAN_CYLINDER.title": "أسطوانة السبج",
   "GUNSLINGER-OBSIDIAN_CYLINDER.description": "تزيد سعة [gold]ذخيرة[/gold] القصوى بمقدار [blue]2[/blue]. ابدأ القتال مع [blue]2[/blue] [gold]طلقات خارقة[/gold].",

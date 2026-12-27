@@ -36,9 +36,9 @@ HERO = {
 BEST = ("fan_the_hammer", "high_noon", "deadeye_mark", "quick_reload", "gunslinger_form")
 ROUNDS = {
     "en": ("Five special rounds", "Load them, and your next shots carry the effect. They stack: one bullet can poison, burn and freeze.",
-           [("Piercing", "5 more damage and Vulnerable"), ("Incendiary", "4 Powder Burn, which can explode for double damage"), ("Venom", "4 Poison"), ("Cryo", "1 Weak"), ("Storm", "Lightning deals 4 damage to ALL enemies")]),
+           [("Piercing", "5 more damage and Vulnerable"), ("Incendiary", "6 Powder Burn, which can explode for double damage"), ("Venom", "4 Poison"), ("Cryo", "1 Weak"), ("Storm", "Lightning deals 6 damage to ALL enemies")]),
     "pt": ("Cinco munições especiais", "Carregue, e seus próximos tiros levam o efeito. Elas se somam: a mesma bala pode envenenar, queimar e congelar.",
-           [("Perfurante", "5 de dano a mais e Vulnerável"), ("Incendiária", "4 de Pólvora Viva, que explode com o dobro do dano"), ("Venenosa", "4 de Veneno"), ("De gelo", "1 de Fraqueza"), ("De raio", "O raio causa 4 de dano a TODOS os inimigos")]),
+           [("Perfurante", "5 de dano a mais e Vulnerável"), ("Incendiária", "6 de Pólvora Viva, que explode com o dobro do dano"), ("Venenosa", "4 de Veneno"), ("De gelo", "1 de Fraqueza"), ("De raio", "O raio causa 6 de dano a TODOS os inimigos")]),
 }
 ROUND_ICONS = ("piercing", "incendiary", "venom", "cryo", "storm")
 BIG = {

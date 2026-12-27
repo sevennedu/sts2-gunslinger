@@ -12,7 +12,7 @@ public sealed class LightTheFuse() : GunslingerCard(1, CardType.Skill, CardRarit
 {
     protected override IEnumerable<DynamicVar> CanonicalVars =>
     [
-        new PowerVar<PowderBurnPower>(4m)
+        new PowerVar<PowderBurnPower>(8m)
     ];
 
     protected override IEnumerable<IHoverTip> ExtraHoverTips =>

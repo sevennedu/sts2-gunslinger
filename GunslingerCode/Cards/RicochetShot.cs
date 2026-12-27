@@ -21,16 +21,15 @@ public sealed class RicochetShot() : GunslingerCard(1, CardType.Attack, CardRari
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
         bool lastChamber = WasLastChamber;
-        var targetsBefore = CombatState?.HittableEnemies.ToList() ?? [];
 
-        await DamageCmd.Attack(DynamicVars.Damage.BaseValue)
+        var attack = await DamageCmd.Attack(DynamicVars.Damage.BaseValue)
             .WithHitCount(DynamicVars.HitCount.IntValue)
             .FromCard(this, cardPlay)
             .TargetingRandomOpponents(CombatState!)
             .WithHitFx("vfx/vfx_attack_lightning", null, "dagger_throw.mp3")
             .Execute(choiceContext);
 
-        await ChamberManager.ResolveShotOnTargetsAsync(choiceContext, Owner, this, cardPlay, targetsBefore, lastChamber);
+        await ChamberManager.ResolveShotOnTargetsAsync(choiceContext, Owner, this, cardPlay, attack.Results.SelectMany(r => r).Select(r => r.Receiver), lastChamber);
     }
 
     protected override void OnUpgrade()

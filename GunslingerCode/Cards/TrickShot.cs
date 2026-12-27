@@ -15,7 +15,7 @@ public sealed class TrickShot() : GunslingerCard(1, CardType.Attack, CardRarity.
 
     protected override IEnumerable<DynamicVar> CanonicalVars =>
     [
-        new DamageVar(6m, ValueProp.Move),
+        new DamageVar(8m, ValueProp.Move),
         new CardsVar(1)
     ];
 

@@ -11,7 +11,7 @@ public sealed class BountyHunter() : GunslingerCard(1, CardType.Power, CardRarit
 {
     protected override IEnumerable<DynamicVar> CanonicalVars =>
     [
-        new PowerVar<BountyHunterPower>(1m)
+        new PowerVar<BountyHunterPower>(2m)
     ];
 
     protected override IEnumerable<IHoverTip> ExtraHoverTips =>

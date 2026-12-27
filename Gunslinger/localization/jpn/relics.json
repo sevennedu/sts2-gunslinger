@@ -1,9 +1,12 @@
 {
+  "GUNSLINGER-GOLDEN_PEACEMAKER.title": "黄金のピースメイカー",
+  "GUNSLINGER-GOLDEN_PEACEMAKER.description": "戦闘開始時、[gold]弾薬[/gold]を最大まで装填する。毎ターン初めて[gold]ラストバレット[/gold]を発動した時、エナジー[blue]2[/blue]を得てカードを[blue]2[/blue]枚引く。",
+  "GUNSLINGER-GOLDEN_PEACEMAKER.flavor": "銃身に刻まれた六つの傷——まだまだ刻める余地がある。",
   "GUNSLINGER-BRASS_PEACEMAKER.title": "真鍮のピースメイカー",
   "GUNSLINGER-BRASS_PEACEMAKER.description": "戦闘開始時、[gold]弾薬[/gold]を最大まで装填する。毎ターン初めて[gold]ラストバレット[/gold]を発動した時、エナジー[blue]1[/blue]を得てカードを[blue]1[/blue]枚引く。",
   "GUNSLINGER-BRASS_PEACEMAKER.flavor": "銃身に刻まれた六つの傷——まだまだ刻める余地がある。",
   "GUNSLINGER-LUCKY_SPUR.title": "幸運の拍車",
-  "GUNSLINGER-LUCKY_SPUR.description": "ターン開始時、[gold]弾薬[/gold]が[blue]2[/blue]以下なら、[gold]弾薬[/gold]を[blue]2[/blue]装填し[blue]{Block}[/blue][gold]ブロック[/gold]を得る。",
+  "GUNSLINGER-LUCKY_SPUR.description": "ターン開始時、[gold]弾薬[/gold]が[blue]3[/blue]以下なら、[gold]弾薬[/gold]を[blue]2[/blue]装填し[blue]{Block}[/blue][gold]ブロック[/gold]を得る。",
   "GUNSLINGER-LUCKY_SPUR.flavor": "愚か者に道を空けさせるには十分な音色だ。",
   "GUNSLINGER-OBSIDIAN_CYLINDER.title": "黒曜石のシリンダー",
   "GUNSLINGER-OBSIDIAN_CYLINDER.description": "最大[gold]弾薬[/gold]+[blue]2[/blue]。戦闘開始時、[gold]徹甲弾[/gold][blue]2[/blue]を得る。",

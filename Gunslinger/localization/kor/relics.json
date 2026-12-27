@@ -1,9 +1,12 @@
 {
+  "GUNSLINGER-GOLDEN_PEACEMAKER.title": "황금 피스메이커",
+  "GUNSLINGER-GOLDEN_PEACEMAKER.description": "전투 시작 시 [gold]탄약[/gold]을 가득 채웁니다. 매 턴 처음 [gold]마지막 탄환[/gold]을 발사하면 에너지 [blue]2[/blue]을 얻고 카드를 [blue]2[/blue]장 뽑습니다.",
+  "GUNSLINGER-GOLDEN_PEACEMAKER.flavor": "총열에 새겨진 여섯 개의 눈금—더 새길 자리는 충분하다.",
   "GUNSLINGER-BRASS_PEACEMAKER.title": "황동 피스메이커",
   "GUNSLINGER-BRASS_PEACEMAKER.description": "전투 시작 시 [gold]탄약[/gold]을 가득 채웁니다. 매 턴 처음 [gold]마지막 탄환[/gold]을 발사하면 에너지 [blue]1[/blue]을 얻고 카드를 [blue]1[/blue]장 뽑습니다.",
   "GUNSLINGER-BRASS_PEACEMAKER.flavor": "총열에 새겨진 여섯 개의 눈금—더 새길 자리는 충분하다.",
   "GUNSLINGER-LUCKY_SPUR.title": "행운의 박차",
-  "GUNSLINGER-LUCKY_SPUR.description": "턴 시작 시 [gold]탄약[/gold]이 [blue]2[/blue] 이하라면 [gold]탄약[/gold] [blue]2[/blue]를 재장전하고 [gold]방어도[/gold]를 [blue]{Block}[/blue] 얻습니다.",
+  "GUNSLINGER-LUCKY_SPUR.description": "턴 시작 시 [gold]탄약[/gold]이 [blue]3[/blue] 이하라면 [gold]탄약[/gold] [blue]2[/blue]를 재장전하고 [gold]방어도[/gold]를 [blue]{Block}[/blue] 얻습니다.",
   "GUNSLINGER-LUCKY_SPUR.flavor": "어리석은 자들에게 비키라고 경고하기에 딱 좋은 소리.",
   "GUNSLINGER-OBSIDIAN_CYLINDER.title": "흑요석 실린더",
   "GUNSLINGER-OBSIDIAN_CYLINDER.description": "최대 [gold]탄약[/gold]이 [blue]2[/blue] 증가합니다. 전투 시작 시 [gold]관통탄[/gold] [blue]2[/blue]를 얻습니다.",

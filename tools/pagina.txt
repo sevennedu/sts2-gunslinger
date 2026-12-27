@@ -2,7 +2,7 @@
 [img]{2_gunslinger_en}[/img]
 A new character who lives and dies by his revolver. Bullets are a second resource: they stay in the cylinder between turns, and the cylinder above his head turns and empties with every shot.
 
-{total} cards, 7 relics, 3 potions, 6 Epochs to unlock, and his own animations.
+{total} cards, 8 relics, 3 potions, 6 Epochs to unlock, and his own animations.
 
 [h2]In combat[/h2]
 [img]https://raw.githubusercontent.com/sevennedu/sts2-gunslinger/main/preview/steam/combat_storm.gif[/img]
@@ -13,17 +13,17 @@ A new character who lives and dies by his revolver. Bullets are a second resourc
 [*][b]Ammo:[/b] shots cost Energy and bullets, from 1 to 6, or all you have. The cylinder holds 6.
 [*][b]Last Chamber:[/b] firing the final bullet triggers powerful bonuses.
 [*][b]Empty Cylinder:[/b] reload cards do more when you are completely out.
-[*][b]Never stuck:[/b] start a turn with an empty cylinder and 2 bullets load on their own.
+[*][b]Never stuck:[/b] start a turn with fewer than 3 bullets and the cylinder loads back up to 3.
 [/list]
 
 [h2]Special rounds[/h2]
 [img]{3_rounds_en}[/img]
 [list]
 [*][b]Piercing:[/b] 5 more damage on the first hit and 1 Vulnerable.
-[*][b]Incendiary:[/b] 4 Powder Burn, which can explode for double damage.
+[*][b]Incendiary:[/b] 6 Powder Burn, which can explode for double damage.
 [*][b]Venom:[/b] 4 Poison.
 [*][b]Cryo:[/b] 1 Weak.
-[*][b]Storm:[/b] lightning deals 4 damage to ALL enemies.
+[*][b]Storm:[/b] lightning deals 6 damage to ALL enemies.
 [/list]
 
 [h2]Ways to play[/h2]
@@ -34,6 +34,9 @@ A new character who lives and dies by his revolver. Bullets are a second resourc
 [*][b]Fire and powder:[/b] pile up Powder Burn, then set it off with your Last Chamber, a Storm Round, Light the Fuse or Explosive Shell. Enemies that die with it blast the others.
 [*][b]Bounty hunter:[/b] mark a target, hit it many times, and collect the reward.
 [/list]
+
+[h2]Two looks[/h2]
+Switch between the current look and the classic one with a button on the character select screen.
 
 [h2]Epochs[/h2]
 [img]{5_epochs_en}[/img]
@@ -52,7 +55,7 @@ Text in all 17 game languages. Requires BaseLib. Made for Slay the Spire 2 v0.11
 [img]{2_gunslinger_pt}[/img]
 Um personagem novo que vive do seu revólver. As balas são um segundo recurso: ficam no tambor entre os turnos, e o tambor acima da cabeça dele gira e se esvazia a cada disparo.
 
-{total} cartas, 7 relíquias, 3 poções, 6 Épocas para desbloquear e animações próprias.
+{total} cartas, 8 relíquias, 3 poções, 6 Épocas para desbloquear e animações próprias.
 
 [h2]Em combate[/h2]
 [img]https://raw.githubusercontent.com/sevennedu/sts2-gunslinger/main/preview/steam/combat_storm.gif[/img]
@@ -63,17 +66,17 @@ Um personagem novo que vive do seu revólver. As balas são um segundo recurso: 
 [*][b]Munição:[/b] tiros custam Energia e balas, de 1 a 6, ou todas as que você tiver. No tambor cabem 6.
 [*][b]Última Bala:[/b] disparar a última bala ativa bônus poderosos.
 [*][b]Tambor Vazio:[/b] cartas de recarga rendem mais quando você está sem balas.
-[*][b]Nunca fica parado:[/b] se o turno começar com o tambor vazio, 2 balas entram sozinhas.
+[*][b]Nunca fica parado:[/b] se o turno começar com menos de 3 balas, o tambor recarrega sozinho até 3.
 [/list]
 
 [h2]Munições especiais[/h2]
 [img]{3_rounds_pt}[/img]
 [list]
 [*][b]Perfurante:[/b] 5 de dano a mais no primeiro acerto e 1 de Vulnerável.
-[*][b]Incendiária:[/b] 4 de Pólvora Viva, que pode explodir com o dobro do dano.
+[*][b]Incendiária:[/b] 6 de Pólvora Viva, que pode explodir com o dobro do dano.
 [*][b]Venenosa:[/b] 4 de Veneno.
 [*][b]De gelo:[/b] 1 de Fraqueza.
-[*][b]De raio:[/b] o raio causa 4 de dano a TODOS os inimigos.
+[*][b]De raio:[/b] o raio causa 6 de dano a TODOS os inimigos.
 [/list]
 
 [h2]Jeitos de jogar[/h2]
@@ -84,6 +87,9 @@ Um personagem novo que vive do seu revólver. As balas são um segundo recurso: 
 [*][b]Fogo e pólvora:[/b] acumule Pólvora Viva e exploda com a Última Bala, uma Bala de Raio, Acender o Pavio ou Cartucho Explosivo. Quem morre com ela atinge os outros.
 [*][b]Caçador de recompensas:[/b] marque o alvo, acerte várias vezes e receba o prêmio.
 [/list]
+
+[h2]Dois visuais[/h2]
+Alterne entre o visual atual e o clássico com um botão na tela de seleção de personagem.
 
 [h2]Épocas[/h2]
 [img]{5_epochs_pt}[/img]

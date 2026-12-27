@@ -1,9 +1,12 @@
 {
+  "GUNSLINGER-GOLDEN_PEACEMAKER.title": "Golden Peacemaker",
+  "GUNSLINGER-GOLDEN_PEACEMAKER.description": "Start each combat with a full cylinder of [gold]Ammo[/gold]. The first time each turn you fire your [gold]Last Chamber[/gold], gain [blue]2[/blue] Energy and draw [blue]2[/blue] cards.",
+  "GUNSLINGER-GOLDEN_PEACEMAKER.flavor": "Six notches carved along the barrel—and room for plenty more.",
   "GUNSLINGER-BRASS_PEACEMAKER.title": "Brass Peacemaker",
   "GUNSLINGER-BRASS_PEACEMAKER.description": "Start each combat with a full cylinder of [gold]Ammo[/gold]. The first time each turn you fire your [gold]Last Chamber[/gold], gain [blue]1[/blue] Energy and draw [blue]1[/blue] card.",
   "GUNSLINGER-BRASS_PEACEMAKER.flavor": "Six notches carved along the barrel—and room for plenty more.",
   "GUNSLINGER-LUCKY_SPUR.title": "Lucky Spur",
-  "GUNSLINGER-LUCKY_SPUR.description": "At the start of your turn, if you have [blue]2[/blue] or less [gold]Ammo[/gold], reload [blue]2[/blue] [gold]Ammo[/gold] and gain [blue]{Block}[/blue] [gold]Block[/gold].",
+  "GUNSLINGER-LUCKY_SPUR.description": "At the start of your turn, if you have [blue]3[/blue] or less [gold]Ammo[/gold], reload [blue]2[/blue] [gold]Ammo[/gold] and gain [blue]{Block}[/blue] [gold]Block[/gold].",
   "GUNSLINGER-LUCKY_SPUR.flavor": "Jingles just loud enough to warn fools out of the street.",
   "GUNSLINGER-OBSIDIAN_CYLINDER.title": "Obsidian Cylinder",
   "GUNSLINGER-OBSIDIAN_CYLINDER.description": "Increases maximum [gold]Ammo[/gold] capacity by [blue]2[/blue]. Start each combat with [blue]2[/blue] [gold]Piercing Rounds[/gold].",

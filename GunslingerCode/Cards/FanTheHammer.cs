@@ -15,7 +15,7 @@ public sealed class FanTheHammer() : GunslingerCard(4, CardType.Attack, CardRari
 
     protected override IEnumerable<DynamicVar> CanonicalVars =>
     [
-        new DamageVar(8m, ValueProp.Move)
+        new DamageVar(13m, ValueProp.Move)
     ];
 
     protected override IEnumerable<IHoverTip> ExtraHoverTips =>
@@ -31,16 +31,15 @@ public sealed class FanTheHammer() : GunslingerCard(4, CardType.Attack, CardRari
 
         if (shots > 0 && CombatState != null)
         {
-            var targetsBefore = CombatState.HittableEnemies.ToList();
 
-            await DamageCmd.Attack(DynamicVars.Damage.BaseValue)
+            var attack = await DamageCmd.Attack(DynamicVars.Damage.BaseValue)
                 .WithHitCount(shots)
                 .FromCard(this, cardPlay)
                 .TargetingRandomOpponents(CombatState)
                 .WithHitFx("vfx/vfx_heavy_blunt", null, "heavy_attack.mp3")
                 .Execute(choiceContext);
 
-            await ChamberManager.ResolveShotOnTargetsAsync(choiceContext, Owner, this, cardPlay, targetsBefore, lastChamber);
+            await ChamberManager.ResolveShotOnTargetsAsync(choiceContext, Owner, this, cardPlay, attack.Results.SelectMany(r => r).Select(r => r.Receiver), lastChamber);
         }
     }
 

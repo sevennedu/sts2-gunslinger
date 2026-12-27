@@ -15,7 +15,7 @@ public sealed class HighNoon() : GunslingerCard(3, CardType.Attack, CardRarity.R
 
     protected override IEnumerable<DynamicVar> CanonicalVars =>
     [
-        new DamageVar(16m, ValueProp.Move),
+        new DamageVar(26m, ValueProp.Move),
         new DynamicVar("BonusDamage", 8m),
         new PowerVar<VulnerablePower>(2m)
     ];
@@ -49,7 +49,7 @@ public sealed class HighNoon() : GunslingerCard(3, CardType.Attack, CardRarity.R
 
     protected override void OnUpgrade()
     {
-        DynamicVars.Damage.UpgradeValueBy(6m);
+        DynamicVars.Damage.UpgradeValueBy(8m);
         DynamicVars["BonusDamage"].UpgradeValueBy(4m);
     }
 }

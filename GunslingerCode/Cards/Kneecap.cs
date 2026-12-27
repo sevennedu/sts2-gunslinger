@@ -13,7 +13,7 @@ public sealed class Kneecap() : GunslingerCard(2, CardType.Attack, CardRarity.Un
 {
     protected override IEnumerable<DynamicVar> CanonicalVars =>
     [
-        new DamageVar(13m, ValueProp.Move),
+        new DamageVar(15m, ValueProp.Move),
         new PowerVar<WeakPower>(2m),
         new PowerVar<VulnerablePower>(2m)
     ];

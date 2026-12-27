@@ -13,8 +13,11 @@ public sealed class ConcentratedFirePower : GunslingerPower, IModifyResourceCost
     public override PowerType Type => PowerType.Buff;
     public override PowerStackType StackType => PowerStackType.Counter;
 
+    // never past a full cylinder, or a 6-round card could not be played at all
     public decimal ModifyResourceCostInCombat(CardModel card, AmmoResource resource, decimal originalCost) =>
-        card.Owner == Owner.Player && originalCost > 0 ? originalCost + 1 : originalCost;
+        card.Owner == Owner.Player && originalCost > 0
+            ? Math.Max(originalCost, Math.Min(originalCost + 1, ChamberManager.GetMaxAmmo(card.Owner)))
+            : originalCost;
 
     public override decimal ModifyDamageAdditive(
         Creature? target,

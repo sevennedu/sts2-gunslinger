@@ -17,7 +17,7 @@ public sealed class AmmoResource() : BasicCustomResource(ResourceId, -1)
 {
     public const string ResourceId = "GUNSLINGER-AMMO";
     public const int DefaultCylinderCapacity = 6;
-    public const int EmptyTurnStartRounds = 2;
+    public const int TurnStartRounds = 3;
 
     public int ExtraCapacity { get; set; }
     public bool LastSpendEmptiedCylinder { get; set; }
@@ -52,8 +52,8 @@ public sealed class AmmoResource() : BasicCustomResource(ResourceId, -1)
 
     public override void StartOfTurnReset(PlayerCombatState playerCombatState, ICombatState combatState)
     {
-        // The cylinder persists across turns, but an empty one gets a few rounds so a hand of shots is never dead.
-        if (Amount == 0 && Owner?.Character is Character.Gunslinger) Amount = EmptyTurnStartRounds;
+        // The cylinder persists across turns, but it never starts a turn nearly empty, so a hand of shots is never dead.
+        if (Amount < TurnStartRounds && Owner?.Character is Character.Gunslinger) Amount = TurnStartRounds;
 
         LastSpendEmptiedCylinder = false;
         EmptiedCylinderThisTurn = false;

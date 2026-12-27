@@ -12,7 +12,7 @@ public sealed class CombatRoll() : GunslingerCard(1, CardType.Skill, CardRarity.
 {
     protected override IEnumerable<DynamicVar> CanonicalVars =>
     [
-        new BlockVar(7m, ValueProp.Move),
+        new BlockVar(9m, ValueProp.Move),
         new DynamicVar("AmmoGain", 2m)
     ];
 

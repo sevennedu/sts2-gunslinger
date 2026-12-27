@@ -1,6 +1,6 @@
 {
   "GUNSLINGER-AMMO.title": "탄약 (실린더)",
-  "GUNSLINGER-AMMO.description": "리볼버에 장전된 탄환(기본 최대 [blue]6[/blue]). 사격 공격은 [gold]탄약[/gold]을 소모합니다. 실린더는 턴 사이에 유지됩니다. 턴 시작 시 비어 있으면 [blue]2[/blue]발을 장전합니다.",
+  "GUNSLINGER-AMMO.description": "리볼버에 장전된 탄환(기본 최대 [blue]6[/blue]). 사격 공격은 [gold]탄약[/gold]을 소모합니다. 실린더는 턴 사이에 유지됩니다. 턴 시작 시 [blue]3[/blue]발 미만이면 [blue]3[/blue]발까지 장전합니다.",
   "GUNSLINGER-LAST_CHAMBER.title": "마지막 탄환",
   "GUNSLINGER-LAST_CHAMBER.description": "카드가 마지막 탄환을 소모하여 [gold]탄약[/gold]이 [blue]0[/blue]이 될 때 발동합니다.",
   "GUNSLINGER-EMPTY_CYLINDER.title": "빈 실린더",

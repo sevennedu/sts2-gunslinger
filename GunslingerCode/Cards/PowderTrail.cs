@@ -13,7 +13,7 @@ public sealed class PowderTrail() : GunslingerCard(1, CardType.Power, CardRarity
 {
     protected override IEnumerable<DynamicVar> CanonicalVars =>
     [
-        new PowerVar<PowderTrailPower>(5m)
+        new PowerVar<PowderTrailPower>(9m)
     ];
 
     protected override IEnumerable<IHoverTip> ExtraHoverTips =>

@@ -196,7 +196,7 @@ public static class ChamberManager
             await PowerCmd.ModifyAmount(choiceContext, piercing, -1m, shooter, cardSource);
         }
 
-        // 2. Incendiary Round: applies 4 Powder Burn to hit targets & consumes 1 stack
+        // 2. Incendiary Round: applies Powder Burn to hit targets & consumes 1 stack
         var incendiary = shooter.GetPower<IncendiaryAmmoPower>();
         if (incendiary != null && incendiary.Amount > 0)
         {
@@ -239,6 +239,15 @@ public static class ChamberManager
         {
             await DetonateAsync(choiceContext, targets, shooter, cardSource, cardPlay);
         }
+    }
+
+    public static async Task LoadEachSpecialRoundAsync(PlayerChoiceContext choiceContext, Player player, decimal rounds, CardModel cardSource)
+    {
+        await PowerCmd.Apply<PiercingAmmoPower>(choiceContext, player.Creature, rounds, player.Creature, cardSource);
+        await PowerCmd.Apply<IncendiaryAmmoPower>(choiceContext, player.Creature, rounds, player.Creature, cardSource);
+        await PowerCmd.Apply<VenomAmmoPower>(choiceContext, player.Creature, rounds, player.Creature, cardSource);
+        await PowerCmd.Apply<CryoAmmoPower>(choiceContext, player.Creature, rounds, player.Creature, cardSource);
+        await PowerCmd.Apply<StormAmmoPower>(choiceContext, player.Creature, rounds, player.Creature, cardSource);
     }
 
     /// <summary>Explodes the Powder Burn of every living target for double damage.</summary>

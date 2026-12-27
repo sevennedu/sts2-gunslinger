@@ -9,7 +9,7 @@ import sys
 from PIL import Image, ImageFilter
 
 import props as P
-from cards import AIM, CARDS, CYAN, FROST, MUZZLE, READY, SHOCK, VENOM, YEL, R, barrels, bolt, burst, card, crate, desert, face, flames, hero, obj, silhouette, sparks, swirl, trail
+from cards import AIM, ANCIENT, CARDS, CYAN, FROST, MUZZLE, READY, SHOCK, VENOM, YEL, R, barrels, bolt, burst, card, crate, desert, face, flames, hero, obj, silhouette, sparks, swirl, trail
 from gunslinger import revolver
 from svg import INK, circle, g, line, render, shape, star
 
@@ -65,6 +65,7 @@ GOLD_KW = {"body": P.GOLD, "tip": P.GOLD}
 OBS = ("#4a3a6a", "#1e1430", "#a884e0")
 RELICS = {
     "brass_peacemaker": lambda: g(revolver((*P.GOLD, "#5a3210"), w=6), 0, 0, -24),
+    "golden_peacemaker": lambda: f'<path d="{star(0, 0, 185, 105, 12, R(8), .1)}" fill="#ffd23e" stroke="{INK}" stroke-width="8"/>' + g(revolver(("#ffe98a", "#e0941a", "#fffbe0", "#8a4a10"), w=6), -165, -25, -24),
     "lucky_spur": spur,
     "obsidian_cylinder": lambda: P.cylinder(6, metal=OBS, last="#c050ff", w=6),
     "wanted_poster": lambda: P.poster(g(face(0, 0, .235), 6, 20), holes=((70, 110),)),
@@ -154,6 +155,9 @@ def cards():
         im = im.convert("RGB")
         save(im, "card_portraits", "big", name + ".png")
         save(im.resize((250, 190), LANCZOS), "card_portraits", name + ".png")
+    for name, im in zip(ANCIENT, render([card(n) for n in ANCIENT])):
+        save(im.convert("RGB"), "card_portraits", "big", name + ".png")
+        save(im.convert("RGB"), "card_portraits", name + ".png")
     default = ims[list(CARDS).index("bandolier_card")].convert("RGB")
     save(default, "card_portraits", "big", "card.png")
     save(default.resize((250, 190), LANCZOS), "card_portraits", "card.png")

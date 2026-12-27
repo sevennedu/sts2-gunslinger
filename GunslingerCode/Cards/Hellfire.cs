@@ -14,7 +14,7 @@ public sealed class Hellfire() : GunslingerCard(3, CardType.Attack, CardRarity.R
     protected override IEnumerable<DynamicVar> CanonicalVars =>
     [
         new DamageVar(10m, ValueProp.Move),
-        new PowerVar<PowderBurnPower>(8m)
+        new PowerVar<PowderBurnPower>(15m)
     ];
 
     protected override IEnumerable<IHoverTip> ExtraHoverTips =>
@@ -45,6 +45,6 @@ public sealed class Hellfire() : GunslingerCard(3, CardType.Attack, CardRarity.R
     protected override void OnUpgrade()
     {
         DynamicVars.Damage.UpgradeValueBy(3m);
-        DynamicVars["PowderBurnPower"].UpgradeValueBy(3m);
+        DynamicVars["PowderBurnPower"].UpgradeValueBy(4m);
     }
 }

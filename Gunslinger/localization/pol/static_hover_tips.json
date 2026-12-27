@@ -1,6 +1,6 @@
 {
   "GUNSLINGER-AMMO.title": "Amunicja (Bębenek)",
-  "GUNSLINGER-AMMO.description": "Naboje w twoim rewolwerze (domyślnie maks. [blue]6[/blue]). Strzały zużywają [gold]Amunicję[/gold]. Bębenek zachowuje stan między turami. Jeśli jest pusty na początku twojej tury, załaduj [blue]2[/blue].",
+  "GUNSLINGER-AMMO.description": "Naboje w twoim rewolwerze (domyślnie maks. [blue]6[/blue]). Strzały zużywają [gold]Amunicję[/gold]. Bębenek zachowuje stan między turami. Jeśli zaczynasz turę z mniej niż [blue]3[/blue], doładuj do [blue]3[/blue].",
   "GUNSLINGER-LAST_CHAMBER.title": "Ostatni Nabój",
   "GUNSLINGER-LAST_CHAMBER.description": "Aktywuje się, gdy karta zużyje ostatni nabój, sprowadzając [gold]Amunicję[/gold] do [blue]0[/blue].",
   "GUNSLINGER-EMPTY_CYLINDER.title": "Pusty Bębenek",

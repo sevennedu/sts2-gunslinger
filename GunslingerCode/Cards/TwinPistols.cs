@@ -14,7 +14,7 @@ public sealed class TwinPistols() : GunslingerCard(1, CardType.Attack, CardRarit
 
     protected override IEnumerable<DynamicVar> CanonicalVars =>
     [
-        new DamageVar(7m, ValueProp.Move),
+        new DamageVar(8m, ValueProp.Move),
         new HitCountVar(2),
         new DynamicVar("Triggers", 1m)
     ];

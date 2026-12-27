@@ -12,7 +12,7 @@ public sealed class ConcentratedFire() : GunslingerCard(1, CardType.Power, CardR
 {
     protected override IEnumerable<DynamicVar> CanonicalVars =>
     [
-        new PowerVar<ConcentratedFirePower>(2m)
+        new PowerVar<ConcentratedFirePower>(3m)
     ];
 
     protected override IEnumerable<IHoverTip> ExtraHoverTips =>

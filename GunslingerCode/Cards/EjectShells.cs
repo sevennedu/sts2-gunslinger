@@ -7,11 +7,11 @@ using MegaCrit.Sts2.Core.Localization.DynamicVars;
 
 namespace Gunslinger.GunslingerCode.Cards;
 
-public sealed class EjectShells() : GunslingerCard(0, CardType.Skill, CardRarity.Common, TargetType.Self, ammoCost: 2)
+public sealed class EjectShells() : GunslingerCard(1, CardType.Skill, CardRarity.Common, TargetType.Self, ammoCost: 2)
 {
     protected override IEnumerable<DynamicVar> CanonicalVars =>
     [
-        new CardsVar(2)
+        new CardsVar(3)
     ];
 
     protected override IEnumerable<IHoverTip> ExtraHoverTips =>

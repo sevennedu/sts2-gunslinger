@@ -1,3 +1,4 @@
+using MegaCrit.Sts2.Core.Models;
 using Gunslinger.GunslingerCode.Mechanics;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
@@ -7,9 +8,15 @@ using MegaCrit.Sts2.Core.HoverTips;
 
 namespace Gunslinger.GunslingerCode.Relics;
 
-public sealed class BrassPeacemaker : GunslingerRelic
+public class BrassPeacemaker : GunslingerRelic
 {
     public override RelicRarity Rarity => RelicRarity.Starter;
+
+    /// <summary>Energy gained and cards drawn by the first Last Chamber each turn.</summary>
+    protected virtual int Reward => 1;
+
+    // without it, the Touch of Orobas would trade this relic for a useless Circlet
+    public override RelicModel? GetUpgradeReplacement() => ModelDb.Relic<GoldenPeacemaker>();
 
     protected override IEnumerable<IHoverTip> ExtraHoverTips =>
     [
@@ -33,7 +40,7 @@ public sealed class BrassPeacemaker : GunslingerRelic
 
         res.BrassPeacemakerTriggeredThisTurn = true;
         Flash();
-        await PlayerCmd.GainEnergy(1m, Owner);
-        await CardPileCmd.Draw(choiceContext, 1m, Owner);
+        await PlayerCmd.GainEnergy(Reward, Owner);
+        await CardPileCmd.Draw(choiceContext, Reward, Owner);
     }
 }

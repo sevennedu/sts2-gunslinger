@@ -17,16 +17,17 @@ Mod de personagem completo para **Slay the Spire 2** (Steam `v0.115.0+`), constr
 
 ## Mecânica Inovadora: O Tambor Vivo, Última Bala & Recarga Rápida
 
-* **Munição / Tambor (`AmmoResource` — tambor acima do personagem que gira e se esvazia a cada tiro):** O Pistoleiro possui um revólver de **6 câmaras** (expansível até 10+ com *Bandoleira Dupla* e *Tambor de Obsidiana*). Ataques de disparo mostram custo em **Munição** ao lado do custo de Energia, e a munição **persiste entre turnos**. Se o turno começar com o tambor vazio, entram 2 balas.
+* **Munição / Tambor (`AmmoResource` — tambor acima do personagem que gira e se esvazia a cada tiro):** O Pistoleiro possui um revólver de **6 câmaras** (expansível até 10+ com *Bandoleira Dupla* e *Tambor de Obsidiana*). Ataques de disparo mostram custo em **Munição** ao lado do custo de Energia, e a munição **persiste entre turnos**. Se o turno começar com menos de 3 balas, o tambor recarrega sozinho até 3.
 * **Última Bala (*Last Chamber*):** Quando um disparo consome a última bala do tambor (levando a Munição exatamente a `0`), cartas com **[Última Bala]** brilham em dourado na mão e ativam efeitos devastadores — além de disparar a relíquia inicial **Pacificador de Latão** (+1 Energia e +1 carta na 1ª vez por turno) e explodir a **Pólvora Viva** pelo dobro do dano! Balas de Raio, *Acender o Pavio* e *Cartucho Explosivo* também a explodem, e um inimigo que morre com ela passa o dano aos outros.
 * **Tambor Vazio (*Recarga Rápida*):** Cartas de recarga tática brilham em dourado quando sua Munição está em `0`, concedendo Energia extra, compra de cartas e munição bônus. Esvaziar o tambor no timing certo é o motor de combo do personagem!
-* **Munições Especiais & Duelo:** Carregue **Balas Perfurantes** (+5 de dano no primeiro acerto e +1 Vulnerável por ataque), **Balas Incendiárias** (+4 de **Pólvora Viva** explosiva por tiro), **Balas Venenosas** (4 de Veneno), **Balas de Gelo** (1 de Fraqueza) e **Balas de Raio** (4 de dano a todos os inimigos). Elas se somam no mesmo tiro. Marque alvos com **Marca de Caça** e ganhe Proteção automática a cada recarga com **Sangue-Frio**.
+* **Munições Especiais & Duelo:** Carregue **Balas Perfurantes** (+5 de dano no primeiro acerto e +1 Vulnerável por ataque), **Balas Incendiárias** (+6 de **Pólvora Viva** explosiva por tiro), **Balas Venenosas** (4 de Veneno), **Balas de Gelo** (1 de Fraqueza) e **Balas de Raio** (6 de dano a todos os inimigos). Elas se somam no mesmo tiro. Marque alvos com **Marca de Caça** e ganhe Proteção automática a cada recarga com **Sangue-Frio**.
 
 ## Conteúdo Incluso
 
 * **Personagem Jogável (`O Pistoleiro` / `The Gunslinger`):** 72 PV iniciais, 99 Ouro, animações customizadas de combate (`Idle`, `Attack`, `Cast`, `PowerUp`, `Hurt`, `Dead`), cena de Fogueira e Mercador, retrato de seleção e ícones de mapa/HUD.
-* **70 Cartas Customizadas** (4 Básicas, 21 Comuns, 31 Incomuns, 13 Raras, 1 Token), todas com ilustração própria em `250x190` e `1000x760`, no estilo das cartas do jogo. Lista completa, com custos e efeitos: [CARTAS.md](CARTAS.md).
-* **20 Poderes**, **7 Relíquias** e **3 Poções** com ícones próprios.
+* **72 Cartas Customizadas** (4 Básicas, 21 Comuns, 31 Incomuns, 13 Raras, 2 Ancestrais, 1 Token), todas com ilustração própria em `250x190` e `1000x760`, no estilo das cartas do jogo. Lista completa, com custos e efeitos: [CARTAS.md](CARTAS.md).
+* **Dois visuais:** o atual e o clássico, trocados por um botão na tela de seleção de personagem.
+* **20 Poderes**, **8 Relíquias** e **3 Poções** com ícones próprios.
 * **Trilha de Épocas** na Linha do Tempo, como a dos personagens base:
 
 | Época | Como liberar | O que desbloqueia |

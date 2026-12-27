@@ -30,7 +30,6 @@ public sealed class Speedloader() : GunslingerCard(1, CardType.Skill, CardRarity
 
         if (wasEmpty)
         {
-            await PlayerCmd.GainEnergy(1m, Owner);
             await CardPileCmd.Draw(choiceContext, DynamicVars.Cards.BaseValue, Owner);
         }
     }

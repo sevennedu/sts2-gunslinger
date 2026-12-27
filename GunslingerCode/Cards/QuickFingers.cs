@@ -15,11 +15,13 @@ public sealed class QuickFingers() : GunslingerCard(0, CardType.Skill, CardRarit
 
     protected override bool ShouldGlowGoldInternal => ChamberManager.GetAmmo(Owner) >= SomeAmmo;
 
+    public override IEnumerable<CardKeyword> CanonicalKeywords => [CardKeyword.Exhaust];
+
     protected override IEnumerable<DynamicVar> CanonicalVars =>
     [
         new CardsVar(1),
-        new DynamicVar("Dex", 1m),
-        new DynamicVar("BigDex", 3m)
+        new DynamicVar("Dex", 2m),
+        new DynamicVar("BigDex", 4m)
     ];
 
     protected override IEnumerable<IHoverTip> ExtraHoverTips =>

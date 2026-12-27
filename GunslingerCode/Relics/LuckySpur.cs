@@ -28,7 +28,7 @@ public sealed class LuckySpur : GunslingerRelic
     {
         if (player != Owner || !Owner.Creature.IsAlive) return;
 
-        if (ChamberManager.GetAmmo(Owner) <= 2)
+        if (ChamberManager.GetAmmo(Owner) <= 3)
         {
             Flash();
             await ChamberManager.ReloadAsync(choiceContext, Owner, 2);
