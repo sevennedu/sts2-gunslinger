@@ -50,7 +50,7 @@ O comando `dotnet publish` compila `Gunslinger.dll`, valida todas as chaves de l
 
 ## Artes e Animações
 
-As poses do Pistoleiro e o fundo da seleção são pinturas feitas com IA (Gemini), guardadas em `tools/art/src`. O recorte, as animações e todo o resto saem de código (Python com Pillow, NumPy e OpenCV, e Chrome ou Edge para renderizar):
+As poses do Pistoleiro e o fundo da seleção são pinturas guardadas em `tools/art/src`. O recorte, as animações e todo o resto saem de código (Python com Pillow, NumPy e OpenCV, e Chrome ou Edge para renderizar):
 
 ```powershell
 python tools/art/rig.py                      # poses pintadas, cena e animações de combate
