@@ -42,7 +42,20 @@ public sealed class PowderBurnPower : GunslingerPower
         }
     }
 
-    public async Task DetonateFromLastChamberAsync(
+    /// <summary>Chain reaction: an enemy that dies with Powder Burn deals the remaining stacks to the others.</summary>
+    public override async Task AfterDeath(PlayerChoiceContext choiceContext, Creature creature, CardModel? source, bool wasRemovalPrevented, float deathAnimLength)
+    {
+        if (creature != Owner || wasRemovalPrevented || Amount <= 0) return;
+
+        var others = CombatState.HittableEnemies.Where(c => c != Owner && c.IsAlive).ToList();
+        if (others.Count == 0) return;
+
+        foreach (var other in others) NCombatRoom.Instance?.CombatVfxContainer.AddChildSafely(NGroundFireVfx.Create(other));
+        await CreatureCmd.Damage(choiceContext, others, Amount, ValueProp.Unblockable | ValueProp.Unpowered, null, null, null);
+    }
+
+    /// <summary>Deals double the stacks and burns out.</summary>
+    public async Task DetonateAsync(
         PlayerChoiceContext choiceContext,
         Creature shooter,
         CardModel cardSource,

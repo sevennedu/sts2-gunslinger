@@ -19,7 +19,8 @@ public sealed class StormRounds() : GunslingerCard(1, CardType.Skill, CardRarity
     protected override IEnumerable<IHoverTip> ExtraHoverTips =>
     [
         GunslingerTips.Ammo,
-        HoverTipFactory.FromPower<StormAmmoPower>()
+        HoverTipFactory.FromPower<StormAmmoPower>(),
+        HoverTipFactory.FromPower<PowderBurnPower>()
     ];
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)

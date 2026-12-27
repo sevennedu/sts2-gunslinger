@@ -36,6 +36,7 @@ public sealed class ExplosiveShell() : GunslingerCard(2, CardType.Attack, CardRa
 
         if (CombatState != null)
         {
+            await ChamberManager.DetonateAsync(choiceContext, CombatState.HittableEnemies, Owner.Creature, this, cardPlay);
             await PowerCmd.Apply<PowderBurnPower>(choiceContext, CombatState.HittableEnemies, DynamicVars["PowderBurnPower"].BaseValue, Owner.Creature, this);
         }
 

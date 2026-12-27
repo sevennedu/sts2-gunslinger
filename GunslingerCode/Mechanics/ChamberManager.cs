@@ -225,26 +225,29 @@ public static class ChamberManager
             await PowerCmd.ModifyAmount(choiceContext, cryo, -1m, shooter, cardSource);
         }
 
-        // 4. Storm Round: lightning jumps to ALL enemies, not only the hit ones & consumes 1 stack
+        // 4. Storm Round: lightning jumps to ALL enemies, not only the hit ones, sets off their Powder Burn & consumes 1 stack
         if (shooter.GetPower<StormAmmoPower>() is { Amount: > 0 } storm && shooter.CombatState != null)
         {
             storm.TriggerFlash();
             await PowerCmd.ModifyAmount(choiceContext, storm, -1m, shooter, cardSource);
             await CreatureCmd.Damage(choiceContext, shooter.CombatState.HittableEnemies.ToList(), StormAmmoPower.DamagePerShot, ValueProp.Unpowered, shooter);
+            await DetonateAsync(choiceContext, shooter.CombatState.HittableEnemies, shooter, cardSource, cardPlay);
         }
 
         // 5. Last Chamber Detonation: if this shot emptied the cylinder, detonate any Powder Burn on hit targets for 2x damage!
         if (wasLastChamber)
         {
-            foreach (var target in targets)
-            {
-                if (!target.IsAlive) continue;
-                var burn = target.GetPower<PowderBurnPower>();
-                if (burn != null && burn.Amount > 0)
-                {
-                    await burn.DetonateFromLastChamberAsync(choiceContext, shooter, cardSource, cardPlay);
-                }
-            }
+            await DetonateAsync(choiceContext, targets, shooter, cardSource, cardPlay);
+        }
+    }
+
+    /// <summary>Explodes the Powder Burn of every living target for double damage.</summary>
+    public static async Task DetonateAsync(PlayerChoiceContext choiceContext, IEnumerable<Creature> targets, Creature shooter, CardModel cardSource, CardPlay? cardPlay)
+    {
+        foreach (var target in targets.ToList())
+        {
+            if (target.IsAlive && target.GetPower<PowderBurnPower>() is { Amount: > 0 } burn)
+                await burn.DetonateAsync(choiceContext, shooter, cardSource, cardPlay);
         }
     }
 }

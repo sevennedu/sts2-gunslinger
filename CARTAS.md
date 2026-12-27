@@ -1,4 +1,4 @@
-# O Pistoleiro: todas as cartas, relíquias, poções e poderes (v1.4.0)
+# O Pistoleiro: todas as cartas, relíquias, poções e poderes (v1.5.0)
 
 72 de vida, 99 de Ouro, tambor com 6 balas. Textos tirados do jogo.
 
@@ -23,7 +23,7 @@
 | **Cobrar a Recompensa** | Incomum | 1 | 2 | Cause 13 de dano.<br>Se isto matar o inimigo, receba 12 de Ouro.<br>Exaurir. | Cause 17 de dano.<br>Se isto matar o inimigo, receba 16 de Ouro.<br>Exaurir. |
 | **Pistolas Gêmeas** | Incomum | 1 | 2 | Cause 7 de dano 2 vezes.<br>Última Bala: Adicione 1 Gatilho Leve na sua Mão. | Cause 9 de dano 2 vezes.<br>Última Bala: Adicione 1 Gatilho Leve na sua Mão. |
 | **Tiro Acrobático** | Incomum | 1 | 1 | Cause 6 de dano e compre 1 carta.<br>Acerta 2 vezes se você já recarregou neste turno. | Cause 9 de dano e compre 1 carta.<br>Acerta 2 vezes se você já recarregou neste turno. |
-| **Cartucho Explosivo** (Época 5) | Incomum | 2 | 3 | Cause 12 de dano a TODOS os inimigos.<br>Aplique 4 de Pólvora Viva a TODOS os inimigos. | Cause 15 de dano a TODOS os inimigos.<br>Aplique 6 de Pólvora Viva a TODOS os inimigos. |
+| **Cartucho Explosivo** (Época 5) | Incomum | 2 | 3 | Cause 12 de dano a TODOS os inimigos.<br>Exploda a Pólvora Viva de TODOS os inimigos.<br>Aplique 4 de Pólvora Viva a TODOS os inimigos. | Cause 15 de dano a TODOS os inimigos.<br>Exploda a Pólvora Viva de TODOS os inimigos.<br>Aplique 6 de Pólvora Viva a TODOS os inimigos. |
 | **Duelo ao Meio-Dia** | Incomum | 2 | 2 | Cause 12 de dano. Acerta 2 vezes se o alvo tiver Marca de Caça.<br>Última Bala: Receba 1 de Energia. | Cause 16 de dano. Acerta 2 vezes se o alvo tiver Marca de Caça.<br>Última Bala: Receba 1 de Energia. |
 | **Fogo de Cobertura** | Incomum | 2 | 2 | Cause 8 de dano a TODOS os inimigos.<br>Receba 10 de Proteção. | Cause 10 de dano a TODOS os inimigos.<br>Receba 12 de Proteção. |
 | **Tiro no Joelho** | Incomum | 2 | 3 | Cause 13 de dano.<br>Aplique 2 de Fraqueza e 2 de Vulnerável. | Cause 16 de dano.<br>Aplique 3 de Fraqueza e 3 de Vulnerável. |
@@ -54,7 +54,7 @@
 | **Dedos Rápidos** | Incomum | 0 | 0 | Compre 1 carta.<br>Com 4 ou mais de Munição, receba 1 de Destreza neste turno. Com 8 ou mais, receba 3. | Compre 1 carta.<br>Com 4 ou mais de Munição, receba 2 de Destreza neste turno. Com 8 ou mais, receba 4. |
 | **Queimar Pólvora** | Incomum | 0 | 2 | Receba 2 de Energia.<br>Exaurir. | Receba 3 de Energia.<br>Exaurir. |
 | **Rajada de Balas** | Incomum | 0 | 3 | Seu próximo Ataque acerta TODOS os inimigos. | Manter.<br>Seu próximo Ataque acerta TODOS os inimigos. |
-| **Acender o Pavio** | Incomum | 1 | 0 | Aplique 4 de Pólvora Viva.<br>O inimigo perde PV igual à Pólvora Viva dele. | Aplique 7 de Pólvora Viva.<br>O inimigo perde PV igual à Pólvora Viva dele. |
+| **Acender o Pavio** | Incomum | 1 | 0 | Aplique 4 de Pólvora Viva.<br>Exploda a Pólvora Viva dele. | Aplique 7 de Pólvora Viva.<br>Exploda a Pólvora Viva dele. |
 | **Balas de Prata** | Incomum | 1 | 0 | Recarregue 2 de Munição.<br>Carregue 2 Balas Perfurantes. | Recarregue 3 de Munição.<br>Carregue 3 Balas Perfurantes. |
 | **Caixa de Munição** | Incomum | 1 | 0 | Munição máx. +2 neste combate.<br>Recarregue toda a sua Munição.<br>Exaurir. | Munição máx. +4 neste combate.<br>Recarregue toda a sua Munição.<br>Exaurir. |
 | **Chumbo Congelado** | Incomum | 1 | 0 | Recarregue 2 de Munição.<br>Carregue 2 Balas de Gelo. | Recarregue 3 de Munição.<br>Carregue 3 Balas de Gelo. |
@@ -127,8 +127,8 @@
 | **Sangue-Frio** | Sempre que você recarregar Munição ou disparar sua Última Bala, receba Proteção. |
 | **Frenesi de Chumbo** | Sempre que uma carta gastar 3 ou mais de Munição, compre 1 carta. |
 | **Bala Perfurante** | Seus próximos Ataques que gastam Munição causam +5 de dano e aplicam 1 de Vulnerável. Só o primeiro acerto causa o dano extra. |
-| **Pólvora Viva** | No fim do turno do inimigo, causa dano igual aos acúmulos e cai pela metade. Se atingido por uma Última Bala, detona imediatamente causando o dobro de dano! |
+| **Pólvora Viva** | No fim do turno, sofre dano igual aos acúmulos, que caem pela metade.<br>Explode com Última Bala, raio ou certas cartas: sofre o dobro e perde tudo.<br>Se morrer com ela, os outros inimigos sofrem esse dano. |
 | **Rastro de Pólvora** | Sempre que você disparar sua Última Bala, aplique X de Pólvora Viva a TODOS os inimigos. |
 | **Dedos Rápidos** | Recebe Destreza até o final deste turno. |
-| **Balas de Raio** | Seus próximos Ataques que gastam Munição também causam 4 de dano a TODOS os inimigos. |
+| **Balas de Raio** | Seus próximos Ataques que gastam Munição também causam 4 de dano a TODOS os inimigos e explodem a Pólvora Viva deles. |
 | **Balas Venenosas** | Seus próximos Ataques que gastam Munição aplicam 4 de Veneno. |

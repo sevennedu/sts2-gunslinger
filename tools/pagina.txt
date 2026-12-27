@@ -20,7 +20,7 @@ A new character who lives and dies by his revolver. Bullets are a second resourc
 [img]{3_rounds_en}[/img]
 [list]
 [*][b]Piercing:[/b] 5 more damage on the first hit and 1 Vulnerable.
-[*][b]Incendiary:[/b] 4 Powder Burn. Your Last Chamber makes it explode for double damage.
+[*][b]Incendiary:[/b] 4 Powder Burn, which can explode for double damage.
 [*][b]Venom:[/b] 4 Poison.
 [*][b]Cryo:[/b] 1 Weak.
 [*][b]Storm:[/b] lightning deals 4 damage to ALL enemies.
@@ -31,7 +31,7 @@ A new character who lives and dies by his revolver. Bullets are a second resourc
 [list]
 [*][b]Down to the last bullet:[/b] empty the cylinder every turn and live off Last Chamber.
 [*][b]Big cylinder:[/b] carry far more than 6 bullets and spend them on Hand Cannon, Lead Storm and Fan the Hammer. They cost 4 or 5 Energy: Gold Rush, Black Coffee, Burn Powder and Hot Barrel help you pay.
-[*][b]Fire and powder:[/b] pile up Powder Burn and blow everything up at once.
+[*][b]Fire and powder:[/b] pile up Powder Burn, then set it off with your Last Chamber, a Storm Round, Light the Fuse or Explosive Shell. Enemies that die with it blast the others.
 [*][b]Bounty hunter:[/b] mark a target, hit it many times, and collect the reward.
 [/list]
 
@@ -70,7 +70,7 @@ Um personagem novo que vive do seu revólver. As balas são um segundo recurso: 
 [img]{3_rounds_pt}[/img]
 [list]
 [*][b]Perfurante:[/b] 5 de dano a mais no primeiro acerto e 1 de Vulnerável.
-[*][b]Incendiária:[/b] 4 de Pólvora Viva. A Última Bala faz tudo explodir com o dobro do dano.
+[*][b]Incendiária:[/b] 4 de Pólvora Viva, que pode explodir com o dobro do dano.
 [*][b]Venenosa:[/b] 4 de Veneno.
 [*][b]De gelo:[/b] 1 de Fraqueza.
 [*][b]De raio:[/b] o raio causa 4 de dano a TODOS os inimigos.
@@ -81,7 +81,7 @@ Um personagem novo que vive do seu revólver. As balas são um segundo recurso: 
 [list]
 [*][b]Até a última bala:[/b] esvazie o tambor todo turno e viva da Última Bala.
 [*][b]Tambor grande:[/b] carregue bem mais de 6 balas e gaste com Canhão de Mão, Tempestade de Chumbo e Descarregar o Tambor. Elas custam 4 ou 5 de Energia: Corrida do Ouro, Café Forte, Queimar Pólvora e Cano Quente ajudam a pagar.
-[*][b]Fogo e pólvora:[/b] acumule Pólvora Viva e exploda tudo de uma vez.
+[*][b]Fogo e pólvora:[/b] acumule Pólvora Viva e exploda com a Última Bala, uma Bala de Raio, Acender o Pavio ou Cartucho Explosivo. Quem morre com ela atinge os outros.
 [*][b]Caçador de recompensas:[/b] marque o alvo, acerte várias vezes e receba o prêmio.
 [/list]
 
