@@ -1,4 +1,4 @@
-# O Pistoleiro: todas as cartas, relíquias, poções e poderes (v1.3.1)
+# O Pistoleiro: todas as cartas, relíquias, poções e poderes (v1.4.0)
 
 72 de vida, 99 de Ouro, tambor com 6 balas. Textos tirados do jogo.
 

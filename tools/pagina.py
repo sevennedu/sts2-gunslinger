@@ -20,7 +20,7 @@ os.chdir(ROOT)
 sys.path.insert(0, "tools/art")
 import props as P
 import svg
-from cards import AIM, MUZZLE, READY, YEL, R, burst, desert, face, g, ground, hero, joints, sparks
+from cards import AIM, MUZZLE, READY, R, burst, desert, g, ground, hero, sparks
 
 SHOTS, OUT = "workshop/previews", "preview/pagina"
 IMG = "../../Gunslinger/images"
@@ -61,22 +61,22 @@ h2,h4,i,s{font-family:"Grenze Gotisch","Alegreya Sans",serif;line-height:1.05;ma
 .grid{display:grid;gap:18px 20px}.grid li{position:relative;background:#6a2218;border-radius:8px;padding-bottom:9px;text-align:center}.grid h4{font-size:23px;margin-top:8px;padding:0 6px}
 .grid i,.grid s{position:absolute;top:-8px;height:42px;border-radius:21px;font:700 25px/42px "Grenze Gotisch",serif;text-decoration:none;box-shadow:0 0 0 3px #1b1020;color:#1b1020}
 .grid i{left:-8px;width:42px;background:#ffc24a}.grid s{right:-8px;padding:0 12px 0 34px;background:#fdf3e1}.grid s img{position:absolute;left:5px;top:7px;width:28px;height:28px}
-.cover{position:absolute;inset:0}.name{position:absolute;right:52px;top:330px;width:560px;text-align:right}.name h2{font-size:100px;line-height:.92;color:#fff3d0;text-shadow:0 5px 0 #2a0c10}.name h2+h2{font-size:64px;color:#ffc24a;margin-top:20px}'''
+.cover{position:absolute;inset:0}.name{position:absolute;left:44px;top:22px;width:620px}.name h2{font-size:100px;line-height:.92;color:#fff3d0;text-shadow:0 5px 0 #2a0c10}.name h2+h2{font-size:64px;color:#ffc24a;margin-top:20px}'''
 FONTS = '<link rel=stylesheet href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;700&family=Grenze+Gotisch:wght@600;700&display=swap">'
 
 
 def pictures():
-    mz = joints(AIM, MUZZLE)
+    mz = MUZZLE
     flash = lambda x, y, s, z: g(P.flash(R(5)), x + s * mz[0], y + s * mz[1], s=z)
     warm = ("#c84a1a", "#ff9a2e", "#7a2418", "#2a0c14", "#fff0a0")
     jobs = {
         "hero": (560, 720, "140 0 560 720", desert(*warm, 420, 300, 190, seed=17) + ground("#1c0810", 660) + hero(395, 705, 2.0, READY)),
         "rounds": (560, 720, "140 0 560 720", burst("#3a0e1a", "#8e2a1a", "#f0862a", 600, 260, 22, seed=71) + hero(330, 860, 2.3, AIM) + flash(330, 860, 2.3, .95) + sparks(71, 600, 280, 300, 20)),
-        "cover": (1280, 720, "0 20 1000 562", desert(*warm, 330, 240, 150, seed=24) + ground("#1c0810", 520) + hero(235, 572, 1.55, AIM) + flash(235, 572, 1.55, .5) + sparks(24, 460, 235, 120, 10)),
         "full": (300, 300, "-110 -110 220 220", P.cylinder(6)), "last": (300, 300, "-110 -110 220 220", P.cylinder(1, last="#ff5a1e")), "empty": (300, 300, "-110 -110 220 220", P.cylinder(0)),
     }
     for name, im in zip(jobs, svg.render(list(jobs.values()))):
         im.save(f"{OUT}/{name}.png")
+    Image.open("Gunslinger/images/charselect/backdrop.jpg").crop((250, 70, 2250, 1195)).resize((1280, 720), Image.Resampling.LANCZOS).save(f"{OUT}/cover.png")
 
 
 def panels(lang):

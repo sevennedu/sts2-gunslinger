@@ -9,8 +9,8 @@ import sys
 from PIL import Image, ImageFilter
 
 import props as P
-from cards import AIM, CARDS, CYAN, FROST, READY, SHOCK, VENOM, YEL, R, barrels, bolt, burst, card, crate, desert, face, flames, hero, obj, silhouette, sparks, swirl, trail
-from gunslinger import MUZZLE, joints, revolver
+from cards import AIM, CARDS, CYAN, FROST, MUZZLE, READY, SHOCK, VENOM, YEL, R, barrels, bolt, burst, card, crate, desert, face, flames, hero, obj, silhouette, sparks, swirl, trail
+from gunslinger import revolver
 from svg import INK, circle, g, line, render, shape, star
 
 IMG = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "Gunslinger", "images"))
@@ -136,14 +136,14 @@ POWERS = {
 }
 
 
-MZ = joints(AIM, MUZZLE)
+MZ = MUZZLE
 EPOCHS = {
     2: lambda: burst("#5a0e14", "#a82420", "#f0662a", 430, 330, 20, seed=62) + face(410, 390, .95) + sparks(62, 560, 320, 520, 26),
     3: lambda: desert("#17305a", "#3a78a8", "#122248", "#0a1430", "#e8f4ff", 740, 210, 80, seed=63) + "".join(shape(f"M{x},{y} l{w},-6 l{w * .2:.0f},14 l{-w * .7:.0f},10 l{-w * .5:.0f},-8Z", "#0a1430", w=0) for x, y, w in ((520, 690, 60), (600, 660, 50), (670, 634, 42), (730, 612, 34), (780, 594, 28))) + hero(300, 690, 1.65, READY, light=CYAN) + sparks(63, 560, 240, 480, 26, ("#ffffff", CYAN)),
     4: lambda: swirl("#123a1e", "#2a7a34", "#7ac83a", 64) + crate(500, 640, 1.7) + obj(POTIONS["snake_oil"](), 500, 330, -6, 1.35, light="#f4ffb0") + obj(POTIONS["gunpowder_tonic"](), 240, 400, -16, .95) + obj(dynamite(), 770, 400, 14, .95) + sparks(64, 500, 300, 480, 22, ("#e0ffb0", YEL)),
-    5: lambda: burst("#3a0a0c", "#8e1e14", "#ff6a1e", 520, 380, 22, seed=65) + flames(range(20, 1000, 120), 730, 430, 190, 7) + g(P.flash(R(13), n=13), 600, 320, s=1.9) + obj(P.keg(), 590, 430, 12, 1.35, shade=18) + silhouette(240, 720, 1.5, pose=READY, edge="#ffd23e") + flames((60, 330, 520, 760, 930), 760, 230, 150, 9),
+    5: lambda: burst("#3a0a0c", "#8e1e14", "#ff6a1e", 520, 380, 22, seed=65) + flames(range(20, 1000, 120), 730, 430, 190, 7) + g(P.flash(R(13), n=13), 600, 320, s=1.9) + obj(P.keg(), 590, 430, 12, 1.35, shade=18) + silhouette(240, 720, 1.5, name=READY, edge="#ffd23e") + flames((60, 330, 520, 760, 930), 760, 230, 150, 9),
     6: lambda: burst("#4a2a08", "#b87a1a", "#ffe690", 500, 360, 30, seed=66) + obj(P.cylinder(5, w=5, rot=0), 500, 360, 0, 2.5, shade=16) + obj(P.bullet(w=4, **GOLD_KW), 520, 330, -38, 2.5, light="#ffffff", shade=8) + sparks(66, 520, 340, 500, 30),
-    7: lambda: desert("#b83a18", "#ff9a2e", "#6e2018", "#260a12", "#fff0a0", 500, 330, 170, seed=67) + hero(190, 700, 1.6, AIM) + silhouette(830, 700, 1.6, flip=-1, pose=AIM, dx=5, edge="#ff5a3a") + g(P.flash(R(5)), 190 + 1.6 * MZ[0], 700 + 1.6 * MZ[1], s=.42) + g(P.flash(R(6), ("#8e0c14", "#ff3a2a", "#ffd0a0")), 830 - 1.6 * MZ[0], 700 + 1.6 * MZ[1], s=.42) + sparks(67, 500, 330, 380, 20),
+    7: lambda: desert("#b83a18", "#ff9a2e", "#6e2018", "#260a12", "#fff0a0", 500, 330, 170, seed=67) + hero(190, 700, 1.6, AIM) + silhouette(830, 700, 1.6, flip=-1, name=AIM, dx=5, edge="#ff5a3a") + g(P.flash(R(5)), 190 + 1.6 * MZ[0], 700 + 1.6 * MZ[1], s=.42) + g(P.flash(R(6), ("#8e0c14", "#ff3a2a", "#ffd0a0")), 830 - 1.6 * MZ[0], 700 + 1.6 * MZ[1], s=.42) + sparks(67, 500, 330, 380, 20),
 }
 
 

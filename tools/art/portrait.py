@@ -1,8 +1,7 @@
-"""The Gunslinger for the character select screen, the select button and the top bar icon, plus the painted brushes the HUD shares."""
+"""Painted brushes for the HUD: soft tones, tapered strokes and rim light."""
 import math
 
-from gunslinger import EYES, PARTS, figure
-from svg import g, uid
+from svg import uid
 
 LINE = "#1f1218"
 STEEL = ("#7c7885", "#4e4a58", "#2a2732", "#aeaab8", "#ece8f2")
@@ -41,28 +40,3 @@ def rimmed(content, color, dx, dy, op=.95):
     i = uid("r")
     return (f'<filter id="{i}" x="-10%" y="-10%" width="120%" height="120%"><feOffset in="SourceAlpha" dx="{dx}" dy="{dy}" result="o"/><feComposite in="SourceAlpha" in2="o" operator="out" result="e"/><feGaussianBlur in="e" stdDeviation="1.3" result="eb"/>'
             f'<feComposite in="eb" in2="SourceAlpha" operator="in" result="ei"/><feFlood flood-color="{color}" flood-opacity="{op}"/><feComposite in2="ei" operator="in" result="l"/><feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="l"/></feMerge></filter><g filter="url(#{i})">{content}</g>')
-
-
-K = 2.6  # size of the puppet in the picture; (0, 0) is between the eyes
-ARM = ("arm_f", "fore_f", "gun")
-HEAD = ("head", "hat")
-TAIL = ("scarf_a", "scarf_b")
-POSE = {"arm_f": -60, "fore_f": 46, "gun": -42, "arm_b": -6, "fore_b": -6}
-
-
-def layers():
-    """name -> svg, back to front, in portrait coordinates."""
-    at = lambda art: g(art, -28 * K, 259 * K, 0, K)
-    pick = lambda names: at(figure(POSE, eyes=False, only=names))
-    return {"tail": rimmed(pick(TAIL), "#ffb45e", -4, 5), "coat": rimmed(pick([n for n in PARTS if n not in ARM + HEAD + TAIL]), "#ffcf7a", -5, 5),
-            "head": rimmed(pick(HEAD), "#ffcf7a", -5, 5), "eyes": at(EYES), "arm": rimmed(pick(ARM), "#ffcf7a", -5, 4)}
-
-
-def bust(eyes_on=True, coat_on=True):
-    """Head and shoulders, for the small pictures."""
-    ls = layers()
-    return "".join(ls[k] for k in (("tail", "coat") if coat_on else ()) + ("head",) + (("eyes",) if eyes_on else ()))
-
-
-def painted(content):
-    return DEFS + f'<g filter="url(#pbrush)">{content}</g>'
